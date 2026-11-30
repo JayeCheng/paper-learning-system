@@ -4335,6 +4335,54 @@
     {
       "confidence": 0.5,
       "relation": "related_to",
+      "source": "arxiv:2611.35704v1",
+      "target": "architecture"
+    },
+    {
+      "confidence": 0.5,
+      "relation": "related_to",
+      "source": "arxiv:2611.35910v1",
+      "target": "llm_agent"
+    },
+    {
+      "confidence": 0.5,
+      "relation": "related_to",
+      "source": "arxiv:2611.35910v1",
+      "target": "sociology"
+    },
+    {
+      "confidence": 0.5,
+      "relation": "related_to",
+      "source": "arxiv:2611.35910v1",
+      "target": "cognition_social"
+    },
+    {
+      "confidence": 0.5,
+      "relation": "related_to",
+      "source": "arxiv:2611.36027v1",
+      "target": "llm_agent"
+    },
+    {
+      "confidence": 0.5,
+      "relation": "related_to",
+      "source": "arxiv:2611.36048v1",
+      "target": "gpu_graphics"
+    },
+    {
+      "confidence": 0.5,
+      "relation": "related_to",
+      "source": "arxiv:2611.36061v1",
+      "target": "llm_agent"
+    },
+    {
+      "confidence": 0.5,
+      "relation": "related_to",
+      "source": "arxiv:2611.36075v1",
+      "target": "gpu_graphics"
+    },
+    {
+      "confidence": 0.5,
+      "relation": "related_to",
       "source": "biorxiv:10.1101/2023.01.10.523479",
       "target": "cognition"
     },
@@ -9897,6 +9945,55 @@
       "type": "paper"
     },
     {
+      "id": "arxiv:2611.35704v1",
+      "label": "TokenSimV3: Full-Stack Simulation for Agentic LLM Serving and Hardware-Software Co-Design",
+      "topics": [
+        "architecture"
+      ],
+      "type": "paper"
+    },
+    {
+      "id": "arxiv:2611.35910v1",
+      "label": "ClockRace: Temporal Graph Prediction from Addressed Time-Referenced Records",
+      "topics": [
+        "llm_agent",
+        "sociology"
+      ],
+      "type": "paper"
+    },
+    {
+      "id": "arxiv:2611.36027v1",
+      "label": "Fisher-Rao Geodesic Attention: Spherical and Hyperbolic Attention from Information Geometry",
+      "topics": [
+        "llm_agent"
+      ],
+      "type": "paper"
+    },
+    {
+      "id": "arxiv:2611.36048v1",
+      "label": "VASP: Visual-anchored Agent for Scientific Poster Generation",
+      "topics": [
+        "gpu_graphics"
+      ],
+      "type": "paper"
+    },
+    {
+      "id": "arxiv:2611.36061v1",
+      "label": "Simplicity is Enough: ReAct Agents for Prompt Optimization",
+      "topics": [
+        "llm_agent"
+      ],
+      "type": "paper"
+    },
+    {
+      "id": "arxiv:2611.36075v1",
+      "label": "Underdraw: Curve-Space Completion for Amodal Image Vectorization",
+      "topics": [
+        "gpu_graphics"
+      ],
+      "type": "paper"
+    },
+    {
       "id": "biorxiv:10.1101/2023.01.10.523479",
       "label": "How Occam's razor guides human decision-making",
       "topics": [
@@ -10986,5 +11083,5 @@
     }
   ],
   "public_json_version": "0.4",
-  "updated_at": "2026-11-29T02:57:51+00:00"
+  "updated_at": "2026-11-30T03:19:22+00:00"
 }

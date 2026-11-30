@@ -487,6 +487,12 @@ arxiv:2611.34875v1,backlog,medium,,2026-11-26T04:04:53+00:00,"How Much Do Coding
 arxiv:2611.34894v1,backlog,medium,,2026-11-26T04:04:53+00:00,What a Drop Reveals: Sim-to-Real Material Estimation for Deformable Objects from Video,gpu_graphics,A
 arxiv:2611.34939v1,backlog,medium,,2026-11-26T04:04:53+00:00,A Mesh for Every Moment,gpu_graphics,A
 arxiv:2611.34945v1,backlog,medium,,2026-11-26T04:04:53+00:00,MidasTUI: Instant Tangible User Interfaces for Wearable Displays using Everyday Objects,cognition_social,B
+arxiv:2611.35704v1,backlog,medium,,2026-11-30T03:19:22+00:00,TokenSimV3: Full-Stack Simulation for Agentic LLM Serving and Hardware-Software Co-Design,architecture,A
+arxiv:2611.35910v1,backlog,medium,,2026-11-30T03:19:22+00:00,ClockRace: Temporal Graph Prediction from Addressed Time-Referenced Records,cognition_social,B
+arxiv:2611.36027v1,backlog,medium,,2026-11-30T03:19:22+00:00,Fisher-Rao Geodesic Attention: Spherical and Hyperbolic Attention from Information Geometry,llm_agent,B
+arxiv:2611.36048v1,backlog,medium,,2026-11-30T03:19:22+00:00,VASP: Visual-anchored Agent for Scientific Poster Generation,gpu_graphics,B
+arxiv:2611.36061v1,backlog,medium,,2026-11-30T03:19:22+00:00,Simplicity is Enough: ReAct Agents for Prompt Optimization,llm_agent,B
+arxiv:2611.36075v1,backlog,medium,,2026-11-30T03:19:22+00:00,Underdraw: Curve-Space Completion for Amodal Image Vectorization,gpu_graphics,B
 biorxiv:10.1101/2023.01.10.523479,backlog,medium,,2026-09-28T00:33:07+00:00,How Occam's razor guides human decision-making,cognition_social,B
 biorxiv:10.1101/2024.03.07.583890,backlog,medium,,2026-10-19T00:08:58+00:00,Computation or Weight Adaptation? Rethinking the Role of Plasticity in Learning,cognition_social,B
 biorxiv:10.1101/2024.09.30.615819,backlog,medium,,2026-09-22T00:43:20+00:00,Hierarchy of prediction errors shapes the learning of context-dependent sensory representations,cognition_social,B
