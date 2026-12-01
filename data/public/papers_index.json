@@ -34044,6 +34044,431 @@
       "why_recommended": "Ranked by engineering transferability signal across configured topics."
     },
     {
+      "abstract": "Models for credit, health and criminal-justice decisions are often required to move in a known direction with key features: a larger loan should not raise the chance of a \"good\" credit rating, and more prior offences should not lower predicted risk. We study how such monotonicity rules fare under federated learning (FL), where no party can pool the data, and how to enforce and audit them. In 1,320 runs on six tabular tasks, two of them with natural client splits (hospitals and US states), unconstrained FedAvg models violate standard domain rules on 7-87% of the input domain. Because monotonicity is a property of the function rather than of the data, a penalty can be evaluated on points that no client owns. On the data distribution, gradient penalties on client examples and on samples from the shared input box perform comparably. Over the whole domain, the box samples leave fewer violations at every penalty strength on every task (30 of 30 settings) at equal AUC, and ablations show that the location of the points drives this gain rather than their number. A counterexample-guided variant, CEGIS-FL, keeps the violated volume below 0.2% per model at 95% confidence. Penalties make violations rare but do not remove them: in our experiments only monotone-by-construction networks, which FedAvg preserves exactly, could be certified, and they matched unconstrained accuracy. We also show that a widely used random-pair violation rate is not a monotonicity measure. Code, data pipelines and run logs are released.",
+      "authors": [
+        "Md. Ashraful Kabir Alif",
+        "Sadia Afrin"
+      ],
+      "categories": [
+        "cs.LG",
+        "cs.DC"
+      ],
+      "citation_count": null,
+      "classic_status": null,
+      "code_url": "https://github.com/AshrafulKabir7/fed-monotone",
+      "deep_read_note_url": null,
+      "difficulty": null,
+      "enrichment_sources": [],
+      "existing_note_url": null,
+      "external_ids": {},
+      "field": null,
+      "fields_of_study": [],
+      "id": "arxiv:2611.41279v1",
+      "identifiers": {
+        "arxiv_id": "2611.41279v1"
+      },
+      "influential_citation_count": null,
+      "institutions": [],
+      "latest_note_url": null,
+      "note_count": 0,
+      "open_access_pdf_url": null,
+      "pdf_url": "https://arxiv.org/pdf/2611.41279v1",
+      "project_url": null,
+      "published_at": "2026-11-30",
+      "published_date": "2026-11-30",
+      "reading_advice": "quick_read",
+      "reading_status": "backlog",
+      "recommendation_level": "A",
+      "score": 0.817,
+      "scores": {
+        "classic_value": 0.35,
+        "engineering_transferability": 0.9500000000000001,
+        "recency": 1.0,
+        "source_quality": 0.78,
+        "total": 0.817,
+        "user_relevance": 0.75
+      },
+      "selected_for_s_level": false,
+      "source": "arxiv",
+      "source_group": "architecture",
+      "source_type": "recent_24h",
+      "source_url": "http://arxiv.org/abs/2611.41279v1",
+      "suggested_note_title": null,
+      "suggested_note_type": null,
+      "tags": [
+        "cs.LG",
+        "cs.DC"
+      ],
+      "title": "Monotonicity Under Federated Aggregation: Measuring, Enforcing and Auditing Domain Constraints",
+      "title_zh": null,
+      "topics": [
+        "llm_agent",
+        "architecture"
+      ],
+      "url": "http://arxiv.org/abs/2611.41279v1",
+      "venue": null,
+      "why_recommended": "Ranked by recency signal across configured topics."
+    },
+    {
+      "abstract": "Phone-use agents now reach 98% on AndroidWorld and 82% on MobileWorld's GUI tasks, yet the best model we test solves 10.5% of everyday multi-app tasks. We introduce PhoneBench, a benchmark of everyday phone requests on thirteen apps in an Android emulator, including self-hosted open-source stand-ins for Slack, X, Reddit, Instagram, Spotify and Google Drive. Its leaderboard split, PhoneBench-Hard (178 tasks), asks agents to find a phone number, time or name in one app and use it in another while an outdated or look-alike version sits nearby, or to ask the user when the request is ambiguous. Every task is graded by code that checks the requested change and rejects any other, and every checker is tested against executed near-miss end states. On PhoneBench-Hard, the best model's 10.5% is a mean over three tries, and no model solves more than 2.8% of tasks on all three; the best models complete up to 89% of the ordinary steps of multi-app requests but at most 18% of the steps that carry a value. Fine-tuning Qwen3.5-9B on about 3.3K code-graded trajectories from our task generator raises it from 36.3% to 64.1% on AndroidWorld, 8.0% to 44.0% on MobileWorld, 4.7% to 22.2% on VenusBench-Mobile and 0% to 7.9% on PhoneBench-Hard. Our checker tests also find that 32% of MobileWorld GUI tasks and 14% of audited AndroidWorld tasks accept a wrong end state.",
+      "authors": [
+        "Owais Aijaz",
+        "Nikhil Ranjan",
+        "Ahmer Tabassum",
+        "Amish Gupta",
+        "Abhyuday Prasad",
+        "Siddhant Kharbanda",
+        "Aryan Seth",
+        "Atmadeep Banerjee",
+        "Rahul Chhabra"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.HC",
+        "cs.SE"
+      ],
+      "citation_count": null,
+      "classic_status": null,
+      "code_url": null,
+      "deep_read_note_url": null,
+      "difficulty": null,
+      "enrichment_sources": [],
+      "existing_note_url": null,
+      "external_ids": {},
+      "field": null,
+      "fields_of_study": [],
+      "id": "arxiv:2611.41383v1",
+      "identifiers": {
+        "arxiv_id": "2611.41383v1"
+      },
+      "influential_citation_count": null,
+      "institutions": [],
+      "latest_note_url": null,
+      "note_count": 0,
+      "open_access_pdf_url": null,
+      "pdf_url": "https://arxiv.org/pdf/2611.41383v1",
+      "project_url": null,
+      "published_at": "2026-11-30",
+      "published_date": "2026-11-30",
+      "reading_advice": "quick_read",
+      "reading_status": "backlog",
+      "recommendation_level": "A",
+      "score": 0.787,
+      "scores": {
+        "classic_value": 0.35,
+        "engineering_transferability": 0.8,
+        "recency": 1.0,
+        "source_quality": 0.78,
+        "total": 0.787,
+        "user_relevance": 0.75
+      },
+      "selected_for_s_level": false,
+      "source": "arxiv",
+      "source_group": "cognition_social",
+      "source_type": "recent_24h",
+      "source_url": "http://arxiv.org/abs/2611.41383v1",
+      "suggested_note_title": null,
+      "suggested_note_type": null,
+      "tags": [
+        "cs.AI",
+        "cs.CL",
+        "cs.HC",
+        "cs.SE"
+      ],
+      "title": "PhoneBench: Phone Agents Ace Existing Benchmarks but Fail Everyday Tasks",
+      "title_zh": null,
+      "topics": [
+        "llm_agent",
+        "cognition"
+      ],
+      "url": "http://arxiv.org/abs/2611.41383v1",
+      "venue": null,
+      "why_recommended": "Ranked by recency signal across configured topics."
+    },
+    {
+      "abstract": "If AI destabilises cybersecurity, it is important to understand the dynamics of the processes by which vulnerabilities are detected and fixed. Using the history of the Linux kernel, this paper measures the size of fixes, the rate at which code of a given age is found to need fixing, and how that rate changed in 2026 as AI tools came into wide use. From 2018 to 2025 the process was stable. Fixes were small, and no larger for bugs that had taken years to find; the expected number of follow-up fixes rose with the size $s$ of a commit as $s^\u03b3$ with $\u03b3\\approx 0.7$; follow-ups accumulated in proportion to the logarithm of elapsed time; and the rate at which code of each age attracted fixes was nearly constant. From about the start of 2026 that rate rose for all code more than six months old, in earlier fixes and ordinary code alike, by a factor of about three within nine months after allowing for more complete recording. The rise was greatest for older code, and extended to the kernel's most scrutinised subsystems. A branching-process and queueing model shows that if this multiplier were sustained the five-year re-fix ratio would nearly double, to about 0.17, and remediation demand would be about two and a half times its historical level. The model also gives the conditions for the re-fix process to become self-perpetuating, and shows that demand becomes severe well before that point is reached.",
+      "authors": [
+        "Nicholas CL Beale"
+      ],
+      "categories": [
+        "stat.ML",
+        "cs.CR",
+        "cs.LG",
+        "cs.SE"
+      ],
+      "citation_count": null,
+      "classic_status": null,
+      "code_url": null,
+      "deep_read_note_url": null,
+      "difficulty": null,
+      "enrichment_sources": [],
+      "existing_note_url": null,
+      "external_ids": {},
+      "field": null,
+      "fields_of_study": [],
+      "id": "arxiv:2611.41856v1",
+      "identifiers": {
+        "arxiv_id": "2611.41856v1"
+      },
+      "influential_citation_count": null,
+      "institutions": [],
+      "latest_note_url": null,
+      "note_count": 0,
+      "open_access_pdf_url": null,
+      "pdf_url": "https://arxiv.org/pdf/2611.41856v1",
+      "project_url": null,
+      "published_at": "2026-11-30",
+      "published_date": "2026-11-30",
+      "reading_advice": "quick_read",
+      "reading_status": "backlog",
+      "recommendation_level": "A",
+      "score": 0.787,
+      "scores": {
+        "classic_value": 0.35,
+        "engineering_transferability": 0.8,
+        "recency": 1.0,
+        "source_quality": 0.78,
+        "total": 0.787,
+        "user_relevance": 0.75
+      },
+      "selected_for_s_level": false,
+      "source": "arxiv",
+      "source_group": "llm_agent",
+      "source_type": "recent_24h",
+      "source_url": "http://arxiv.org/abs/2611.41856v1",
+      "suggested_note_title": null,
+      "suggested_note_type": null,
+      "tags": [
+        "stat.ML",
+        "cs.CR",
+        "cs.LG",
+        "cs.SE"
+      ],
+      "title": "Security Fix Dynamics: the Case of the Linux Kernel",
+      "title_zh": null,
+      "topics": [
+        "llm_agent"
+      ],
+      "url": "http://arxiv.org/abs/2611.41856v1",
+      "venue": null,
+      "why_recommended": "Ranked by recency signal across configured topics."
+    },
+    {
+      "abstract": "We measure protocol-era behavior among registry-listed remote Model Context Protocol (MCP) endpoints after the 2026-07-28 stateless revision removed the initialization handshake. We probe a fixed random panel of 1,000 eligible Official MCP Registry entries on 2026-10-24 and 2026-11-24 with one modern server/discover request and one legacy initialize request, without credentials or tool invocation. We classify the evidence exposed by each selected endpoint as legacy-observed-only, dual-era, modern-observed-only, or era-unobservable. Among era-observable entries, the legacy-observed-only share is 0.797 in October and 0.729 in November; a domain-cluster sensitivity interval for the November entry-weighted share is [0.592, 0.824]. Of 422 entries that are legacy-observed-only in October and era-observable at both dates, 27 show an observed transition to dual-era evidence. This entry-level transition is concentrated: 16 occur under one domain, and 17 begin with an HTTP 401 response to modern discovery. A conservative sensitivity analysis restricted to the 386 eligible pairs with baseline-observable modern discovery yields 10 newly observed modern-interface transitions. The study estimates endpoint-response compatibility behavior, separating protocol-era visibility from release provenance. For clients seeking broad reach across the sampled population, the observed prevalence supports retaining legacy initialization fallback. An earlier preprint probed the same registry four weeks after the revision (Sunkavalli, 2026); both studies find legacy-observed-only behavior dominant. Data and code are public.",
+      "authors": [
+        "Ziyuan Wang",
+        "Genliang Zhu",
+        "Xiaobo Chen",
+        "Chu Wang"
+      ],
+      "categories": [
+        "cs.CR",
+        "cs.NI",
+        "cs.SE"
+      ],
+      "citation_count": null,
+      "classic_status": null,
+      "code_url": "https://github.com/zwang-devv/mcp-stateless-migration",
+      "deep_read_note_url": null,
+      "difficulty": null,
+      "enrichment_sources": [],
+      "existing_note_url": null,
+      "external_ids": {},
+      "field": null,
+      "fields_of_study": [],
+      "id": "arxiv:2611.41880v1",
+      "identifiers": {
+        "arxiv_id": "2611.41880v1"
+      },
+      "influential_citation_count": null,
+      "institutions": [],
+      "latest_note_url": null,
+      "note_count": 0,
+      "open_access_pdf_url": null,
+      "pdf_url": "https://arxiv.org/pdf/2611.41880v1",
+      "project_url": null,
+      "published_at": "2026-11-30",
+      "published_date": "2026-11-30",
+      "reading_advice": "quick_read",
+      "reading_status": "backlog",
+      "recommendation_level": "A",
+      "score": 0.817,
+      "scores": {
+        "classic_value": 0.35,
+        "engineering_transferability": 0.9500000000000001,
+        "recency": 1.0,
+        "source_quality": 0.78,
+        "total": 0.817,
+        "user_relevance": 0.75
+      },
+      "selected_for_s_level": false,
+      "source": "arxiv",
+      "source_group": "llm_agent",
+      "source_type": "recent_24h",
+      "source_url": "http://arxiv.org/abs/2611.41880v1",
+      "suggested_note_title": null,
+      "suggested_note_type": null,
+      "tags": [
+        "cs.CR",
+        "cs.NI",
+        "cs.SE"
+      ],
+      "title": "Remote MCP Endpoints After the Stateless Revision: Compatibility and Protocol-Era Transitions",
+      "title_zh": null,
+      "topics": [
+        "llm_agent"
+      ],
+      "url": "http://arxiv.org/abs/2611.41880v1",
+      "venue": null,
+      "why_recommended": "Ranked by recency signal across configured topics."
+    },
+    {
+      "abstract": "Gaussian Splatting has become a widely adopted 3D scene representation, combining high visual fidelity with fast rendering. Although the local appearance of primitives is relatively straightforward to optimize, allocating a finite set of primitives across an entire scene is a challenging global optimization problem. Per-scene optimization techniques typically address this through heuristics for initialization, densification, and pruning. In feed-forward reconstruction, where these heuristics are difficult to apply, primitive allocation often relies on pixel-aligned prediction or decoders with learned queries that have fixed budgets. We introduce FlowSplat, a feed-forward scene reconstruction model that learns to predict a global primitive allocation by modeling a scene-conditioned continuous distribution over 3D space. We represent this distribution using normalizing flows, trained end-to-end from rendering losses without direct 3D supervision. By sampling primitive positions from a continuous distribution, FlowSplat decouples the primitive count from the model architecture, allowing a single model to operate across a wide range of inference-time sampling budgets. FlowSplat achieves state-of-the-art reconstruction quality with fewer primitives than prior methods, and further improves with larger primitive counts at inference time, without additional training.",
+      "authors": [
+        "Guy Levy",
+        "Dana Cohen-Bar",
+        "Dor Verbin",
+        "Or Patashnik",
+        "Daniel Cohen-Or"
+      ],
+      "categories": [
+        "cs.CV",
+        "cs.GR",
+        "cs.LG"
+      ],
+      "citation_count": null,
+      "classic_status": null,
+      "code_url": null,
+      "deep_read_note_url": null,
+      "difficulty": null,
+      "enrichment_sources": [],
+      "existing_note_url": null,
+      "external_ids": {},
+      "field": null,
+      "fields_of_study": [],
+      "id": "arxiv:2611.41893v1",
+      "identifiers": {
+        "arxiv_id": "2611.41893v1"
+      },
+      "influential_citation_count": null,
+      "institutions": [],
+      "latest_note_url": null,
+      "note_count": 0,
+      "open_access_pdf_url": null,
+      "pdf_url": "https://arxiv.org/pdf/2611.41893v1",
+      "project_url": null,
+      "published_at": "2026-11-30",
+      "published_date": "2026-11-30",
+      "reading_advice": "quick_read",
+      "reading_status": "backlog",
+      "recommendation_level": "A",
+      "score": 0.787,
+      "scores": {
+        "classic_value": 0.35,
+        "engineering_transferability": 0.8,
+        "recency": 1.0,
+        "source_quality": 0.78,
+        "total": 0.787,
+        "user_relevance": 0.75
+      },
+      "selected_for_s_level": false,
+      "source": "arxiv",
+      "source_group": "gpu_graphics",
+      "source_type": "recent_24h",
+      "source_url": "http://arxiv.org/abs/2611.41893v1",
+      "suggested_note_title": null,
+      "suggested_note_type": null,
+      "tags": [
+        "cs.CV",
+        "cs.GR",
+        "cs.LG"
+      ],
+      "title": "FlowSplat: Global Gaussian Allocation for Sparse-View Reconstruction Using Normalizing Flows",
+      "title_zh": null,
+      "topics": [
+        "gpu_graphics",
+        "llm_agent"
+      ],
+      "url": "http://arxiv.org/abs/2611.41893v1",
+      "venue": null,
+      "why_recommended": "Ranked by recency signal across configured topics."
+    },
+    {
+      "abstract": "Streaming interactive video generation enables users to dynamically guide evolving video narratives through successive text instructions. However, existing causal video diffusion models often struggle with implausible cross-event transitions and repetitive within-event behaviors, lacking explicit semantic reasoning and long-horizon planning. We introduce Semantic Forcing, a streaming framework that integrates high-level semantic evolution modeling into causal video synthesis. An autoregressive language model planner continuously predicts spatiotemporally aligned visual semantic tokens, with context-aware chain-of-thought reasoning to bridge incoming instructions with evolving visual context. In parallel, a causal diffusion transformer renderer synthesizes video chunks from streaming semantics, leveraging semantic-guided memory retrieval for long-range consistency. To support training, we construct EventVid, an event-centric dataset comprising 2.5M single-event and 245K multi-event videos with fine-grained annotations. Experiments demonstrate superior semantic coherence, instruction following, and visual quality over existing streaming approaches.",
+      "authors": [
+        "Xu He",
+        "Runqi Wang",
+        "Hejia Chen",
+        "Jiaming Zhang",
+        "Haoxian Zhang",
+        "Songlin Tang",
+        "Changyuan Zheng",
+        "Yifan Xu",
+        "Minghong Cai",
+        "Liyang Chen",
+        "Yiran Qiao",
+        "Pengfei Wan",
+        "Zhiyong Wu"
+      ],
+      "categories": [
+        "cs.CV"
+      ],
+      "citation_count": null,
+      "classic_status": null,
+      "code_url": null,
+      "deep_read_note_url": null,
+      "difficulty": null,
+      "enrichment_sources": [],
+      "existing_note_url": null,
+      "external_ids": {},
+      "field": null,
+      "fields_of_study": [],
+      "id": "arxiv:2611.41909v1",
+      "identifiers": {
+        "arxiv_id": "2611.41909v1"
+      },
+      "influential_citation_count": null,
+      "institutions": [],
+      "latest_note_url": null,
+      "note_count": 0,
+      "open_access_pdf_url": null,
+      "pdf_url": "https://arxiv.org/pdf/2611.41909v1",
+      "project_url": "https://hjrphoebus.github.io/Semantic-Forcing/",
+      "published_at": "2026-11-30",
+      "published_date": "2026-11-30",
+      "reading_advice": "quick_read",
+      "reading_status": "backlog",
+      "recommendation_level": "A",
+      "score": 0.747,
+      "scores": {
+        "classic_value": 0.35,
+        "engineering_transferability": 0.6,
+        "recency": 1.0,
+        "source_quality": 0.78,
+        "total": 0.747,
+        "user_relevance": 0.75
+      },
+      "selected_for_s_level": false,
+      "source": "arxiv",
+      "source_group": "gpu_graphics",
+      "source_type": "recent_24h",
+      "source_url": "http://arxiv.org/abs/2611.41909v1",
+      "suggested_note_title": null,
+      "suggested_note_type": null,
+      "tags": [
+        "cs.CV"
+      ],
+      "title": "Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation",
+      "title_zh": null,
+      "topics": [
+        "gpu_graphics"
+      ],
+      "url": "http://arxiv.org/abs/2611.41909v1",
+      "venue": null,
+      "why_recommended": "Ranked by recency signal across configured topics."
+    },
+    {
       "abstract": "Occam's razor is the principle that, all else being equal, simpler explanations should be preferred over more complex ones. This principle is thought to guide human decision-making, but the nature of this guidance is not known. Here we used preregistered behavioral experiments to show that people tend to prefer the simpler of two alternative explanations for uncertain data. These preferences align quantitatively with predictions of formal theories of model selection that penalize excessive flexibility. These penalties emerge when considering not just the best explanation but the integral over all possible, relevant explanations. We further show that these simplicity preferences persist in humans, but not in certain artificial neural networks, even when they are maladaptive. Our results imply that principled notions of statistical model selection, including integrating over possible, latent causes to avoid overfitting to noisy data, may play a central role in human decision-making.",
       "authors": [
         "Piasini, E.",
@@ -43736,5 +44161,5 @@
     }
   ],
   "public_json_version": "0.4",
-  "updated_at": "2026-11-30T03:19:22+00:00"
+  "updated_at": "2026-12-01T10:41:00+00:00"
 }
