@@ -499,6 +499,12 @@ arxiv:2611.41856v1,backlog,medium,,2026-12-01T10:41:00+00:00,Security Fix Dynami
 arxiv:2611.41880v1,backlog,medium,,2026-12-01T10:41:00+00:00,Remote MCP Endpoints After the Stateless Revision: Compatibility and Protocol-Era Transitions,llm_agent,A
 arxiv:2611.41893v1,backlog,medium,,2026-12-01T10:41:00+00:00,FlowSplat: Global Gaussian Allocation for Sparse-View Reconstruction Using Normalizing Flows,gpu_graphics,A
 arxiv:2611.41909v1,backlog,medium,,2026-12-01T10:41:00+00:00,Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation,gpu_graphics,A
+arxiv:2612.01452v1,backlog,medium,,2026-12-02T17:22:14+00:00,"Test in Parallel, Flip in Sequence: A Delta-Encoded Ising Engine for MIMO Detection",architecture,A
+arxiv:2612.02028v1,backlog,medium,,2026-12-02T17:22:14+00:00,AI Coding Agents and Web Accessibility: Keyboard and Screen-Reader Access to Public-Benefit Forms,cognition_social,B
+arxiv:2612.02421v1,backlog,medium,,2026-12-02T17:22:14+00:00,"Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug",llm_agent,A
+arxiv:2612.02442v1,backlog,medium,,2026-12-02T17:22:14+00:00,Freehand: The Bitter Lesson Comes to Agent Harnesses,llm_agent,A
+arxiv:2612.02450v1,backlog,medium,,2026-12-02T17:22:14+00:00,RoCoCo: Role-Controllable Co-Generation of Video and 3D Motion for Two-Person Interactions,gpu_graphics,B
+arxiv:2612.02457v1,backlog,medium,,2026-12-02T17:22:14+00:00,MARS: Segment Anything via Correspondence Matching,gpu_graphics,B
 biorxiv:10.1101/2023.01.10.523479,backlog,medium,,2026-09-28T00:33:07+00:00,How Occam's razor guides human decision-making,cognition_social,B
 biorxiv:10.1101/2024.03.07.583890,backlog,medium,,2026-10-19T00:08:58+00:00,Computation or Weight Adaptation? Rethinking the Role of Plasticity in Learning,cognition_social,B
 biorxiv:10.1101/2024.09.30.615819,backlog,medium,,2026-09-22T00:43:20+00:00,Hierarchy of prediction errors shapes the learning of context-dependent sensory representations,cognition_social,B
