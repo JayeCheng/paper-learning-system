@@ -506,6 +506,7 @@ arxiv:2612.02442v1,backlog,medium,,2026-12-02T17:22:14+00:00,Freehand: The Bitte
 arxiv:2612.02450v1,backlog,medium,,2026-12-02T17:22:14+00:00,RoCoCo: Role-Controllable Co-Generation of Video and 3D Motion for Two-Person Interactions,gpu_graphics,B
 arxiv:2612.02457v1,backlog,medium,,2026-12-02T17:22:14+00:00,MARS: Segment Anything via Correspondence Matching,gpu_graphics,B
 biorxiv:10.1101/2023.01.10.523479,backlog,medium,,2026-09-28T00:33:07+00:00,How Occam's razor guides human decision-making,cognition_social,B
+biorxiv:10.1101/2023.10.14.562359,backlog,medium,,2026-12-03T21:27:24+00:00,Enhanced KNa1.1 Channel Underlies Cortical Hyperexcitability and Seizure Susceptibility after Traumatic Brain Injury,cognition_social,B
 biorxiv:10.1101/2024.03.07.583890,backlog,medium,,2026-10-19T00:08:58+00:00,Computation or Weight Adaptation? Rethinking the Role of Plasticity in Learning,cognition_social,B
 biorxiv:10.1101/2024.09.30.615819,backlog,medium,,2026-09-22T00:43:20+00:00,Hierarchy of prediction errors shapes the learning of context-dependent sensory representations,cognition_social,B
 biorxiv:10.1101/2024.10.24.620089,backlog,medium,,2026-09-23T00:19:20+00:00,Functional organization and natural scene responses across mouse visual cortical areas revealed with encoding manifolds,cognition_social,B
@@ -551,6 +552,7 @@ biorxiv:10.64898/2026.06.28.735033,backlog,medium,,2026-09-19T00:10:51+00:00,Sub
 biorxiv:10.64898/2026.06.29.731229,backlog,medium,,2026-09-03T23:58:23+00:00,Two fundamental timescales organize human vocal behavior,cognition_social,B
 biorxiv:10.64898/2026.07.02.736093,backlog,medium,,2026-10-20T01:04:13+00:00,HERO: A hierarchy-aware analysis pipeline for reducing and refining whole-brain atlas-mapped cellular datasets,cognition_social,B
 biorxiv:10.64898/2026.07.06.736678,backlog,medium,,2026-09-22T00:43:20+00:00,Silencing basal forebrain cholinergic input to the infralimbic cortex renders fear extinction resistant to renewal,cognition_social,B
+biorxiv:10.64898/2026.07.12.738091,backlog,medium,,2026-12-03T21:27:24+00:00,Mapping the neural circuitry of cognitive restructuring in depressive and anxiety disorders,cognition_social,B
 biorxiv:10.64898/2026.07.12.738094,backlog,medium,,2026-09-23T00:19:20+00:00,Neural correlates of the subjective experience of free-will during value-based risky decisions: a pilot study,cognition_social,B
 biorxiv:10.64898/2026.07.31.742027,backlog,medium,,2026-10-02T01:37:28+00:00,Reduced Microtubule Polyglutamylation Perturbs Neuronal Function and Accelerates Tau-Induced Neurodegeneration,cognition_social,B
 biorxiv:10.64898/2026.08.04.742761,backlog,medium,,2026-09-28T00:33:07+00:00,Presynaptic mechanism of epileptiform activities in forward-programmed human excitatory neuronal networks,cognition_social,B
@@ -574,6 +576,7 @@ biorxiv:10.64898/2026.09.01.748526,backlog,medium,,2026-09-12T23:57:10+00:00,The
 biorxiv:10.64898/2026.09.01.748702,backlog,medium,,2026-09-12T23:57:10+00:00,Striatal dopamine dynamics across temporal scales in brain-specific Atp2a2 heterozygous knockout mice during reward conditioning,cognition_social,B
 biorxiv:10.64898/2026.09.02.26362017,backlog,medium,,2026-09-12T00:11:42+00:00,A Time-Dependent Diffusion MRI Framework for Clinical Characterisation of Human Brain Cellular Architecture,cognition_social,B
 biorxiv:10.64898/2026.09.02.748934,backlog,medium,,2026-09-22T00:43:20+00:00,Fully automated open-source analysis and interactive visualization of magnetic resonance spectroscopic imaging (MRSI) data in Osprey-MRSI,cognition_social,B
+biorxiv:10.64898/2026.09.06.749693,backlog,medium,,2026-12-03T21:27:24+00:00,Dynamic hippocampal and cortical signatures of naturalistic event memory,cognition_social,B
 biorxiv:10.64898/2026.09.06.749703,backlog,medium,,2026-09-19T00:10:51+00:00,Toward standardized behavioral analysis in IntelliCage experiments,cognition_social,B
 biorxiv:10.64898/2026.09.07.26361905,backlog,medium,,2026-09-21T00:09:14+00:00,"Language, perceived discrimination and barriers to complaint use: sub-Saharan African immigrants' healthcare experiences in Oslo, a qualitative interview study",cognition_social,B
 biorxiv:10.64898/2026.09.07.749795,backlog,medium,,2026-09-20T00:04:23+00:00,ESCRT-I Inhibition Protects against NMDAR Hypofunction and Restores Synaptic Homeostasis in a Cellular Model of Schizophrenia,cognition_social,B
@@ -621,11 +624,14 @@ biorxiv:10.64898/2026.10.16.759681,backlog,medium,,2026-10-26T00:08:59+00:00,The
 biorxiv:10.64898/2026.10.16.759686,backlog,medium,,2026-10-26T00:08:59+00:00,Oxytocin modulates behavioral economic and dopaminergic measures of motivation to seek intravenous oxycodone in rats,cognition_social,B
 biorxiv:10.64898/2026.10.17.759791,backlog,medium,,2026-10-26T00:08:59+00:00,A Mechanistic Theory Unifying Value and Schema in the Prefrontal Cortex,cognition_social,B
 biorxiv:10.64898/2026.10.17.759837,backlog,medium,,2026-10-26T00:08:59+00:00,Temporal modulation of cortical parvalbumin and somatostatin neurons shapes network activation and adaptation during microstimulation,cognition_social,B
+biorxiv:10.64898/2026.11.10.765546,backlog,medium,,2026-12-03T21:27:24+00:00,Understanding robustness and enabling remediation of neuroimaging-based deep neural networks for digital security: Semantic segmentation of brain tumors as illustrative study,cognition_social,B
 biorxiv:10.64898/2026.11.11.765869,backlog,medium,,2026-11-23T02:32:31+00:00,Distal inhibition is recruited for action but not sensation in the primate superior colliculus,cognition_social,B
+biorxiv:10.64898/2026.11.11.766001,backlog,medium,,2026-12-03T21:27:24+00:00,Sex-Related Associations Between Precuneus Volume and Subjective-Objective Memory Discrepancy in Amyloid-Positive Individuals,cognition_social,B
 biorxiv:10.64898/2026.11.11.766044,backlog,medium,,2026-11-23T02:32:31+00:00,Early visual experience contributes to the calibration of higher-order body representations,cognition_social,B
 biorxiv:10.64898/2026.11.12.766205,backlog,medium,,2026-11-23T02:32:31+00:00,Cerebellar transcranial AC stimulation produces frequency and phase-dependent changes in Purkinje cell complex spike waveform,cognition_social,B
 biorxiv:10.64898/2026.11.13.762800,backlog,medium,,2026-11-23T02:32:31+00:00,"Partially shared representational space for vision and language across objects, scenes, and visual events",cognition_social,B
 biorxiv:10.64898/2026.11.13.766189,backlog,medium,,2026-11-23T02:32:31+00:00,"Variable penetrance of schizophrenia in 22q11.2 deletion syndrome is associated with impaired, but reversible, neuronal mitophagy.",cognition_social,B
+biorxiv:10.64898/2026.11.18.767490,backlog,medium,,2026-12-03T21:27:24+00:00,Baseline Predictors of Craving Reduction Following Non-Invasive Neuromodulation: A Computational Modeling Approach,cognition_social,B
 classic:architecture:cache-coherence-and-shared-memory-multiprocessors,backlog,medium,,2026-07-09T09:46:00+00:00,Cache coherence and shared-memory multiprocessors,architecture,B
 classic:architecture:the-memory-hierarchy-and-locality,backlog,medium,,2026-07-09T09:46:00+00:00,The memory hierarchy and locality,architecture,B
 classic:cognition:attention-and-working-memory,backlog,medium,,2026-07-09T09:46:00+00:00,Attention and working memory,cognition,B

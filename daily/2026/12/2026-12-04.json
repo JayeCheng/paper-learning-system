@@ -1,0 +1,512 @@
+{
+  "date": "2026-12-04",
+  "frontend_entry": "data/public/latest.json",
+  "generated_at": "2026-12-03T21:27:24+00:00",
+  "generated_paths": {
+    "exports_csv": "data/exports/papers.csv",
+    "exports_daily_csv": "data/exports/daily_papers.csv",
+    "exports_jsonl": "data/exports/papers.jsonl",
+    "exports_notes_index": "data/exports/notes_index.csv",
+    "exports_reading_status": "data/exports/reading_status.csv",
+    "json": "daily/2026/12/2026-12-04.json",
+    "markdown": "daily/2026/12/2026-12-04.md",
+    "public_curriculum_progress": "data/public/curriculum_progress.json",
+    "public_daily_index": "data/public/daily_index.json",
+    "public_knowledge_graph": "data/public/knowledge_graph.json",
+    "public_latest": "data/public/latest.json",
+    "public_notes_index": "data/public/notes_index.json",
+    "public_papers_index": "data/public/papers_index.json",
+    "public_reading_status": "data/public/reading_status.json",
+    "state_notes_index": "data/state/notes_index.json",
+    "state_papers": "data/state/papers.jsonl",
+    "state_reading_status": "data/state/reading_status.json",
+    "state_run_history": "data/state/run_history.json"
+  },
+  "knowledge_graph_delta": [
+    "paper:biorxiv:10.64898/2026.11.18.767490",
+    "paper:biorxiv:10.1101/2023.10.14.562359",
+    "paper:biorxiv:10.64898/2026.11.10.765546",
+    "paper:biorxiv:10.64898/2026.09.06.749693",
+    "paper:biorxiv:10.64898/2026.11.11.766001",
+    "paper:biorxiv:10.64898/2026.07.12.738091"
+  ],
+  "learning_route_position": "v0.4 GitHub-owned note bridge",
+  "next_actions": [
+    "Review S-level candidate",
+    "Update reading status after skim",
+    "Promote durable concepts into the knowledge graph"
+  ],
+  "papers": [
+    {
+      "abstract": "BackgroundAlcohol craving is a clinically relevant symptom with an established neurobiological basis and has emerged as a treatment target. Non-invasive neuromodulation has shown potential for reducing craving, but substantial inter-individual variability in response is a pervasive challenge. This study examined whether baseline computational parameters predicted treatment response following neuromodulation. MethodsThis secondary analysis of an open-label, randomized trial included 58 individuals with subclinical alcohol use who received transcutaneous auricular vagus nerve stimulation (taVNS), transcranial photobiomodulation (tPBM), or combined taVNS + tPBM for five weeks. Baseline computational measures from Delay Discounting, Choice under Risk and Ambiguity, and Loss Aversion Tasks were examined as predictors of treatment response. Elastic net regularization was used to identify markers associated with Reliable Change Index (RCI)-defined responder status, alongside demographic variables, intervention condition, and baseline craving. ResultsOf the 58 participants, 24 were classified as treatment responders. The elastic net model showed a mean test AUC of 0.66 across 1,000 iterations, indicating modest predictive performance. Baseline craving, intervention condition, age, sex, and computational modeling parameters contributed to responder status: Higher loss aversion and lower risk sensitivity were associated with a greater likelihood of responder status. ConclusionsBaseline computational measures, particularly loss aversion and risk sensitivity, may serve as candidate behavioral markers associated with craving reduction following non-invasive neuromodulation. Given the open-label design, these findings represent an initial proof-of-concept. Future sham-controlled studies are needed to determine whether these parameters are associated with stimulation-specific responses or more general susceptibility to behavioral change. Clinical trial registrationThe trial was registered at ClinicalTrials.gov (NCT07071493).",
+      "authors": [
+        "Kang, J.",
+        "Choi, J.-S.",
+        "Jung, Y.-C.",
+        "Kim, M.",
+        "Park, M.",
+        "Kwon, M.",
+        "Lee, Y.",
+        "Chung, D.",
+        "Ahn, W.-Y."
+      ],
+      "categories": [
+        "neuroscience"
+      ],
+      "citation_count": 0,
+      "classic_status": null,
+      "code_url": null,
+      "deep_read_note_url": null,
+      "difficulty": null,
+      "enrichment_sources": [
+        "semantic_scholar"
+      ],
+      "existing_note_url": null,
+      "external_ids": {
+        "CorpusId": "296433267",
+        "DOI": "10.64898/2026.11.18.767490"
+      },
+      "field": "Neuroscience",
+      "fields_of_study": [
+        "Neuroscience"
+      ],
+      "id": "biorxiv:10.64898/2026.11.18.767490",
+      "identifiers": {
+        "CorpusId": "296433267",
+        "DOI": "10.64898/2026.11.18.767490",
+        "doi": "10.64898/2026.11.18.767490",
+        "server": "biorxiv"
+      },
+      "influential_citation_count": 0,
+      "institutions": [],
+      "latest_note_url": null,
+      "note_count": 0,
+      "open_access_pdf_url": "https://doi.org/10.64898/2026.11.18.767490",
+      "pdf_url": null,
+      "project_url": null,
+      "published_at": "2026-11-27",
+      "published_date": "2026-11-27",
+      "reading_advice": "save_for_later",
+      "reading_status": "backlog",
+      "recommendation_level": "B",
+      "score": 0.6755,
+      "scores": {
+        "classic_value": 0.35,
+        "engineering_transferability": 0.48,
+        "recency": 0.78,
+        "source_quality": 0.83,
+        "total": 0.6755,
+        "user_relevance": 0.75
+      },
+      "selected_for_s_level": false,
+      "source": "biorxiv",
+      "source_group": "cognition_social",
+      "source_type": "recent_7d",
+      "source_url": "https://doi.org/10.64898/2026.11.18.767490",
+      "suggested_note_title": null,
+      "suggested_note_type": null,
+      "tags": [
+        "neuroscience",
+        "cognition_social",
+        "biorxiv"
+      ],
+      "title": "Baseline Predictors of Craving Reduction Following Non-Invasive Neuromodulation: A Computational Modeling Approach",
+      "title_zh": null,
+      "topics": [
+        "cognition"
+      ],
+      "url": "https://doi.org/10.64898/2026.11.18.767490",
+      "venue": "bioRxiv",
+      "why_recommended": "Ranked by source quality signal across configured topics."
+    },
+    {
+      "abstract": "Pathogenic variants of the sodium-activated potassium channel KNa1.1 have been reported in multiple epileptic disorders. However, whether and how KNa1.1 channel is involved in epileptogenesis after traumatic brain injury (TBI) remains unknown. Firstly, we used behavioral monitoring and EEG recording to examine physiological property, spontaneous seizure activity, and seizure susceptibility after TBI. We explored the changes of KNa1.1 channel following TBI, including changes of subcellular distribution and expression pattern. Meanwhile, we performed patch-clamp recording to detect the neuronal excitability. Furthermore, we built TBI model using kcnt1-/- mice and compared seizure susceptibility and electrophysiological properties with those of wild-type mice. We found severity-dependent seizure susceptibility in different degree of injured mice. Meanwhile, increased neuronal expression of KNa1.1 channel around the lesion was also observed following TBI, accompanied by a reduced firing rate of interneurons and imbalanced excitation and inhibition (E/I). Although the maximum frequency of action potential of kcnt1-/- neurons was increased, kcnt1-/- mice displayed decreased seizure susceptibility to the pentylenetetrazole (PTZ) after TBI. In kcnt1-/- mice, TBI did not significantly alter afterhyperpolarization amplitude or action-potential firing frequency in pyramidal neurons or interneurons; although the frequencies of both sEPSCs and sIPSCs increased, the E/I ratio remained unchanged. Taken together, this study suggests that enhancedKNa1.1 expression after TBI contributes to disputed E/I balance and seizure susceptibility, and that KNa1.1 might be a potential therapeutic target for reducing seizure susceptibility after TBI.",
+      "authors": [
+        "Liu, R.",
+        "Sun, L.",
+        "Du, L.",
+        "Yu, L.",
+        "Pei, P.",
+        "Guo, X.",
+        "Jia, M.",
+        "Wang, Q.",
+        "Wu, J."
+      ],
+      "categories": [
+        "neuroscience"
+      ],
+      "citation_count": null,
+      "classic_status": null,
+      "code_url": null,
+      "deep_read_note_url": null,
+      "difficulty": null,
+      "enrichment_sources": [],
+      "existing_note_url": null,
+      "external_ids": {
+        "DOI": "10.1101/2023.10.14.562359"
+      },
+      "field": null,
+      "fields_of_study": [
+        "Neuroscience"
+      ],
+      "id": "biorxiv:10.1101/2023.10.14.562359",
+      "identifiers": {
+        "DOI": "10.1101/2023.10.14.562359",
+        "doi": "10.1101/2023.10.14.562359",
+        "server": "biorxiv"
+      },
+      "influential_citation_count": null,
+      "institutions": [],
+      "latest_note_url": null,
+      "note_count": 0,
+      "open_access_pdf_url": null,
+      "pdf_url": null,
+      "project_url": null,
+      "published_at": "2026-11-27",
+      "published_date": "2026-11-27",
+      "reading_advice": "save_for_later",
+      "reading_status": "backlog",
+      "recommendation_level": "B",
+      "score": 0.653,
+      "scores": {
+        "classic_value": 0.35,
+        "engineering_transferability": 0.48,
+        "recency": 0.78,
+        "source_quality": 0.68,
+        "total": 0.653,
+        "user_relevance": 0.75
+      },
+      "selected_for_s_level": false,
+      "source": "biorxiv",
+      "source_group": "cognition_social",
+      "source_type": "recent_7d",
+      "source_url": "https://doi.org/10.1101/2023.10.14.562359",
+      "suggested_note_title": null,
+      "suggested_note_type": null,
+      "tags": [
+        "neuroscience",
+        "cognition_social",
+        "biorxiv"
+      ],
+      "title": "Enhanced KNa1.1 Channel Underlies Cortical Hyperexcitability and Seizure Susceptibility after Traumatic Brain Injury",
+      "title_zh": null,
+      "topics": [
+        "cognition"
+      ],
+      "url": "https://doi.org/10.1101/2023.10.14.562359",
+      "venue": "bioRxiv",
+      "why_recommended": "Ranked by recency signal across configured topics."
+    },
+    {
+      "abstract": "BackgroundApplications of deep learning models in neuroimaging have significantly advanced translational neuroscience, offering substantial benefits to human health. However, recent cybersecurity threats have undermined the reliability of digital neuroscience tools, posing challenges to the clinical neuroscience community. A critical issue is the automated semantic segmentation of malignant or premalignant brain tumors, essential for neurosurgery and radiotherapy planning. New methodsThis study investigates the robustness of customary deep learning models such as Convolutional Neural Networks (CNNs) and more recent Vision Transformers (ViTs) in semantic segmentation against adversarial attacks. We assess the performance of CNNs and ViTs under ideal nonhostile conditions and then under cybersecurity threats. ResultsOur findings reveal that while CNNs perform well in ideal conditions, their efficiency sharply declines under adversarial perturbations. In contrast, ViTs maintain their segmentation performance even when subjected to adversarial attacks. This study is the first to apply Visual Transformers for cybersecurity challenge, leveraging advanced capabilities of VITs to enhance robustness against digital perturbations. Comparison with existing methodsCompared to CNNs, which are widely used for neuroimages but vulnerable to adversarial attacks, ViTs demonstrate superior resilience. Our research highlights that ViTs are as effective as CNNs under ideal conditions but offer enhanced protection from cybersecurity angle, making them a more robust choice for neuroimaging applications. ConclusionOur results indicate that for large-scale segmentation operation in neuroimaging, such as lesion segmentation tasks, ViT-based models should be preferred over CNN-based models. This shift could provide inherent protection against prevalent digital threats, ensuring more reliable and secure neuroimaging diagnostics.",
+      "authors": [
+        "Mankar, M.",
+        "Roy, B.",
+        "Roy, P. K."
+      ],
+      "categories": [
+        "neuroscience"
+      ],
+      "citation_count": null,
+      "classic_status": null,
+      "code_url": null,
+      "deep_read_note_url": null,
+      "difficulty": null,
+      "enrichment_sources": [],
+      "existing_note_url": null,
+      "external_ids": {
+        "DOI": "10.64898/2026.11.10.765546"
+      },
+      "field": null,
+      "fields_of_study": [
+        "Neuroscience"
+      ],
+      "id": "biorxiv:10.64898/2026.11.10.765546",
+      "identifiers": {
+        "DOI": "10.64898/2026.11.10.765546",
+        "doi": "10.64898/2026.11.10.765546",
+        "server": "biorxiv"
+      },
+      "influential_citation_count": null,
+      "institutions": [],
+      "latest_note_url": null,
+      "note_count": 0,
+      "open_access_pdf_url": null,
+      "pdf_url": null,
+      "project_url": null,
+      "published_at": "2026-11-27",
+      "published_date": "2026-11-27",
+      "reading_advice": "save_for_later",
+      "reading_status": "backlog",
+      "recommendation_level": "B",
+      "score": 0.653,
+      "scores": {
+        "classic_value": 0.35,
+        "engineering_transferability": 0.48,
+        "recency": 0.78,
+        "source_quality": 0.68,
+        "total": 0.653,
+        "user_relevance": 0.75
+      },
+      "selected_for_s_level": false,
+      "source": "biorxiv",
+      "source_group": "cognition_social",
+      "source_type": "recent_7d",
+      "source_url": "https://doi.org/10.64898/2026.11.10.765546",
+      "suggested_note_title": null,
+      "suggested_note_type": null,
+      "tags": [
+        "neuroscience",
+        "cognition_social",
+        "biorxiv"
+      ],
+      "title": "Understanding robustness and enabling remediation of neuroimaging-based deep neural networks for digital security: Semantic segmentation of brain tumors as illustrative study",
+      "title_zh": null,
+      "topics": [
+        "cognition"
+      ],
+      "url": "https://doi.org/10.64898/2026.11.10.765546",
+      "venue": "bioRxiv",
+      "why_recommended": "Ranked by recency signal across configured topics."
+    },
+    {
+      "abstract": "Remembering temporally extended experiences requires integrating information over time into coherent event representations that can be stored and later retrieved. This process places changing demands on memory as an event unfolds: event representations must be reset at the beginning, connected into a unified model during the event, and stored in long-term memory at the end. We hypothesized that oscillatory dynamics, by coordinating communication across regions and organizing neural activity in time, provide a flexible mechanism for meeting these changing demands. However, most evidence comes from discrete-stimulus paradigms, leaving unclear how they support continuous experience. We recorded intracranial electroencephalography (iEEG) while participants watched a movie and later freely recalled it, and tested how power, phase synchrony and alignment at the beginning, middle, and end of each event related to subsequent memory. At beginnings, remembered events showed reduced gamma power and increased hippocampal-frontal synchrony. Within an event, memory was predicted by increasing temporal gamma power and hippocampal-temporal gamma synchrony, consistent with progressive binding of information. At event endings, memory was reflected by increased hippocampal theta power and phase resetting. Together these results provide a new perspective on how the brain supports memory in naturalistic settings, showing that it does not rest on one sustained encoding state. Instead, it requires temporal coordination of oscillatory states across brain regions and event phases, in which stable states support ongoing representation while transient, boundary-driven reorganization of hippocampal-cortical networks switches the system between storing the completed event and encoding the next. Significance StatementTheories about how brain rhythms support memory have assumed a single optimal brain state for encoding new information, based on studies presenting discrete items, such as words or images. Real-world experience, however, is continuous: events unfold over time and are encoded as connected memory traces. By recording electrical brain activity while patients watched and recalled a 50-minute film, we find that remembering an event depends not on one static encoding state but on a dynamic sequence of brain rhythms and hippocampal-cortical coordination that change as the event begins, unfolds, and ends. These findings show that previous discrete-item paradigms capture only a snapshot of one step in memory formation and reveal how the brain converts continuous experience into lasting memories.",
+      "authors": [
+        "Silva, M.",
+        "Wu, X.",
+        "Sabio, M.",
+        "Conde-Blanco, E.",
+        "Roldan, P.",
+        "Donaire, A.",
+        "Carreno, M.",
+        "Fuentemilla, L.",
+        "Baldassano, C.",
+        "Jacobs, J."
+      ],
+      "categories": [
+        "neuroscience"
+      ],
+      "citation_count": null,
+      "classic_status": null,
+      "code_url": null,
+      "deep_read_note_url": null,
+      "difficulty": null,
+      "enrichment_sources": [],
+      "existing_note_url": null,
+      "external_ids": {
+        "DOI": "10.64898/2026.09.06.749693"
+      },
+      "field": null,
+      "fields_of_study": [
+        "Neuroscience"
+      ],
+      "id": "biorxiv:10.64898/2026.09.06.749693",
+      "identifiers": {
+        "DOI": "10.64898/2026.09.06.749693",
+        "doi": "10.64898/2026.09.06.749693",
+        "server": "biorxiv"
+      },
+      "influential_citation_count": null,
+      "institutions": [],
+      "latest_note_url": null,
+      "note_count": 0,
+      "open_access_pdf_url": null,
+      "pdf_url": null,
+      "project_url": null,
+      "published_at": "2026-11-27",
+      "published_date": "2026-11-27",
+      "reading_advice": "save_for_later",
+      "reading_status": "backlog",
+      "recommendation_level": "B",
+      "score": 0.653,
+      "scores": {
+        "classic_value": 0.35,
+        "engineering_transferability": 0.48,
+        "recency": 0.78,
+        "source_quality": 0.68,
+        "total": 0.653,
+        "user_relevance": 0.75
+      },
+      "selected_for_s_level": false,
+      "source": "biorxiv",
+      "source_group": "cognition_social",
+      "source_type": "recent_7d",
+      "source_url": "https://doi.org/10.64898/2026.09.06.749693",
+      "suggested_note_title": null,
+      "suggested_note_type": null,
+      "tags": [
+        "neuroscience",
+        "cognition_social",
+        "biorxiv"
+      ],
+      "title": "Dynamic hippocampal and cortical signatures of naturalistic event memory",
+      "title_zh": null,
+      "topics": [
+        "cognition"
+      ],
+      "url": "https://doi.org/10.64898/2026.09.06.749693",
+      "venue": "bioRxiv",
+      "why_recommended": "Ranked by recency signal across configured topics."
+    },
+    {
+      "abstract": "INTRODUCTIONThe precuneus, a metamemory-related parietal region with sex-specific vulnerability in Alzheimers disease (AD), may contribute to reduced insight of memory deficit. We investigated whether precuneus structural integrity explained sex differences in subjective-objective memory discrepancy. METHODSPrecuneus volumes, as well as three other control regions, were acquired in 350 A{beta}+ and 310 A{beta}-participants from the ADNI dataset to quantify within-individual changes in subjective-objective memory discrepancy across AD progression. RESULTSA{beta}+ participants exhibited steeper objective memory decline ({beta} = -0.446, p < 0.001) despite stable subjective complaints ({beta} = -0.027, p = 0.587), resulting in a widening subjective-objective memory discrepancy ({beta} = 0.317, p < 0.001). In this group, only precuneus atrophy showed a sex-dependent association with discrepancy ({beta} = 0.508, p = 0.002), a finding absent in the A{beta}- group or other brain regions. DISCUSSIONThe precuneus represents a neuroanatomical substrate associated with sex-related differences in metacognitive vulnerability in A{beta}+ individuals.",
+      "authors": [
+        "Akzam-Ouellette, M.-A.",
+        "Fonov, V.",
+        "Rajabli, R.",
+        "Sharp, M.",
+        "Collins, D. L.",
+        "the Alzheimers Disease Neuroimaging Initiative,"
+      ],
+      "categories": [
+        "neuroscience"
+      ],
+      "citation_count": null,
+      "classic_status": null,
+      "code_url": null,
+      "deep_read_note_url": null,
+      "difficulty": null,
+      "enrichment_sources": [],
+      "existing_note_url": null,
+      "external_ids": {
+        "DOI": "10.64898/2026.11.11.766001"
+      },
+      "field": null,
+      "fields_of_study": [
+        "Neuroscience"
+      ],
+      "id": "biorxiv:10.64898/2026.11.11.766001",
+      "identifiers": {
+        "DOI": "10.64898/2026.11.11.766001",
+        "doi": "10.64898/2026.11.11.766001",
+        "server": "biorxiv"
+      },
+      "influential_citation_count": null,
+      "institutions": [],
+      "latest_note_url": null,
+      "note_count": 0,
+      "open_access_pdf_url": null,
+      "pdf_url": null,
+      "project_url": null,
+      "published_at": "2026-11-27",
+      "published_date": "2026-11-27",
+      "reading_advice": "save_for_later",
+      "reading_status": "backlog",
+      "recommendation_level": "B",
+      "score": 0.653,
+      "scores": {
+        "classic_value": 0.35,
+        "engineering_transferability": 0.48,
+        "recency": 0.78,
+        "source_quality": 0.68,
+        "total": 0.653,
+        "user_relevance": 0.75
+      },
+      "selected_for_s_level": false,
+      "source": "biorxiv",
+      "source_group": "cognition_social",
+      "source_type": "recent_7d",
+      "source_url": "https://doi.org/10.64898/2026.11.11.766001",
+      "suggested_note_title": null,
+      "suggested_note_type": null,
+      "tags": [
+        "neuroscience",
+        "cognition_social",
+        "biorxiv"
+      ],
+      "title": "Sex-Related Associations Between Precuneus Volume and Subjective-Objective Memory Discrepancy in Amyloid-Positive Individuals",
+      "title_zh": null,
+      "topics": [
+        "cognition"
+      ],
+      "url": "https://doi.org/10.64898/2026.11.11.766001",
+      "venue": "bioRxiv",
+      "why_recommended": "Ranked by recency signal across configured topics."
+    },
+    {
+      "abstract": "Cognitive restructuring, the process of identifying and challenging negative thoughts, is a key technique in the treatment of depressive and anxiety disorders. However, findings regarding its underlying neural circuitry remain inconsistent, potentially reflecting opposing effects of depressive and anxiety symptomatology that obscure disorder-specific dysfunction. A transdiagnostic sample of 73 clinical participants, predominantly with depressive or anxiety disorders, and 70 healthy controls completed a cognitive restructuring paradigm during 7 Tesla functional magnetic resonance imaging (fMRI). We undertook a multimodal characterisation of the restructuring process, integrating behavioural, physiological, and neuroimaging measures. Group-level fMRI analyses examined how depressive and anxiety symptom severity related to brain activation, while dynamic causal modelling characterised the directional neural influences between implicated regions. During challenging compared to repeating statements, greater depressive symptoms were associated with reduced left dorsolateral prefrontal cortex (dlPFC) activation. Conversely, greater anxiety symptoms were associated with greater dlPFC activation. Effective connectivity results revealed that depressive symptoms were associated with greater inhibition from the left ventrolateral prefrontal cortex (vlPFC) to the ventromedial prefrontal cortex, whereas anxiety symptoms were associated with greater excitation from the left dlPFC to amygdala and greater inhibition from the left vlPFC to amygdala. These symptoms additionally demonstrated a differential relationship with heart rate. While clinical participants modified negative beliefs as effectively as healthy controls, depressive and anxiety symptoms were associated with differential neural signatures during restructuring. This suggests that cognitive behavioural therapy may engage partially distinct mechanisms depending on symptom profile.",
+      "authors": [
+        "Jamieson, A. J.",
+        "Steward, T.",
+        "Felmingham, K. L.",
+        "Davey, C. G.",
+        "Ince, S.",
+        "Agathos, J. A.",
+        "Moffat, B. A.",
+        "Glarin, R. K.",
+        "Harrison, B. J."
+      ],
+      "categories": [
+        "neuroscience"
+      ],
+      "citation_count": null,
+      "classic_status": null,
+      "code_url": null,
+      "deep_read_note_url": null,
+      "difficulty": null,
+      "enrichment_sources": [],
+      "existing_note_url": null,
+      "external_ids": {
+        "DOI": "10.64898/2026.07.12.738091"
+      },
+      "field": null,
+      "fields_of_study": [
+        "Neuroscience"
+      ],
+      "id": "biorxiv:10.64898/2026.07.12.738091",
+      "identifiers": {
+        "DOI": "10.64898/2026.07.12.738091",
+        "doi": "10.64898/2026.07.12.738091",
+        "server": "biorxiv"
+      },
+      "influential_citation_count": null,
+      "institutions": [],
+      "latest_note_url": null,
+      "note_count": 0,
+      "open_access_pdf_url": null,
+      "pdf_url": null,
+      "project_url": null,
+      "published_at": "2026-11-27",
+      "published_date": "2026-11-27",
+      "reading_advice": "save_for_later",
+      "reading_status": "backlog",
+      "recommendation_level": "B",
+      "score": 0.653,
+      "scores": {
+        "classic_value": 0.35,
+        "engineering_transferability": 0.48,
+        "recency": 0.78,
+        "source_quality": 0.68,
+        "total": 0.653,
+        "user_relevance": 0.75
+      },
+      "selected_for_s_level": false,
+      "source": "biorxiv",
+      "source_group": "cognition_social",
+      "source_type": "recent_7d",
+      "source_url": "https://doi.org/10.64898/2026.07.12.738091",
+      "suggested_note_title": null,
+      "suggested_note_type": null,
+      "tags": [
+        "neuroscience",
+        "cognition_social",
+        "biorxiv"
+      ],
+      "title": "Mapping the neural circuitry of cognitive restructuring in depressive and anxiety disorders",
+      "title_zh": null,
+      "topics": [
+        "cognition"
+      ],
+      "url": "https://doi.org/10.64898/2026.07.12.738091",
+      "venue": "bioRxiv",
+      "why_recommended": "Ranked by recency signal across configured topics."
+    }
+  ],
+  "public_json_version": "0.4",
+  "s_level_candidate_ids": [],
+  "s_level_paper_id": null,
+  "source_mode_summary": {
+    "recent_7d": 6
+  },
+  "summary": "Selected 6 papers: 6 recent candidates and 0 classic fallback items."
+}

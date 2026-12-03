@@ -4503,6 +4503,18 @@
     {
       "confidence": 0.5,
       "relation": "related_to",
+      "source": "biorxiv:10.1101/2023.10.14.562359",
+      "target": "cognition"
+    },
+    {
+      "confidence": 0.5,
+      "relation": "related_to",
+      "source": "biorxiv:10.1101/2023.10.14.562359",
+      "target": "cognition_social"
+    },
+    {
+      "confidence": 0.5,
+      "relation": "related_to",
       "source": "biorxiv:10.1101/2024.03.07.583890",
       "target": "cognition"
     },
@@ -5043,6 +5055,18 @@
     {
       "confidence": 0.5,
       "relation": "related_to",
+      "source": "biorxiv:10.64898/2026.07.12.738091",
+      "target": "cognition"
+    },
+    {
+      "confidence": 0.5,
+      "relation": "related_to",
+      "source": "biorxiv:10.64898/2026.07.12.738091",
+      "target": "cognition_social"
+    },
+    {
+      "confidence": 0.5,
+      "relation": "related_to",
       "source": "biorxiv:10.64898/2026.07.12.738094",
       "target": "cognition"
     },
@@ -5314,6 +5338,18 @@
       "confidence": 0.5,
       "relation": "related_to",
       "source": "biorxiv:10.64898/2026.09.02.748934",
+      "target": "cognition_social"
+    },
+    {
+      "confidence": 0.5,
+      "relation": "related_to",
+      "source": "biorxiv:10.64898/2026.09.06.749693",
+      "target": "cognition"
+    },
+    {
+      "confidence": 0.5,
+      "relation": "related_to",
+      "source": "biorxiv:10.64898/2026.09.06.749693",
       "target": "cognition_social"
     },
     {
@@ -5883,6 +5919,18 @@
     {
       "confidence": 0.5,
       "relation": "related_to",
+      "source": "biorxiv:10.64898/2026.11.10.765546",
+      "target": "cognition"
+    },
+    {
+      "confidence": 0.5,
+      "relation": "related_to",
+      "source": "biorxiv:10.64898/2026.11.10.765546",
+      "target": "cognition_social"
+    },
+    {
+      "confidence": 0.5,
+      "relation": "related_to",
       "source": "biorxiv:10.64898/2026.11.11.765869",
       "target": "cognition"
     },
@@ -5890,6 +5938,18 @@
       "confidence": 0.5,
       "relation": "related_to",
       "source": "biorxiv:10.64898/2026.11.11.765869",
+      "target": "cognition_social"
+    },
+    {
+      "confidence": 0.5,
+      "relation": "related_to",
+      "source": "biorxiv:10.64898/2026.11.11.766001",
+      "target": "cognition"
+    },
+    {
+      "confidence": 0.5,
+      "relation": "related_to",
+      "source": "biorxiv:10.64898/2026.11.11.766001",
       "target": "cognition_social"
     },
     {
@@ -5938,6 +5998,18 @@
       "confidence": 0.5,
       "relation": "related_to",
       "source": "biorxiv:10.64898/2026.11.13.766189",
+      "target": "cognition_social"
+    },
+    {
+      "confidence": 0.5,
+      "relation": "related_to",
+      "source": "biorxiv:10.64898/2026.11.18.767490",
+      "target": "cognition"
+    },
+    {
+      "confidence": 0.5,
+      "relation": "related_to",
+      "source": "biorxiv:10.64898/2026.11.18.767490",
       "target": "cognition_social"
     },
     {
@@ -10210,6 +10282,14 @@
       "type": "paper"
     },
     {
+      "id": "biorxiv:10.1101/2023.10.14.562359",
+      "label": "Enhanced KNa1.1 Channel Underlies Cortical Hyperexcitability and Seizure Susceptibility after Traumatic Brain Injury",
+      "topics": [
+        "cognition"
+      ],
+      "type": "paper"
+    },
+    {
       "id": "biorxiv:10.1101/2024.03.07.583890",
       "label": "Computation or Weight Adaptation? Rethinking the Role of Plasticity in Learning",
       "topics": [
@@ -10570,6 +10650,14 @@
       "type": "paper"
     },
     {
+      "id": "biorxiv:10.64898/2026.07.12.738091",
+      "label": "Mapping the neural circuitry of cognitive restructuring in depressive and anxiety disorders",
+      "topics": [
+        "cognition"
+      ],
+      "type": "paper"
+    },
+    {
       "id": "biorxiv:10.64898/2026.07.12.738094",
       "label": "Neural correlates of the subjective experience of free-will during value-based risky decisions: a pilot study",
       "topics": [
@@ -10748,6 +10836,14 @@
     {
       "id": "biorxiv:10.64898/2026.09.02.748934",
       "label": "Fully automated open-source analysis and interactive visualization of magnetic resonance spectroscopic imaging (MRSI) data in Osprey-MRSI",
+      "topics": [
+        "cognition"
+      ],
+      "type": "paper"
+    },
+    {
+      "id": "biorxiv:10.64898/2026.09.06.749693",
+      "label": "Dynamic hippocampal and cortical signatures of naturalistic event memory",
       "topics": [
         "cognition"
       ],
@@ -11130,8 +11226,24 @@
       "type": "paper"
     },
     {
+      "id": "biorxiv:10.64898/2026.11.10.765546",
+      "label": "Understanding robustness and enabling remediation of neuroimaging-based deep neural networks for digital security: Semantic segmentation of brain tumors as illustrative study",
+      "topics": [
+        "cognition"
+      ],
+      "type": "paper"
+    },
+    {
       "id": "biorxiv:10.64898/2026.11.11.765869",
       "label": "Distal inhibition is recruited for action but not sensation in the primate superior colliculus",
+      "topics": [
+        "cognition"
+      ],
+      "type": "paper"
+    },
+    {
+      "id": "biorxiv:10.64898/2026.11.11.766001",
+      "label": "Sex-Related Associations Between Precuneus Volume and Subjective-Objective Memory Discrepancy in Amyloid-Positive Individuals",
       "topics": [
         "cognition"
       ],
@@ -11164,6 +11276,14 @@
     {
       "id": "biorxiv:10.64898/2026.11.13.766189",
       "label": "Variable penetrance of schizophrenia in 22q11.2 deletion syndrome is associated with impaired, but reversible, neuronal mitophagy.",
+      "topics": [
+        "cognition"
+      ],
+      "type": "paper"
+    },
+    {
+      "id": "biorxiv:10.64898/2026.11.18.767490",
+      "label": "Baseline Predictors of Craving Reduction Following Non-Invasive Neuromodulation: A Computational Modeling Approach",
       "topics": [
         "cognition"
       ],
@@ -11291,5 +11411,5 @@
     }
   ],
   "public_json_version": "0.4",
-  "updated_at": "2026-12-02T17:22:14+00:00"
+  "updated_at": "2026-12-03T21:27:24+00:00"
 }

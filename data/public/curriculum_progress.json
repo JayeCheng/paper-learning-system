@@ -23,7 +23,7 @@
         "arxiv:2609.36898v1",
         "arxiv:2611.24334v1"
       ],
-      "planned_count": 190
+      "planned_count": 196
     },
     {
       "completed_count": 0,
@@ -35,7 +35,7 @@
         "arxiv:2611.41383v1",
         "arxiv:2608.10839v1"
       ],
-      "planned_count": 212
+      "planned_count": 218
     },
     {
       "completed_count": 0,
@@ -74,5 +74,5 @@
       "planned_count": 16
     }
   ],
-  "updated_at": "2026-12-02T17:22:14+00:00"
+  "updated_at": "2026-12-03T21:27:24+00:00"
 }
