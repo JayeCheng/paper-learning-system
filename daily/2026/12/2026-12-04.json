@@ -1,7 +1,7 @@
 {
   "date": "2026-12-04",
   "frontend_entry": "data/public/latest.json",
-  "generated_at": "2026-12-03T21:27:24+00:00",
+  "generated_at": "2026-12-04T10:59:35+00:00",
   "generated_paths": {
     "exports_csv": "data/exports/papers.csv",
     "exports_daily_csv": "data/exports/daily_papers.csv",
@@ -23,12 +23,12 @@
     "state_run_history": "data/state/run_history.json"
   },
   "knowledge_graph_delta": [
-    "paper:biorxiv:10.64898/2026.11.18.767490",
-    "paper:biorxiv:10.1101/2023.10.14.562359",
-    "paper:biorxiv:10.64898/2026.11.10.765546",
-    "paper:biorxiv:10.64898/2026.09.06.749693",
-    "paper:biorxiv:10.64898/2026.11.11.766001",
-    "paper:biorxiv:10.64898/2026.07.12.738091"
+    "paper:arxiv:2612.06302v1",
+    "paper:arxiv:2612.06322v1",
+    "paper:arxiv:2612.06267v1",
+    "paper:arxiv:2612.06303v1",
+    "paper:arxiv:2612.06281v1",
+    "paper:arxiv:2612.05953v1"
   ],
   "learning_route_position": "v0.4 GitHub-owned note bridge",
   "next_actions": [
@@ -38,102 +38,19 @@
   ],
   "papers": [
     {
-      "abstract": "BackgroundAlcohol craving is a clinically relevant symptom with an established neurobiological basis and has emerged as a treatment target. Non-invasive neuromodulation has shown potential for reducing craving, but substantial inter-individual variability in response is a pervasive challenge. This study examined whether baseline computational parameters predicted treatment response following neuromodulation. MethodsThis secondary analysis of an open-label, randomized trial included 58 individuals with subclinical alcohol use who received transcutaneous auricular vagus nerve stimulation (taVNS), transcranial photobiomodulation (tPBM), or combined taVNS + tPBM for five weeks. Baseline computational measures from Delay Discounting, Choice under Risk and Ambiguity, and Loss Aversion Tasks were examined as predictors of treatment response. Elastic net regularization was used to identify markers associated with Reliable Change Index (RCI)-defined responder status, alongside demographic variables, intervention condition, and baseline craving. ResultsOf the 58 participants, 24 were classified as treatment responders. The elastic net model showed a mean test AUC of 0.66 across 1,000 iterations, indicating modest predictive performance. Baseline craving, intervention condition, age, sex, and computational modeling parameters contributed to responder status: Higher loss aversion and lower risk sensitivity were associated with a greater likelihood of responder status. ConclusionsBaseline computational measures, particularly loss aversion and risk sensitivity, may serve as candidate behavioral markers associated with craving reduction following non-invasive neuromodulation. Given the open-label design, these findings represent an initial proof-of-concept. Future sham-controlled studies are needed to determine whether these parameters are associated with stimulation-specific responses or more general susceptibility to behavioral change. Clinical trial registrationThe trial was registered at ClinicalTrials.gov (NCT07071493).",
+      "abstract": "Creativity is commonly understood as the production of content that is both novel and meaningful. While existing diffusion models can synthesize images that appear to generalize beyond the training data, their creative capacity remains limited. In this paper, we present a method for fine-tuning a diffusion model to generate highly creative image samples that extend beyond its initial output distribution. This is achieved by rewarding the model for generating images that are perceptually distant from its original outputs, using a distance function derived from the model itself. At the same time, we keep its distribution close to the pre-trained one through a KL penalty. Despite using no external supervision or reward functions, our model preserves the pre-trained model's image quality while producing highly novel samples. We further show that existing reinforcement-learning methods for diffusion-model post-training can fine-tune such models directly, as they optimize KL-regularized reward objectives of the same form. These off-the-shelf methods can therefore use the model's own novelty signal to amplify its creative capacity, making the process self-reinforcing. We demonstrate our method across settings ranging from a simple two-dimensional distribution and unconditional MNIST generation to a large-scale text-to-image model. Across these domains, the fine-tuned models produce outputs that depart from the typical generations of their pretrained counterparts while preserving coherent structure. The resulting models generate such outputs through standard sampling, eliminating the need for per-sample optimization or specialized inference-time steering.",
       "authors": [
-        "Kang, J.",
-        "Choi, J.-S.",
-        "Jung, Y.-C.",
-        "Kim, M.",
-        "Park, M.",
-        "Kwon, M.",
-        "Lee, Y.",
-        "Chung, D.",
-        "Ahn, W.-Y."
+        "Maya Vishnevsky",
+        "Shelly Golan",
+        "Guy Ohayon",
+        "Daniel Cohen-Or",
+        "Or Patashnik"
       ],
       "categories": [
-        "neuroscience"
-      ],
-      "citation_count": 0,
-      "classic_status": null,
-      "code_url": null,
-      "deep_read_note_url": null,
-      "difficulty": null,
-      "enrichment_sources": [
-        "semantic_scholar"
-      ],
-      "existing_note_url": null,
-      "external_ids": {
-        "CorpusId": "296433267",
-        "DOI": "10.64898/2026.11.18.767490"
-      },
-      "field": "Neuroscience",
-      "fields_of_study": [
-        "Neuroscience"
-      ],
-      "id": "biorxiv:10.64898/2026.11.18.767490",
-      "identifiers": {
-        "CorpusId": "296433267",
-        "DOI": "10.64898/2026.11.18.767490",
-        "doi": "10.64898/2026.11.18.767490",
-        "server": "biorxiv"
-      },
-      "influential_citation_count": 0,
-      "institutions": [],
-      "latest_note_url": null,
-      "note_count": 0,
-      "open_access_pdf_url": "https://doi.org/10.64898/2026.11.18.767490",
-      "pdf_url": null,
-      "project_url": null,
-      "published_at": "2026-11-27",
-      "published_date": "2026-11-27",
-      "reading_advice": "save_for_later",
-      "reading_status": "backlog",
-      "recommendation_level": "B",
-      "score": 0.6755,
-      "scores": {
-        "classic_value": 0.35,
-        "engineering_transferability": 0.48,
-        "recency": 0.78,
-        "source_quality": 0.83,
-        "total": 0.6755,
-        "user_relevance": 0.75
-      },
-      "selected_for_s_level": false,
-      "source": "biorxiv",
-      "source_group": "cognition_social",
-      "source_type": "recent_7d",
-      "source_url": "https://doi.org/10.64898/2026.11.18.767490",
-      "suggested_note_title": null,
-      "suggested_note_type": null,
-      "tags": [
-        "neuroscience",
-        "cognition_social",
-        "biorxiv"
-      ],
-      "title": "Baseline Predictors of Craving Reduction Following Non-Invasive Neuromodulation: A Computational Modeling Approach",
-      "title_zh": null,
-      "topics": [
-        "cognition"
-      ],
-      "url": "https://doi.org/10.64898/2026.11.18.767490",
-      "venue": "bioRxiv",
-      "why_recommended": "Ranked by source quality signal across configured topics."
-    },
-    {
-      "abstract": "Pathogenic variants of the sodium-activated potassium channel KNa1.1 have been reported in multiple epileptic disorders. However, whether and how KNa1.1 channel is involved in epileptogenesis after traumatic brain injury (TBI) remains unknown. Firstly, we used behavioral monitoring and EEG recording to examine physiological property, spontaneous seizure activity, and seizure susceptibility after TBI. We explored the changes of KNa1.1 channel following TBI, including changes of subcellular distribution and expression pattern. Meanwhile, we performed patch-clamp recording to detect the neuronal excitability. Furthermore, we built TBI model using kcnt1-/- mice and compared seizure susceptibility and electrophysiological properties with those of wild-type mice. We found severity-dependent seizure susceptibility in different degree of injured mice. Meanwhile, increased neuronal expression of KNa1.1 channel around the lesion was also observed following TBI, accompanied by a reduced firing rate of interneurons and imbalanced excitation and inhibition (E/I). Although the maximum frequency of action potential of kcnt1-/- neurons was increased, kcnt1-/- mice displayed decreased seizure susceptibility to the pentylenetetrazole (PTZ) after TBI. In kcnt1-/- mice, TBI did not significantly alter afterhyperpolarization amplitude or action-potential firing frequency in pyramidal neurons or interneurons; although the frequencies of both sEPSCs and sIPSCs increased, the E/I ratio remained unchanged. Taken together, this study suggests that enhancedKNa1.1 expression after TBI contributes to disputed E/I balance and seizure susceptibility, and that KNa1.1 might be a potential therapeutic target for reducing seizure susceptibility after TBI.",
-      "authors": [
-        "Liu, R.",
-        "Sun, L.",
-        "Du, L.",
-        "Yu, L.",
-        "Pei, P.",
-        "Guo, X.",
-        "Jia, M.",
-        "Wang, Q.",
-        "Wu, J."
-      ],
-      "categories": [
-        "neuroscience"
+        "cs.CV",
+        "cs.AI",
+        "cs.GR",
+        "cs.LG"
       ],
       "citation_count": null,
       "classic_status": null,
@@ -142,70 +59,80 @@
       "difficulty": null,
       "enrichment_sources": [],
       "existing_note_url": null,
-      "external_ids": {
-        "DOI": "10.1101/2023.10.14.562359"
-      },
+      "external_ids": {},
       "field": null,
-      "fields_of_study": [
-        "Neuroscience"
-      ],
-      "id": "biorxiv:10.1101/2023.10.14.562359",
+      "fields_of_study": [],
+      "id": "arxiv:2612.06302v1",
       "identifiers": {
-        "DOI": "10.1101/2023.10.14.562359",
-        "doi": "10.1101/2023.10.14.562359",
-        "server": "biorxiv"
+        "arxiv_id": "2612.06302v1"
       },
       "influential_citation_count": null,
       "institutions": [],
       "latest_note_url": null,
       "note_count": 0,
       "open_access_pdf_url": null,
-      "pdf_url": null,
-      "project_url": null,
-      "published_at": "2026-11-27",
-      "published_date": "2026-11-27",
-      "reading_advice": "save_for_later",
+      "pdf_url": "https://arxiv.org/pdf/2612.06302v1",
+      "project_url": "https://mayavishnevsky.github.io/reinforcing-creativity/",
+      "published_at": "2026-12-03",
+      "published_date": "2026-12-03",
+      "reading_advice": "quick_read",
       "reading_status": "backlog",
-      "recommendation_level": "B",
-      "score": 0.653,
+      "recommendation_level": "A",
+      "score": 0.817,
       "scores": {
         "classic_value": 0.35,
-        "engineering_transferability": 0.48,
-        "recency": 0.78,
-        "source_quality": 0.68,
-        "total": 0.653,
+        "engineering_transferability": 0.9500000000000001,
+        "recency": 1.0,
+        "source_quality": 0.78,
+        "total": 0.817,
         "user_relevance": 0.75
       },
       "selected_for_s_level": false,
-      "source": "biorxiv",
-      "source_group": "cognition_social",
-      "source_type": "recent_7d",
-      "source_url": "https://doi.org/10.1101/2023.10.14.562359",
+      "source": "arxiv",
+      "source_group": "gpu_graphics",
+      "source_type": "recent_24h",
+      "source_url": "http://arxiv.org/abs/2612.06302v1",
       "suggested_note_title": null,
       "suggested_note_type": null,
       "tags": [
-        "neuroscience",
-        "cognition_social",
-        "biorxiv"
+        "cs.CV",
+        "cs.AI",
+        "cs.GR",
+        "cs.LG"
       ],
-      "title": "Enhanced KNa1.1 Channel Underlies Cortical Hyperexcitability and Seizure Susceptibility after Traumatic Brain Injury",
+      "title": "Self-Reinforcing Creativity in Diffusion Generative Models",
       "title_zh": null,
       "topics": [
-        "cognition"
+        "gpu_graphics",
+        "llm_agent"
       ],
-      "url": "https://doi.org/10.1101/2023.10.14.562359",
-      "venue": "bioRxiv",
+      "url": "http://arxiv.org/abs/2612.06302v1",
+      "venue": null,
       "why_recommended": "Ranked by recency signal across configured topics."
     },
     {
-      "abstract": "BackgroundApplications of deep learning models in neuroimaging have significantly advanced translational neuroscience, offering substantial benefits to human health. However, recent cybersecurity threats have undermined the reliability of digital neuroscience tools, posing challenges to the clinical neuroscience community. A critical issue is the automated semantic segmentation of malignant or premalignant brain tumors, essential for neurosurgery and radiotherapy planning. New methodsThis study investigates the robustness of customary deep learning models such as Convolutional Neural Networks (CNNs) and more recent Vision Transformers (ViTs) in semantic segmentation against adversarial attacks. We assess the performance of CNNs and ViTs under ideal nonhostile conditions and then under cybersecurity threats. ResultsOur findings reveal that while CNNs perform well in ideal conditions, their efficiency sharply declines under adversarial perturbations. In contrast, ViTs maintain their segmentation performance even when subjected to adversarial attacks. This study is the first to apply Visual Transformers for cybersecurity challenge, leveraging advanced capabilities of VITs to enhance robustness against digital perturbations. Comparison with existing methodsCompared to CNNs, which are widely used for neuroimages but vulnerable to adversarial attacks, ViTs demonstrate superior resilience. Our research highlights that ViTs are as effective as CNNs under ideal conditions but offer enhanced protection from cybersecurity angle, making them a more robust choice for neuroimaging applications. ConclusionOur results indicate that for large-scale segmentation operation in neuroimaging, such as lesion segmentation tasks, ViT-based models should be preferred over CNN-based models. This shift could provide inherent protection against prevalent digital threats, ensuring more reliable and secure neuroimaging diagnostics.",
+      "abstract": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observations, where images and videos captured in the wild may require different sources of evidence and reasoning strategies. Existing methods, whether feed-forward, optimization-based, or their combination, follow inference procedures designed in advance, limiting their ability to handle unexpected inputs and to correct errors. We introduce Agentic Geometric Perception, a formulation in which an agent uses test-time computation to search over the inference procedure itself. We instantiate this formulation with an off-the-shelf coding agent that, given images or video, a natural language task description, and existing methods as tools, writes and executes a program tailored to each sample without task-specific training. Across 12 tasks spanning camera and object pose estimation, point tracking, and view synthesis, this minimal instantiation outperforms the strongest existing method in 15 of 16 benchmark settings, with accuracy improvements of up to 5.8x. Beyond improving accuracy, the programs constructed by the agent reveal useful combinations of information and geometric reasoning, suggesting directions for future geometric perception methods.",
       "authors": [
-        "Mankar, M.",
-        "Roy, B.",
-        "Roy, P. K."
+        "Seokju Cho",
+        "Chan Hee Song",
+        "Abhishek Badki",
+        "Hang Su",
+        "Bowen Wen",
+        "Ryo Hachiuma",
+        "Byung-Kwan Lee",
+        "Siyi Chen",
+        "Valts Blukis",
+        "Chiao-An Yang",
+        "Sifei Liu",
+        "Stan Birchfield",
+        "Jan Kautz",
+        "Seungryong Kim",
+        "Yu-Chiang Frank Wang",
+        "Min-Hung Chen"
       ],
       "categories": [
-        "neuroscience"
+        "cs.CV",
+        "cs.AI"
       ],
       "citation_count": null,
       "classic_status": null,
@@ -214,77 +141,71 @@
       "difficulty": null,
       "enrichment_sources": [],
       "existing_note_url": null,
-      "external_ids": {
-        "DOI": "10.64898/2026.11.10.765546"
-      },
+      "external_ids": {},
       "field": null,
-      "fields_of_study": [
-        "Neuroscience"
-      ],
-      "id": "biorxiv:10.64898/2026.11.10.765546",
+      "fields_of_study": [],
+      "id": "arxiv:2612.06322v1",
       "identifiers": {
-        "DOI": "10.64898/2026.11.10.765546",
-        "doi": "10.64898/2026.11.10.765546",
-        "server": "biorxiv"
+        "arxiv_id": "2612.06322v1"
       },
       "influential_citation_count": null,
       "institutions": [],
       "latest_note_url": null,
       "note_count": 0,
       "open_access_pdf_url": null,
-      "pdf_url": null,
-      "project_url": null,
-      "published_at": "2026-11-27",
-      "published_date": "2026-11-27",
-      "reading_advice": "save_for_later",
+      "pdf_url": "https://arxiv.org/pdf/2612.06322v1",
+      "project_url": "https://agentic-geometric-perception.github.io",
+      "published_at": "2026-12-03",
+      "published_date": "2026-12-03",
+      "reading_advice": "quick_read",
       "reading_status": "backlog",
-      "recommendation_level": "B",
-      "score": 0.653,
+      "recommendation_level": "A",
+      "score": 0.747,
       "scores": {
         "classic_value": 0.35,
-        "engineering_transferability": 0.48,
-        "recency": 0.78,
-        "source_quality": 0.68,
-        "total": 0.653,
+        "engineering_transferability": 0.6,
+        "recency": 1.0,
+        "source_quality": 0.78,
+        "total": 0.747,
         "user_relevance": 0.75
       },
       "selected_for_s_level": false,
-      "source": "biorxiv",
-      "source_group": "cognition_social",
-      "source_type": "recent_7d",
-      "source_url": "https://doi.org/10.64898/2026.11.10.765546",
+      "source": "arxiv",
+      "source_group": "gpu_graphics",
+      "source_type": "recent_24h",
+      "source_url": "http://arxiv.org/abs/2612.06322v1",
       "suggested_note_title": null,
       "suggested_note_type": null,
       "tags": [
-        "neuroscience",
-        "cognition_social",
-        "biorxiv"
+        "cs.CV",
+        "cs.AI"
       ],
-      "title": "Understanding robustness and enabling remediation of neuroimaging-based deep neural networks for digital security: Semantic segmentation of brain tumors as illustrative study",
+      "title": "Agentic Geometric Perception",
       "title_zh": null,
       "topics": [
-        "cognition"
+        "gpu_graphics",
+        "llm_agent"
       ],
-      "url": "https://doi.org/10.64898/2026.11.10.765546",
-      "venue": "bioRxiv",
+      "url": "http://arxiv.org/abs/2612.06322v1",
+      "venue": null,
       "why_recommended": "Ranked by recency signal across configured topics."
     },
     {
-      "abstract": "Remembering temporally extended experiences requires integrating information over time into coherent event representations that can be stored and later retrieved. This process places changing demands on memory as an event unfolds: event representations must be reset at the beginning, connected into a unified model during the event, and stored in long-term memory at the end. We hypothesized that oscillatory dynamics, by coordinating communication across regions and organizing neural activity in time, provide a flexible mechanism for meeting these changing demands. However, most evidence comes from discrete-stimulus paradigms, leaving unclear how they support continuous experience. We recorded intracranial electroencephalography (iEEG) while participants watched a movie and later freely recalled it, and tested how power, phase synchrony and alignment at the beginning, middle, and end of each event related to subsequent memory. At beginnings, remembered events showed reduced gamma power and increased hippocampal-frontal synchrony. Within an event, memory was predicted by increasing temporal gamma power and hippocampal-temporal gamma synchrony, consistent with progressive binding of information. At event endings, memory was reflected by increased hippocampal theta power and phase resetting. Together these results provide a new perspective on how the brain supports memory in naturalistic settings, showing that it does not rest on one sustained encoding state. Instead, it requires temporal coordination of oscillatory states across brain regions and event phases, in which stable states support ongoing representation while transient, boundary-driven reorganization of hippocampal-cortical networks switches the system between storing the completed event and encoding the next. Significance StatementTheories about how brain rhythms support memory have assumed a single optimal brain state for encoding new information, based on studies presenting discrete items, such as words or images. Real-world experience, however, is continuous: events unfold over time and are encoded as connected memory traces. By recording electrical brain activity while patients watched and recalled a 50-minute film, we find that remembering an event depends not on one static encoding state but on a dynamic sequence of brain rhythms and hippocampal-cortical coordination that change as the event begins, unfolds, and ends. These findings show that previous discrete-item paradigms capture only a snapshot of one step in memory formation and reveal how the brain converts continuous experience into lasting memories.",
+      "abstract": "One of the dominant challenges in sci-vis rendering is the size of data, in particular so when rendering is supposed to be done on GPUs. The typical approach to bypass the memory limit of a single GPU is to perform data-parallel rendering--typically via MPI--but doing this comes with non-trivial requirements for both the apps and their users. In this paper, we propose an approach that--by exploiting several useful properties of the ANARI API--allows an ANARI back-end to perform transparent data parallel multi-GPU rendering where all data partitioning and data-parallel rendering happen on the back end, but in a fully automatic way; i.e., without the app having to do anything to make this happen. This allows an app the get all the benefits of GPU rendering while still being able to pretend it was just talking to a single--but much larger--GPU.",
       "authors": [
-        "Silva, M.",
-        "Wu, X.",
-        "Sabio, M.",
-        "Conde-Blanco, E.",
-        "Roldan, P.",
-        "Donaire, A.",
-        "Carreno, M.",
-        "Fuentemilla, L.",
-        "Baldassano, C.",
-        "Jacobs, J."
+        "Stefan Zellmann",
+        "Serkan Demirci",
+        "Milan Jaros",
+        "Andrea Paris",
+        "Jefferson Amstutz",
+        "Alper Sahistan",
+        "Ugur G\u00fcd\u00fckbay",
+        "Valerio Pascucci",
+        "Ingo Wald"
       ],
       "categories": [
-        "neuroscience"
+        "cs.GR",
+        "cs.DC"
       ],
       "citation_count": null,
       "classic_status": null,
@@ -293,151 +214,128 @@
       "difficulty": null,
       "enrichment_sources": [],
       "existing_note_url": null,
-      "external_ids": {
-        "DOI": "10.64898/2026.09.06.749693"
-      },
+      "external_ids": {},
       "field": null,
-      "fields_of_study": [
-        "Neuroscience"
-      ],
-      "id": "biorxiv:10.64898/2026.09.06.749693",
+      "fields_of_study": [],
+      "id": "arxiv:2612.06267v1",
       "identifiers": {
-        "DOI": "10.64898/2026.09.06.749693",
-        "doi": "10.64898/2026.09.06.749693",
-        "server": "biorxiv"
+        "arxiv_id": "2612.06267v1"
       },
       "influential_citation_count": null,
       "institutions": [],
       "latest_note_url": null,
       "note_count": 0,
       "open_access_pdf_url": null,
-      "pdf_url": null,
+      "pdf_url": "https://arxiv.org/pdf/2612.06267v1",
       "project_url": null,
-      "published_at": "2026-11-27",
-      "published_date": "2026-11-27",
-      "reading_advice": "save_for_later",
+      "published_at": "2026-12-03",
+      "published_date": "2026-12-03",
+      "reading_advice": "quick_read",
       "reading_status": "backlog",
-      "recommendation_level": "B",
-      "score": 0.653,
+      "recommendation_level": "A",
+      "score": 0.787,
       "scores": {
         "classic_value": 0.35,
-        "engineering_transferability": 0.48,
-        "recency": 0.78,
-        "source_quality": 0.68,
-        "total": 0.653,
+        "engineering_transferability": 0.8,
+        "recency": 1.0,
+        "source_quality": 0.78,
+        "total": 0.787,
         "user_relevance": 0.75
       },
       "selected_for_s_level": false,
-      "source": "biorxiv",
-      "source_group": "cognition_social",
-      "source_type": "recent_7d",
-      "source_url": "https://doi.org/10.64898/2026.09.06.749693",
+      "source": "arxiv",
+      "source_group": "architecture",
+      "source_type": "recent_24h",
+      "source_url": "http://arxiv.org/abs/2612.06267v1",
       "suggested_note_title": null,
       "suggested_note_type": null,
       "tags": [
-        "neuroscience",
-        "cognition_social",
-        "biorxiv"
+        "cs.GR",
+        "cs.DC"
       ],
-      "title": "Dynamic hippocampal and cortical signatures of naturalistic event memory",
+      "title": "Automatic Data Parallel Rendering using ANARI Auto-Splitting",
       "title_zh": null,
       "topics": [
-        "cognition"
+        "gpu_graphics",
+        "architecture"
       ],
-      "url": "https://doi.org/10.64898/2026.09.06.749693",
-      "venue": "bioRxiv",
+      "url": "http://arxiv.org/abs/2612.06267v1",
+      "venue": null,
       "why_recommended": "Ranked by recency signal across configured topics."
     },
     {
-      "abstract": "INTRODUCTIONThe precuneus, a metamemory-related parietal region with sex-specific vulnerability in Alzheimers disease (AD), may contribute to reduced insight of memory deficit. We investigated whether precuneus structural integrity explained sex differences in subjective-objective memory discrepancy. METHODSPrecuneus volumes, as well as three other control regions, were acquired in 350 A{beta}+ and 310 A{beta}-participants from the ADNI dataset to quantify within-individual changes in subjective-objective memory discrepancy across AD progression. RESULTSA{beta}+ participants exhibited steeper objective memory decline ({beta} = -0.446, p < 0.001) despite stable subjective complaints ({beta} = -0.027, p = 0.587), resulting in a widening subjective-objective memory discrepancy ({beta} = 0.317, p < 0.001). In this group, only precuneus atrophy showed a sex-dependent association with discrepancy ({beta} = 0.508, p = 0.002), a finding absent in the A{beta}- group or other brain regions. DISCUSSIONThe precuneus represents a neuroanatomical substrate associated with sex-related differences in metacognitive vulnerability in A{beta}+ individuals.",
+      "abstract": "Residual blocks compute x + f(x), the form of one explicit Euler step, but whether trained residual networks behave as integrators of an ordinary differential equation (ODE) is still debated. We probe trained networks at inference without retraining: each block is applied R times with step 1/R, which keeps the integration horizon and only refines the resolution. On ConvNeXt, Swin and ResNet, 128-fold refinement costs less than one ImageNet top-1 point, whereas changing the horizon drops accuracy to about 1% and interpolating the weights of consecutive blocks costs 8 to 23 points. A trained stage is therefore a sequence of one ODE per block, not a single ODE with weights that vary smoothly in depth. The refined path also shows how a stage transports its features. In ConvNeXt-T, the nine blocks of stage 3 write nearly orthogonal directions that no later block undoes, so the path turns sharply at every block boundary. When the nine blocks share one set of weights, the same stage becomes a single smooth flow: with 34% fewer parameters it loses 1.40 top-1 points (two runs per model under one recipe), and the frozen later layers of the same network already classify its state at 72.2% after three of the nine blocks, against 32.5% for the standard model. We focus on vision; the probe needs no retraining, and transformer language models, looped ones in particular, are the natural next test. Code: https://github.com/jaume2000/dynamics_skip_nn",
       "authors": [
-        "Akzam-Ouellette, M.-A.",
-        "Fonov, V.",
-        "Rajabli, R.",
-        "Sharp, M.",
-        "Collins, D. L.",
-        "the Alzheimers Disease Neuroimaging Initiative,"
+        "Jaume Ivars Grimalt"
       ],
       "categories": [
-        "neuroscience"
+        "cs.LG"
       ],
       "citation_count": null,
       "classic_status": null,
-      "code_url": null,
+      "code_url": "https://github.com/jaume2000/dynamics_skip_nn",
       "deep_read_note_url": null,
       "difficulty": null,
       "enrichment_sources": [],
       "existing_note_url": null,
-      "external_ids": {
-        "DOI": "10.64898/2026.11.11.766001"
-      },
+      "external_ids": {},
       "field": null,
-      "fields_of_study": [
-        "Neuroscience"
-      ],
-      "id": "biorxiv:10.64898/2026.11.11.766001",
+      "fields_of_study": [],
+      "id": "arxiv:2612.06303v1",
       "identifiers": {
-        "DOI": "10.64898/2026.11.11.766001",
-        "doi": "10.64898/2026.11.11.766001",
-        "server": "biorxiv"
+        "arxiv_id": "2612.06303v1"
       },
       "influential_citation_count": null,
       "institutions": [],
       "latest_note_url": null,
       "note_count": 0,
       "open_access_pdf_url": null,
-      "pdf_url": null,
+      "pdf_url": "https://arxiv.org/pdf/2612.06303v1",
       "project_url": null,
-      "published_at": "2026-11-27",
-      "published_date": "2026-11-27",
-      "reading_advice": "save_for_later",
+      "published_at": "2026-12-03",
+      "published_date": "2026-12-03",
+      "reading_advice": "quick_read",
       "reading_status": "backlog",
-      "recommendation_level": "B",
-      "score": 0.653,
+      "recommendation_level": "A",
+      "score": 0.747,
       "scores": {
         "classic_value": 0.35,
-        "engineering_transferability": 0.48,
-        "recency": 0.78,
-        "source_quality": 0.68,
-        "total": 0.653,
+        "engineering_transferability": 0.6,
+        "recency": 1.0,
+        "source_quality": 0.78,
+        "total": 0.747,
         "user_relevance": 0.75
       },
       "selected_for_s_level": false,
-      "source": "biorxiv",
-      "source_group": "cognition_social",
-      "source_type": "recent_7d",
-      "source_url": "https://doi.org/10.64898/2026.11.11.766001",
+      "source": "arxiv",
+      "source_group": "llm_agent",
+      "source_type": "recent_24h",
+      "source_url": "http://arxiv.org/abs/2612.06303v1",
       "suggested_note_title": null,
       "suggested_note_type": null,
       "tags": [
-        "neuroscience",
-        "cognition_social",
-        "biorxiv"
+        "cs.LG"
       ],
-      "title": "Sex-Related Associations Between Precuneus Volume and Subjective-Objective Memory Discrepancy in Amyloid-Positive Individuals",
+      "title": "What Extra Euler Steps Reveal About Residual Networks: Feature Dynamics in Weight-Tied and Untied Stages",
       "title_zh": null,
       "topics": [
-        "cognition"
+        "llm_agent"
       ],
-      "url": "https://doi.org/10.64898/2026.11.11.766001",
-      "venue": "bioRxiv",
+      "url": "http://arxiv.org/abs/2612.06303v1",
+      "venue": null,
       "why_recommended": "Ranked by recency signal across configured topics."
     },
     {
-      "abstract": "Cognitive restructuring, the process of identifying and challenging negative thoughts, is a key technique in the treatment of depressive and anxiety disorders. However, findings regarding its underlying neural circuitry remain inconsistent, potentially reflecting opposing effects of depressive and anxiety symptomatology that obscure disorder-specific dysfunction. A transdiagnostic sample of 73 clinical participants, predominantly with depressive or anxiety disorders, and 70 healthy controls completed a cognitive restructuring paradigm during 7 Tesla functional magnetic resonance imaging (fMRI). We undertook a multimodal characterisation of the restructuring process, integrating behavioural, physiological, and neuroimaging measures. Group-level fMRI analyses examined how depressive and anxiety symptom severity related to brain activation, while dynamic causal modelling characterised the directional neural influences between implicated regions. During challenging compared to repeating statements, greater depressive symptoms were associated with reduced left dorsolateral prefrontal cortex (dlPFC) activation. Conversely, greater anxiety symptoms were associated with greater dlPFC activation. Effective connectivity results revealed that depressive symptoms were associated with greater inhibition from the left ventrolateral prefrontal cortex (vlPFC) to the ventromedial prefrontal cortex, whereas anxiety symptoms were associated with greater excitation from the left dlPFC to amygdala and greater inhibition from the left vlPFC to amygdala. These symptoms additionally demonstrated a differential relationship with heart rate. While clinical participants modified negative beliefs as effectively as healthy controls, depressive and anxiety symptoms were associated with differential neural signatures during restructuring. This suggests that cognitive behavioural therapy may engage partially distinct mechanisms depending on symptom profile.",
+      "abstract": "We study how recurrence shapes sparse-reward learning in linear recurrent networks trained with a linearised REINFORCE rule in a high-dimensional teacher-student setting. We show that learning is governed by the temporal responses of the student and teacher, which determine the joint Gaussian statistics of their trajectories. Recurrence introduces temporal correlations, making the probability of receiving a reward a Gaussian persistence problem. We characterise its exponential decay with episode length through the dominant eigenvalue of a transfer operator, and show that recurrence can either increase or decrease reward availability depending on the alignment of temporal responses between teacher and student. These changes in trajectory statistics can accelerate or delay escape from sparse-reward plateaus, while in a reward-limited regime plateau-escape times grow exponentially with episode length. Our results provide a quantitative theory of how recurrent connectivity and sparse reward interact during learning.",
       "authors": [
-        "Jamieson, A. J.",
-        "Steward, T.",
-        "Felmingham, K. L.",
-        "Davey, C. G.",
-        "Ince, S.",
-        "Agathos, J. A.",
-        "Moffat, B. A.",
-        "Glarin, R. K.",
-        "Harrison, B. J."
+        "Dimitra Maoutsa"
       ],
       "categories": [
-        "neuroscience"
+        "q-bio.NC",
+        "cond-mat.dis-nn",
+        "cond-mat.stat-mech",
+        "cs.LG",
+        "math.DS"
       ],
       "citation_count": null,
       "classic_status": null,
@@ -446,59 +344,130 @@
       "difficulty": null,
       "enrichment_sources": [],
       "existing_note_url": null,
-      "external_ids": {
-        "DOI": "10.64898/2026.07.12.738091"
-      },
+      "external_ids": {},
       "field": null,
-      "fields_of_study": [
-        "Neuroscience"
-      ],
-      "id": "biorxiv:10.64898/2026.07.12.738091",
+      "fields_of_study": [],
+      "id": "arxiv:2612.06281v1",
       "identifiers": {
-        "DOI": "10.64898/2026.07.12.738091",
-        "doi": "10.64898/2026.07.12.738091",
-        "server": "biorxiv"
+        "arxiv_id": "2612.06281v1"
       },
       "influential_citation_count": null,
       "institutions": [],
       "latest_note_url": null,
       "note_count": 0,
       "open_access_pdf_url": null,
-      "pdf_url": null,
-      "project_url": null,
-      "published_at": "2026-11-27",
-      "published_date": "2026-11-27",
-      "reading_advice": "save_for_later",
+      "pdf_url": "https://arxiv.org/pdf/2612.06281v1",
+      "project_url": "https://dimitra-maoutsa.github.io/RL-lRNN-learning-dynamics/",
+      "published_at": "2026-12-03",
+      "published_date": "2026-12-03",
+      "reading_advice": "quick_read",
       "reading_status": "backlog",
-      "recommendation_level": "B",
-      "score": 0.653,
+      "recommendation_level": "A",
+      "score": 0.747,
       "scores": {
         "classic_value": 0.35,
-        "engineering_transferability": 0.48,
-        "recency": 0.78,
-        "source_quality": 0.68,
-        "total": 0.653,
+        "engineering_transferability": 0.6,
+        "recency": 1.0,
+        "source_quality": 0.78,
+        "total": 0.747,
         "user_relevance": 0.75
       },
       "selected_for_s_level": false,
-      "source": "biorxiv",
-      "source_group": "cognition_social",
-      "source_type": "recent_7d",
-      "source_url": "https://doi.org/10.64898/2026.07.12.738091",
+      "source": "arxiv",
+      "source_group": "llm_agent",
+      "source_type": "recent_24h",
+      "source_url": "http://arxiv.org/abs/2612.06281v1",
       "suggested_note_title": null,
       "suggested_note_type": null,
       "tags": [
-        "neuroscience",
-        "cognition_social",
-        "biorxiv"
+        "q-bio.NC",
+        "cond-mat.dis-nn",
+        "cond-mat.stat-mech",
+        "cs.LG",
+        "math.DS"
       ],
-      "title": "Mapping the neural circuitry of cognitive restructuring in depressive and anxiety disorders",
+      "title": "A dynamical systems theory of reward-modulated learning in linear recurrent networks",
       "title_zh": null,
       "topics": [
+        "cognition",
+        "llm_agent"
+      ],
+      "url": "http://arxiv.org/abs/2612.06281v1",
+      "venue": null,
+      "why_recommended": "Ranked by recency signal across configured topics."
+    },
+    {
+      "abstract": "Large language model (LLM) agents now carry out tasks that span hundreds of steps over hours or days, and people increasingly review such runs only at milestones or after they finish. To trust a run, a reviewer must tell which subgoals the agent pursued, which attempts failed, why it changed approach, and what caveats qualify its result; we call this property agent comprehensibility. The trace of a run records every action, yet it answers none of these questions directly: it interleaves actions from different goals, scatters actions serving the same goal across the log, and provides no grouping between a single action and the whole run. Following evidence that people understand purposeful activity as a hierarchy of goals, we reorganize the trace into a goal tree, which attaches each action to the goal it served and each goal to the larger goal it served, up to the user's task, and states for every goal what it set out to do and what it produced. We present TraceMetis, which reconstructs goal trees from unmodified logs of agents such as WorkBuddy, Claude Code, Codex, Cursor, Pi, and Antigravity, and updates them while the agent runs. Because the purpose of an action often becomes clear only from later actions, TraceMetis revises the tree with an LLM as each batch arrives and checks every revision with code. A web viewer draws child goals inside their parents, marks only exceptions such as failures, and links every statement to the raw actions behind it. In a blind pairwise study, 14 agent users compared trees built by six LLMs on 142 of their own sessions. They judged 78.7% of the trees helpful for understanding the run, rising to 86.8% for sessions longer than 450 actions. Trees from GPT-6.1 Sol, Gemini 4 Carbon, and Claude Opus 5.5 were preferred in about 73% of comparisons against the other three LLMs, and preferred trees tended to have more goals and levels.",
+      "authors": [
+        "Zhao Zhang",
+        "Chao Peng",
+        "Peijie Dong",
+        "Laiheng Song",
+        "Guoqing Wang",
+        "Hande Dong",
+        "Qiang Lin",
+        "Yingfei Xiong"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.HC",
+        "cs.SE"
+      ],
+      "citation_count": null,
+      "classic_status": null,
+      "code_url": "https://github.com/tencent/tracemetis",
+      "deep_read_note_url": null,
+      "difficulty": null,
+      "enrichment_sources": [],
+      "existing_note_url": null,
+      "external_ids": {},
+      "field": null,
+      "fields_of_study": [],
+      "id": "arxiv:2612.05953v1",
+      "identifiers": {
+        "arxiv_id": "2612.05953v1"
+      },
+      "influential_citation_count": null,
+      "institutions": [],
+      "latest_note_url": null,
+      "note_count": 0,
+      "open_access_pdf_url": null,
+      "pdf_url": "https://arxiv.org/pdf/2612.05953v1",
+      "project_url": "https://tencent.github.io/TraceMetis",
+      "published_at": "2026-12-03",
+      "published_date": "2026-12-03",
+      "reading_advice": "quick_read",
+      "reading_status": "backlog",
+      "recommendation_level": "A",
+      "score": 0.817,
+      "scores": {
+        "classic_value": 0.35,
+        "engineering_transferability": 0.9500000000000001,
+        "recency": 1.0,
+        "source_quality": 0.78,
+        "total": 0.817,
+        "user_relevance": 0.75
+      },
+      "selected_for_s_level": false,
+      "source": "arxiv",
+      "source_group": "cognition_social",
+      "source_type": "recent_24h",
+      "source_url": "http://arxiv.org/abs/2612.05953v1",
+      "suggested_note_title": null,
+      "suggested_note_type": null,
+      "tags": [
+        "cs.AI",
+        "cs.HC",
+        "cs.SE"
+      ],
+      "title": "TraceMetis: Towards Agent Comprehensibility",
+      "title_zh": null,
+      "topics": [
+        "llm_agent",
         "cognition"
       ],
-      "url": "https://doi.org/10.64898/2026.07.12.738091",
-      "venue": "bioRxiv",
+      "url": "http://arxiv.org/abs/2612.05953v1",
+      "venue": null,
       "why_recommended": "Ranked by recency signal across configured topics."
     }
   ],
@@ -506,7 +475,7 @@
   "s_level_candidate_ids": [],
   "s_level_paper_id": null,
   "source_mode_summary": {
-    "recent_7d": 6
+    "recent_24h": 6
   },
   "summary": "Selected 6 papers: 6 recent candidates and 0 classic fallback items."
 }
