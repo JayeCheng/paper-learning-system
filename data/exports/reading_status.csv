@@ -506,11 +506,11 @@ arxiv:2612.02442v1,backlog,medium,,2026-12-02T17:22:14+00:00,Freehand: The Bitte
 arxiv:2612.02450v1,backlog,medium,,2026-12-02T17:22:14+00:00,RoCoCo: Role-Controllable Co-Generation of Video and 3D Motion for Two-Person Interactions,gpu_graphics,B
 arxiv:2612.02457v1,backlog,medium,,2026-12-02T17:22:14+00:00,MARS: Segment Anything via Correspondence Matching,gpu_graphics,B
 arxiv:2612.05953v1,backlog,medium,,2026-12-04T10:59:35+00:00,TraceMetis: Towards Agent Comprehensibility,cognition_social,A
-arxiv:2612.06267v1,backlog,medium,,2026-12-04T10:59:35+00:00,Automatic Data Parallel Rendering using ANARI Auto-Splitting,architecture,A
-arxiv:2612.06281v1,backlog,medium,,2026-12-04T10:59:35+00:00,A dynamical systems theory of reward-modulated learning in linear recurrent networks,llm_agent,A
+arxiv:2612.06267v1,backlog,medium,,2026-12-04T10:59:35+00:00,Automatic Data Parallel Rendering using ANARI Auto-Splitting,architecture,B
+arxiv:2612.06281v1,backlog,medium,,2026-12-04T10:59:35+00:00,A dynamical systems theory of reward-modulated learning in linear recurrent networks,llm_agent,B
 arxiv:2612.06302v1,backlog,medium,,2026-12-04T10:59:35+00:00,Self-Reinforcing Creativity in Diffusion Generative Models,gpu_graphics,A
-arxiv:2612.06303v1,backlog,medium,,2026-12-04T10:59:35+00:00,What Extra Euler Steps Reveal About Residual Networks: Feature Dynamics in Weight-Tied and Untied Stages,llm_agent,A
-arxiv:2612.06322v1,backlog,medium,,2026-12-04T10:59:35+00:00,Agentic Geometric Perception,gpu_graphics,A
+arxiv:2612.06303v1,backlog,medium,,2026-12-04T10:59:35+00:00,What Extra Euler Steps Reveal About Residual Networks: Feature Dynamics in Weight-Tied and Untied Stages,llm_agent,B
+arxiv:2612.06322v1,backlog,medium,,2026-12-04T10:59:35+00:00,Agentic Geometric Perception,gpu_graphics,B
 biorxiv:10.1101/2023.01.10.523479,backlog,medium,,2026-09-28T00:33:07+00:00,How Occam's razor guides human decision-making,cognition_social,B
 biorxiv:10.1101/2023.10.14.562359,backlog,medium,,2026-12-03T21:27:24+00:00,Enhanced KNa1.1 Channel Underlies Cortical Hyperexcitability and Seizure Susceptibility after Traumatic Brain Injury,cognition_social,B
 biorxiv:10.1101/2024.03.07.583890,backlog,medium,,2026-10-19T00:08:58+00:00,Computation or Weight Adaptation? Rethinking the Role of Plasticity in Learning,cognition_social,B

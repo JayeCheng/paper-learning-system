@@ -20,8 +20,8 @@
       "label": "Cognitive Science",
       "next_paper_ids": [
         "arxiv:2611.24165v1",
-        "arxiv:2612.05953v1",
-        "arxiv:2609.36898v1"
+        "arxiv:2609.36898v1",
+        "arxiv:2611.24334v1"
       ],
       "planned_count": 198
     },
@@ -32,8 +32,8 @@
       "label": "Cognition / Social Systems",
       "next_paper_ids": [
         "arxiv:2611.24165v1",
-        "arxiv:2612.05953v1",
-        "arxiv:2611.41383v1"
+        "arxiv:2611.41383v1",
+        "arxiv:2608.10839v1"
       ],
       "planned_count": 219
     },
@@ -74,5 +74,5 @@
       "planned_count": 16
     }
   ],
-  "updated_at": "2026-12-04T10:59:35+00:00"
+  "updated_at": "2026-12-05T03:32:57+00:00"
 }
