@@ -1,10 +1,10 @@
 {
   "frontend_entry": "data/public/latest.json",
   "latest": {
-    "date": "2026-12-06",
-    "generated_at": "2026-12-06T03:08:55+00:00",
-    "json_path": "daily/2026/12/2026-12-06.json",
-    "markdown_path": "daily/2026/12/2026-12-06.md",
+    "date": "2026-12-07",
+    "generated_at": "2026-12-07T03:18:43+00:00",
+    "json_path": "daily/2026/12/2026-12-07.json",
+    "markdown_path": "daily/2026/12/2026-12-07.md",
     "paper_count": 6,
     "s_level_paper_id": null,
     "status": "success"

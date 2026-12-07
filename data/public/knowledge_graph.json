@@ -4563,6 +4563,66 @@
     {
       "confidence": 0.5,
       "relation": "related_to",
+      "source": "arxiv:2612.07083v1",
+      "target": "llm_agent"
+    },
+    {
+      "confidence": 0.5,
+      "relation": "related_to",
+      "source": "arxiv:2612.07083v1",
+      "target": "cognition"
+    },
+    {
+      "confidence": 0.5,
+      "relation": "related_to",
+      "source": "arxiv:2612.07083v1",
+      "target": "cognition_social"
+    },
+    {
+      "confidence": 0.5,
+      "relation": "related_to",
+      "source": "arxiv:2612.07397v1",
+      "target": "gpu_graphics"
+    },
+    {
+      "confidence": 0.5,
+      "relation": "related_to",
+      "source": "arxiv:2612.07455v1",
+      "target": "llm_agent"
+    },
+    {
+      "confidence": 0.5,
+      "relation": "related_to",
+      "source": "arxiv:2612.07459v1",
+      "target": "architecture"
+    },
+    {
+      "confidence": 0.5,
+      "relation": "related_to",
+      "source": "arxiv:2612.07459v1",
+      "target": "llm_agent"
+    },
+    {
+      "confidence": 0.5,
+      "relation": "related_to",
+      "source": "arxiv:2612.07483v1",
+      "target": "gpu_graphics"
+    },
+    {
+      "confidence": 0.5,
+      "relation": "related_to",
+      "source": "arxiv:2612.07483v1",
+      "target": "llm_agent"
+    },
+    {
+      "confidence": 0.5,
+      "relation": "related_to",
+      "source": "arxiv:2612.07506v1",
+      "target": "llm_agent"
+    },
+    {
+      "confidence": 0.5,
+      "relation": "related_to",
       "source": "biorxiv:10.1101/2023.01.10.523479",
       "target": "cognition"
     },
@@ -10399,6 +10459,57 @@
       "type": "paper"
     },
     {
+      "id": "arxiv:2612.07083v1",
+      "label": "MDFNet: Multi-Dimension Fusion of EEG Features for Auditory Spatial Attention Decoding",
+      "topics": [
+        "llm_agent",
+        "cognition"
+      ],
+      "type": "paper"
+    },
+    {
+      "id": "arxiv:2612.07397v1",
+      "label": "DeltaSR: Spiking Video Upscaling with Online Alertness Tuning",
+      "topics": [
+        "gpu_graphics"
+      ],
+      "type": "paper"
+    },
+    {
+      "id": "arxiv:2612.07455v1",
+      "label": "Verified Experience and Shared Skills for Safe, Speedy, Self-Evolving Coding Agents",
+      "topics": [
+        "llm_agent"
+      ],
+      "type": "paper"
+    },
+    {
+      "id": "arxiv:2612.07459v1",
+      "label": "SKS: Speculative Kernel Search with Budget-Aware Backup Valuation",
+      "topics": [
+        "architecture",
+        "llm_agent"
+      ],
+      "type": "paper"
+    },
+    {
+      "id": "arxiv:2612.07483v1",
+      "label": "GroundTeX: From Tagged PDF Compilation to Faithful Training Data for Document Parsing",
+      "topics": [
+        "gpu_graphics",
+        "llm_agent"
+      ],
+      "type": "paper"
+    },
+    {
+      "id": "arxiv:2612.07506v1",
+      "label": "Building an OWL 2 DL reasoner with coding agents: development method and system description",
+      "topics": [
+        "llm_agent"
+      ],
+      "type": "paper"
+    },
+    {
       "id": "biorxiv:10.1101/2023.01.10.523479",
       "label": "How Occam's razor guides human decision-making",
       "topics": [
@@ -11536,5 +11647,5 @@
     }
   ],
   "public_json_version": "0.4",
-  "updated_at": "2026-12-06T03:08:55+00:00"
+  "updated_at": "2026-12-07T03:18:43+00:00"
 }
