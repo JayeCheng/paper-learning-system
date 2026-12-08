@@ -7252,6 +7252,90 @@
       "status": "backlog",
       "updated_at": "2026-12-07T03:18:43+00:00"
     },
+    "arxiv:2612.10988v1": {
+      "history": [
+        {
+          "at": "2026-12-08T07:33:30+00:00",
+          "source": "daily_pipeline",
+          "status": "backlog"
+        }
+      ],
+      "notes_path": null,
+      "paper_id": "arxiv:2612.10988v1",
+      "priority": "medium",
+      "status": "backlog",
+      "updated_at": "2026-12-08T07:33:30+00:00"
+    },
+    "arxiv:2612.11389v1": {
+      "history": [
+        {
+          "at": "2026-12-08T07:33:30+00:00",
+          "source": "daily_pipeline",
+          "status": "backlog"
+        }
+      ],
+      "notes_path": null,
+      "paper_id": "arxiv:2612.11389v1",
+      "priority": "medium",
+      "status": "backlog",
+      "updated_at": "2026-12-08T07:33:30+00:00"
+    },
+    "arxiv:2612.11415v1": {
+      "history": [
+        {
+          "at": "2026-12-08T07:33:30+00:00",
+          "source": "daily_pipeline",
+          "status": "backlog"
+        }
+      ],
+      "notes_path": null,
+      "paper_id": "arxiv:2612.11415v1",
+      "priority": "medium",
+      "status": "backlog",
+      "updated_at": "2026-12-08T07:33:30+00:00"
+    },
+    "arxiv:2612.11431v1": {
+      "history": [
+        {
+          "at": "2026-12-08T07:33:30+00:00",
+          "source": "daily_pipeline",
+          "status": "backlog"
+        }
+      ],
+      "notes_path": null,
+      "paper_id": "arxiv:2612.11431v1",
+      "priority": "medium",
+      "status": "backlog",
+      "updated_at": "2026-12-08T07:33:30+00:00"
+    },
+    "arxiv:2612.11515v1": {
+      "history": [
+        {
+          "at": "2026-12-08T07:33:30+00:00",
+          "source": "daily_pipeline",
+          "status": "backlog"
+        }
+      ],
+      "notes_path": null,
+      "paper_id": "arxiv:2612.11515v1",
+      "priority": "medium",
+      "status": "backlog",
+      "updated_at": "2026-12-08T07:33:30+00:00"
+    },
+    "arxiv:2612.11554v1": {
+      "history": [
+        {
+          "at": "2026-12-08T07:33:30+00:00",
+          "source": "daily_pipeline",
+          "status": "backlog"
+        }
+      ],
+      "notes_path": null,
+      "paper_id": "arxiv:2612.11554v1",
+      "priority": "medium",
+      "status": "backlog",
+      "updated_at": "2026-12-08T07:33:30+00:00"
+    },
     "biorxiv:10.1101/2023.01.10.523479": {
       "history": [
         {
@@ -9144,5 +9228,5 @@
     }
   },
   "state_version": "0.3",
-  "updated_at": "2026-12-07T03:18:43+00:00"
+  "updated_at": "2026-12-08T07:33:30+00:00"
 }
