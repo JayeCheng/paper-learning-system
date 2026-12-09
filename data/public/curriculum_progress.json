@@ -11,7 +11,7 @@
         "arxiv:2611.24331v1",
         "arxiv:2611.30159v1"
       ],
-      "planned_count": 96
+      "planned_count": 97
     },
     {
       "completed_count": 0,
@@ -20,10 +20,10 @@
       "label": "Cognitive Science",
       "next_paper_ids": [
         "arxiv:2611.24165v1",
-        "arxiv:2609.36898v1",
-        "arxiv:2611.24334v1"
+        "arxiv:2612.13330v1",
+        "arxiv:2609.36898v1"
       ],
-      "planned_count": 200
+      "planned_count": 201
     },
     {
       "completed_count": 0,
@@ -32,10 +32,10 @@
       "label": "Cognition / Social Systems",
       "next_paper_ids": [
         "arxiv:2611.24165v1",
-        "arxiv:2611.41383v1",
-        "arxiv:2612.11415v1"
+        "arxiv:2612.13330v1",
+        "arxiv:2611.41383v1"
       ],
-      "planned_count": 221
+      "planned_count": 222
     },
     {
       "completed_count": 0,
@@ -47,7 +47,7 @@
         "arxiv:2610.11653v1",
         "arxiv:2611.05802v1"
       ],
-      "planned_count": 191
+      "planned_count": 193
     },
     {
       "completed_count": 0,
@@ -59,7 +59,7 @@
         "arxiv:2611.05892v1",
         "arxiv:2611.24165v1"
       ],
-      "planned_count": 299
+      "planned_count": 305
     },
     {
       "completed_count": 0,
@@ -74,5 +74,5 @@
       "planned_count": 17
     }
   ],
-  "updated_at": "2026-12-08T07:33:30+00:00"
+  "updated_at": "2026-12-09T06:37:00+00:00"
 }
