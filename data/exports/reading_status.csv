@@ -529,6 +529,12 @@ arxiv:2612.13621v1,backlog,medium,,2026-12-09T06:37:00+00:00,SimNet++: From Real
 arxiv:2612.13675v1,backlog,medium,,2026-12-09T06:37:00+00:00,OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents,llm_agent,A
 arxiv:2612.13678v1,backlog,medium,,2026-12-09T06:37:00+00:00,Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation,gpu_graphics,A
 arxiv:2612.13684v1,backlog,medium,,2026-12-09T06:37:00+00:00,AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent,llm_agent,A
+arxiv:2612.14793v1,backlog,medium,,2026-12-10T10:17:57+00:00,Community detection in AI-agent social networks: A comparative study of Moltbook,cognition_social,A
+arxiv:2612.15161v1,backlog,medium,,2026-12-10T10:17:57+00:00,Expert Tiering on Unified Memory: Running a 188 GB Mixture-of-Experts Model on a 128 GB GPU Workstation,architecture,A
+arxiv:2612.15337v1,backlog,medium,,2026-12-10T10:17:57+00:00,VolGauss: Learning Compact Gaussian Representations for Interactive Volume Visualization,gpu_graphics,A
+arxiv:2612.15424v1,backlog,medium,,2026-12-10T10:17:57+00:00,OmniSyntax: Code as a Unified Multimodal Representation for Agents,llm_agent,A
+arxiv:2612.15434v1,backlog,medium,,2026-12-10T10:17:57+00:00,Six Pitfalls in Measuring the Cost of Coding Agents: Evidence from a Cross-provider Study of Code Mode,llm_agent,A
+arxiv:2612.15487v1,backlog,medium,,2026-12-10T10:17:57+00:00,AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim,gpu_graphics,A
 biorxiv:10.1101/2023.01.10.523479,backlog,medium,,2026-09-28T00:33:07+00:00,How Occam's razor guides human decision-making,cognition_social,B
 biorxiv:10.1101/2023.10.14.562359,backlog,medium,,2026-12-03T21:27:24+00:00,Enhanced KNa1.1 Channel Underlies Cortical Hyperexcitability and Seizure Susceptibility after Traumatic Brain Injury,cognition_social,B
 biorxiv:10.1101/2024.03.07.583890,backlog,medium,,2026-10-19T00:08:58+00:00,Computation or Weight Adaptation? Rethinking the Role of Plasticity in Learning,cognition_social,B
