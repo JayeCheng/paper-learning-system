@@ -535,6 +535,12 @@ arxiv:2612.15337v1,backlog,medium,,2026-12-10T10:17:57+00:00,VolGauss: Learning 
 arxiv:2612.15424v1,backlog,medium,,2026-12-10T10:17:57+00:00,OmniSyntax: Code as a Unified Multimodal Representation for Agents,llm_agent,A
 arxiv:2612.15434v1,backlog,medium,,2026-12-10T10:17:57+00:00,Six Pitfalls in Measuring the Cost of Coding Agents: Evidence from a Cross-provider Study of Code Mode,llm_agent,A
 arxiv:2612.15487v1,backlog,medium,,2026-12-10T10:17:57+00:00,AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim,gpu_graphics,A
+arxiv:2612.16803v1,backlog,medium,,2026-12-11T11:30:41+00:00,VIGIL: Variance-Informed Latent Guidance for Private Time Series Generation,architecture,A
+arxiv:2612.17166v1,backlog,medium,,2026-12-11T11:30:41+00:00,What Can My Robot Do? Revealing Policy Modes through Guided Diffusion for Shared Autonomy,cognition_social,A
+arxiv:2612.17282v1,backlog,medium,,2026-12-11T11:30:41+00:00,"How AI Agents Refactor, and How We Perceive It",llm_agent,A
+arxiv:2612.17303v1,backlog,medium,,2026-12-11T11:30:41+00:00,Random Splits Overstate Knowledge Tracing,llm_agent,A
+arxiv:2612.17344v1,backlog,medium,,2026-12-11T11:30:41+00:00,SoPhy: Physically Plausible Video Generation via Self-Distillation,gpu_graphics,A
+arxiv:2612.17345v1,backlog,medium,,2026-12-11T11:30:41+00:00,VITRO: Extracting Objects Sealed in Refractive Containers with Gaussian Ray Tracing,gpu_graphics,A
 biorxiv:10.1101/2023.01.10.523479,backlog,medium,,2026-09-28T00:33:07+00:00,How Occam's razor guides human decision-making,cognition_social,B
 biorxiv:10.1101/2023.10.14.562359,backlog,medium,,2026-12-03T21:27:24+00:00,Enhanced KNa1.1 Channel Underlies Cortical Hyperexcitability and Seizure Susceptibility after Traumatic Brain Injury,cognition_social,B
 biorxiv:10.1101/2024.03.07.583890,backlog,medium,,2026-10-19T00:08:58+00:00,Computation or Weight Adaptation? Rethinking the Role of Plasticity in Learning,cognition_social,B
