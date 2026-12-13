@@ -1,0 +1,506 @@
+{
+  "date": "2026-12-13",
+  "frontend_entry": "data/public/latest.json",
+  "generated_at": "2026-12-13T09:34:51+00:00",
+  "generated_paths": {
+    "exports_csv": "data/exports/papers.csv",
+    "exports_daily_csv": "data/exports/daily_papers.csv",
+    "exports_jsonl": "data/exports/papers.jsonl",
+    "exports_notes_index": "data/exports/notes_index.csv",
+    "exports_reading_status": "data/exports/reading_status.csv",
+    "json": "daily/2026/12/2026-12-13.json",
+    "markdown": "daily/2026/12/2026-12-13.md",
+    "public_curriculum_progress": "data/public/curriculum_progress.json",
+    "public_daily_index": "data/public/daily_index.json",
+    "public_knowledge_graph": "data/public/knowledge_graph.json",
+    "public_latest": "data/public/latest.json",
+    "public_notes_index": "data/public/notes_index.json",
+    "public_papers_index": "data/public/papers_index.json",
+    "public_reading_status": "data/public/reading_status.json",
+    "state_notes_index": "data/state/notes_index.json",
+    "state_papers": "data/state/papers.jsonl",
+    "state_reading_status": "data/state/reading_status.json",
+    "state_run_history": "data/state/run_history.json"
+  },
+  "knowledge_graph_delta": [
+    "paper:biorxiv:10.64898/2025.12.17.694881",
+    "paper:biorxiv:10.64898/2026.09.13.751236",
+    "paper:biorxiv:10.64898/2026.10.15.759290",
+    "paper:biorxiv:10.64898/2026.03.16.712090",
+    "paper:biorxiv:10.64898/2026.08.06.742589",
+    "paper:biorxiv:10.1101/2025.08.27.672590"
+  ],
+  "learning_route_position": "v0.4 GitHub-owned note bridge",
+  "next_actions": [
+    "Review S-level candidate",
+    "Update reading status after skim",
+    "Promote durable concepts into the knowledge graph"
+  ],
+  "papers": [
+    {
+      "abstract": "Perceptual learning improves sensory discrimination, yet the brain must balance specificity and generalization in variable environments. To investigate how variability shapes perceptual learning, we used functional magnetic resonance imaging while human subjects performed an orientation discrimination task with low or high task-irrelevant variability in spatial frequency. Behaviorally, both training regimes improved performance, but only high variability training enabled full transfer to a novel location. Retinotopic orientation information in visual areas changed similarly across groups, suggesting that variability does not differentially affect sensory representations. Conversely, functional connectivity diverged: both training regimes enhanced task-dependent coupling between the intraparietal sulcus and V2, but high variability training differentially affected connectivity with hV4. These results support a sweet spot model of perceptual learning, in which the locus of learning flexibly depends on the training environment. But rather than modifying sensory representations, variability modulates connectivity that may contribute to the balance between spatial specificity and generalization.",
+      "authors": [
+        "Manenti, G. L.",
+        "Schwiedrzik, C. M."
+      ],
+      "categories": [
+        "neuroscience"
+      ],
+      "citation_count": null,
+      "classic_status": null,
+      "code_url": null,
+      "deep_read_note_url": null,
+      "difficulty": null,
+      "enrichment_sources": [],
+      "existing_note_url": null,
+      "external_ids": {
+        "DOI": "10.64898/2025.12.17.694881"
+      },
+      "field": null,
+      "fields_of_study": [
+        "Neuroscience"
+      ],
+      "id": "biorxiv:10.64898/2025.12.17.694881",
+      "identifiers": {
+        "DOI": "10.64898/2025.12.17.694881",
+        "doi": "10.64898/2025.12.17.694881",
+        "server": "biorxiv"
+      },
+      "influential_citation_count": null,
+      "institutions": [],
+      "latest_note_url": null,
+      "note_count": 0,
+      "open_access_pdf_url": null,
+      "pdf_url": null,
+      "project_url": null,
+      "published_at": "2026-12-06",
+      "published_date": "2026-12-06",
+      "reading_advice": "save_for_later",
+      "reading_status": "backlog",
+      "recommendation_level": "B",
+      "score": 0.653,
+      "scores": {
+        "classic_value": 0.35,
+        "engineering_transferability": 0.48,
+        "recency": 0.78,
+        "source_quality": 0.68,
+        "total": 0.653,
+        "user_relevance": 0.75
+      },
+      "selected_for_s_level": false,
+      "source": "biorxiv",
+      "source_group": "cognition_social",
+      "source_type": "recent_7d",
+      "source_url": "https://doi.org/10.64898/2025.12.17.694881",
+      "suggested_note_title": null,
+      "suggested_note_type": null,
+      "tags": [
+        "neuroscience",
+        "cognition_social",
+        "biorxiv"
+      ],
+      "title": "The Sweet Spot of Plasticity in Perceptual Learning Dependson Training Variability",
+      "title_zh": null,
+      "topics": [
+        "cognition"
+      ],
+      "url": "https://doi.org/10.64898/2025.12.17.694881",
+      "venue": "bioRxiv",
+      "why_recommended": "Ranked by recency signal across configured topics."
+    },
+    {
+      "abstract": "Abstract Background: Administering the same cognitive task in the laboratory and in daily life could help researchers link controlled measurements with changes in everyday performance. Doing so requires both a means of deploying the same task across settings and reliable information about when stimuli appear on participants own devices. However, on mobile devices, the delay between a request to display a stimulus and its visible onset can vary by tens of milliseconds across devices, complicating the interpretation of timing-sensitive measures collected in the field. Objective: We developed the Mobile Experimental Research Investigative Toolkit (MERIT), a no-code platform for visually authoring cognitive tasks. A single task definition supports synchronized laboratory recording and scheduled delivery through Curious, where cognitive burst sampling can be combined with ecological momentary assessment. We evaluated MERIT's visual stimulus timing and event-marker fidelity across mobile devices. Methods: MERIT supports reaction-time, continuous-control, drawing, and sequential tasks through a visual builder and a native Unity player embedded in the Curious iOS and Android apps. On 7 phones and tablets, we used photodiodes sampled at 2 kHz to measure visible stimulus onset relative to MERIT's display flip timestamps and to compare observed durations with a requested 500 ms. Photodiodes were recorded by a separately clocked system and aligned with device timestamps through Lab Streaming Layer (LSL) over USB and Wi-Fi. We also tested an older phone under rendering overload and assessed how closely LSL event markers tracked MERIT's clock. Results: Request-based timestamps preceded visible onset; stimulus requests preceded display flips by 2 to 4 refreshes, corresponding to a delay of up to approximately 67 ms at 60 Hz. MERIT's flip-based timestamps were unaffected. Across 28,787 stimulus onsets, light appeared at the top of the display 1.5 to 2.6 ms after the recorded flip, with low within-device variability (robust SD <= 0.36 ms). At the center of the display, the delay was approximately 5 to 10 ms, depending on the device. Outside the overload test, mean stimulus durations were within 0.8 ms of the requested 500 ms. During overload, MERIT's recorded durations agreed with photodiode measurements even when the device missed the requested duration. Delays were similar over USB and Wi-Fi. LSL marker timestamps tracked MERIT's clock with a median residual SD of 0.025 ms across USB and Wi-Fi. The uncertainty on absolute alignment between independently clocked devices was larger, at +/-0.7 to 1.2 ms over USB and +/- 3.0 to 5.1 ms over Wi-Fi. Conclusions: MERIT enables researchers to author a cognitive task without code, synchronize its events with electroencephalography, eye tracking, or physiological recordings in the laboratory, and deliver the same task through Curious for ecological momentary assessment or burst sampling, with submillisecond within-device variability in display timing. This workflow allows studies to test whether laboratory-characterized measures capture meaningful variation in everyday performance. Because MERIT records the timing each device achieved, timing quality can be reported per deployment.",
+      "authors": [
+        "Colcombe, S. J.",
+        "Milham, M.",
+        "Brookover, J.",
+        "Ay, C. T.",
+        "Xiao, M.",
+        "Palmatier, C.",
+        "Salum, G.",
+        "Klein, A."
+      ],
+      "categories": [
+        "neuroscience"
+      ],
+      "citation_count": null,
+      "classic_status": null,
+      "code_url": null,
+      "deep_read_note_url": null,
+      "difficulty": null,
+      "enrichment_sources": [],
+      "existing_note_url": null,
+      "external_ids": {
+        "DOI": "10.64898/2026.09.13.751236"
+      },
+      "field": null,
+      "fields_of_study": [
+        "Neuroscience"
+      ],
+      "id": "biorxiv:10.64898/2026.09.13.751236",
+      "identifiers": {
+        "DOI": "10.64898/2026.09.13.751236",
+        "doi": "10.64898/2026.09.13.751236",
+        "server": "biorxiv"
+      },
+      "influential_citation_count": null,
+      "institutions": [],
+      "latest_note_url": null,
+      "note_count": 0,
+      "open_access_pdf_url": null,
+      "pdf_url": null,
+      "project_url": null,
+      "published_at": "2026-12-06",
+      "published_date": "2026-12-06",
+      "reading_advice": "save_for_later",
+      "reading_status": "backlog",
+      "recommendation_level": "B",
+      "score": 0.653,
+      "scores": {
+        "classic_value": 0.35,
+        "engineering_transferability": 0.48,
+        "recency": 0.78,
+        "source_quality": 0.68,
+        "total": 0.653,
+        "user_relevance": 0.75
+      },
+      "selected_for_s_level": false,
+      "source": "biorxiv",
+      "source_group": "cognition_social",
+      "source_type": "recent_7d",
+      "source_url": "https://doi.org/10.64898/2026.09.13.751236",
+      "suggested_note_title": null,
+      "suggested_note_type": null,
+      "tags": [
+        "neuroscience",
+        "cognition_social",
+        "biorxiv"
+      ],
+      "title": "MERIT: A No-Code Platform for Unifying High-Precision Cognitive Assessment Across Laboratory and Real-World Settings",
+      "title_zh": null,
+      "topics": [
+        "cognition"
+      ],
+      "url": "https://doi.org/10.64898/2026.09.13.751236",
+      "venue": "bioRxiv",
+      "why_recommended": "Ranked by recency signal across configured topics."
+    },
+    {
+      "abstract": "Young adults are now more likely to use e-cigarettes than combustible cigarettes. Although regular vaping can lead to nicotine dependence, the neurobiology of vaping craving remains poorly understood. We used a cue-reactivity fMRI paradigm to develop a brain signature of vaping cue-elicited craving, compared it with other brain signatures, and tested its validity. Using LASSO-PCR with leave-one-subject-out cross-validation, we identified a distributed pattern of brain activity that reliably predicted image-level vaping craving derived from an independent sample. The vaping-craving signature was also substantially distinct from smoking- and food-craving signatures, both spatially and functionally, and showed specificity relative to previously established craving signatures. Moreover, greater signature expression was associated with greater e-cigarette dependence severity and showed a positive, though modest, prospective association with daily puff counts over four weeks, demonstrating the signature's behavioral and clinical relevance. Together, these findings establish a cross-validated brain signature of vaping cue-elicited craving, demonstrate its differentiation from other craving-related brain patterns, and link its expression to e-cigarette dependence and day-to-day e-cigarette use. More broadly, they support the potential of this framework for developing reproducible brain markers of craving.",
+      "authors": [
+        "Zhao, S. M.",
+        "Yu, H.",
+        "Koban, L.",
+        "Wang, Y.",
+        "Peng, Q.",
+        "Ye, T.",
+        "Amlung, M.",
+        "MacKillop, J.",
+        "Sweet, L.",
+        "Liu, J."
+      ],
+      "categories": [
+        "neuroscience"
+      ],
+      "citation_count": null,
+      "classic_status": null,
+      "code_url": null,
+      "deep_read_note_url": null,
+      "difficulty": null,
+      "enrichment_sources": [],
+      "existing_note_url": null,
+      "external_ids": {
+        "DOI": "10.64898/2026.10.15.759290"
+      },
+      "field": null,
+      "fields_of_study": [
+        "Neuroscience"
+      ],
+      "id": "biorxiv:10.64898/2026.10.15.759290",
+      "identifiers": {
+        "DOI": "10.64898/2026.10.15.759290",
+        "doi": "10.64898/2026.10.15.759290",
+        "server": "biorxiv"
+      },
+      "influential_citation_count": null,
+      "institutions": [],
+      "latest_note_url": null,
+      "note_count": 0,
+      "open_access_pdf_url": null,
+      "pdf_url": null,
+      "project_url": null,
+      "published_at": "2026-12-06",
+      "published_date": "2026-12-06",
+      "reading_advice": "save_for_later",
+      "reading_status": "backlog",
+      "recommendation_level": "B",
+      "score": 0.653,
+      "scores": {
+        "classic_value": 0.35,
+        "engineering_transferability": 0.48,
+        "recency": 0.78,
+        "source_quality": 0.68,
+        "total": 0.653,
+        "user_relevance": 0.75
+      },
+      "selected_for_s_level": false,
+      "source": "biorxiv",
+      "source_group": "cognition_social",
+      "source_type": "recent_7d",
+      "source_url": "https://doi.org/10.64898/2026.10.15.759290",
+      "suggested_note_title": null,
+      "suggested_note_type": null,
+      "tags": [
+        "neuroscience",
+        "cognition_social",
+        "biorxiv"
+      ],
+      "title": "A brain signature of vaping cue-elicited craving",
+      "title_zh": null,
+      "topics": [
+        "cognition"
+      ],
+      "url": "https://doi.org/10.64898/2026.10.15.759290",
+      "venue": "bioRxiv",
+      "why_recommended": "Ranked by recency signal across configured topics."
+    },
+    {
+      "abstract": "A critical aspect of human cognition is the ability to use our knowledge about the laws of physics to make predictions about physical events. Whether this ability is based on abstract processes or is grounded in our body-environment interactions remains an open debate. We used computerised physical-reasoning tasks under terrestrial and visually simulated altered gravity to test whether vestibular perturbation influences reasoning. Specifically, we tested participants in computerised reasoning games, while disrupting their gravitational signalling using Galvanic Vestibular Stimulation (GVS). In games requiring reasoning about terrestrial gravity, the GVS influenced spatial aspects of participants strategies, and yielded selected game-level effects. However, the effects of GVS varied when the games required reasoning about altered gravity. Our findings suggest that vestibular perturbation can influence selected aspects of physical reasoning, with tentative evidence that these effects vary across gravitational contexts.",
+      "authors": [
+        "Grandchamp des Raux, H.",
+        "Ghilardi, T.",
+        "Ferre, E. R.",
+        "Ossmy, O."
+      ],
+      "categories": [
+        "neuroscience"
+      ],
+      "citation_count": null,
+      "classic_status": null,
+      "code_url": null,
+      "deep_read_note_url": null,
+      "difficulty": null,
+      "enrichment_sources": [],
+      "existing_note_url": null,
+      "external_ids": {
+        "DOI": "10.64898/2026.03.16.712090"
+      },
+      "field": null,
+      "fields_of_study": [
+        "Neuroscience"
+      ],
+      "id": "biorxiv:10.64898/2026.03.16.712090",
+      "identifiers": {
+        "DOI": "10.64898/2026.03.16.712090",
+        "doi": "10.64898/2026.03.16.712090",
+        "server": "biorxiv"
+      },
+      "influential_citation_count": null,
+      "institutions": [],
+      "latest_note_url": null,
+      "note_count": 0,
+      "open_access_pdf_url": null,
+      "pdf_url": null,
+      "project_url": null,
+      "published_at": "2026-12-06",
+      "published_date": "2026-12-06",
+      "reading_advice": "save_for_later",
+      "reading_status": "backlog",
+      "recommendation_level": "B",
+      "score": 0.653,
+      "scores": {
+        "classic_value": 0.35,
+        "engineering_transferability": 0.48,
+        "recency": 0.78,
+        "source_quality": 0.68,
+        "total": 0.653,
+        "user_relevance": 0.75
+      },
+      "selected_for_s_level": false,
+      "source": "biorxiv",
+      "source_group": "cognition_social",
+      "source_type": "recent_7d",
+      "source_url": "https://doi.org/10.64898/2026.03.16.712090",
+      "suggested_note_title": null,
+      "suggested_note_type": null,
+      "tags": [
+        "neuroscience",
+        "cognition_social",
+        "biorxiv"
+      ],
+      "title": "Real-Time Embodied Experience Shapes High-Level Reasoning Under Altered Gravity",
+      "title_zh": null,
+      "topics": [
+        "cognition"
+      ],
+      "url": "https://doi.org/10.64898/2026.03.16.712090",
+      "venue": "bioRxiv",
+      "why_recommended": "Ranked by recency signal across configured topics."
+    },
+    {
+      "abstract": "Spinal cord stimulation (SCS) is an established therapy for neuropathic pain, typically delivered at either low (60 Hz) or high (1 kHz) frequencies, with analgesic effects largely dependent on active stimulation. Here, we investigated whether combined-frequency SCS produces sustained analgesia beyond stimulation periods and explored the underlying mechanisms. Using a spared nerve injury (SNI) model in both rats and mice, we applied dual-frequency SCS (60 Hz + 1 kHz). This paradigm produced robust reversal of mechanical allodynia during stimulation and, notably, a progressive and long-lasting analgesic effect that persisted for days to weeks after stimulation cessation. RNA sequencing revealed pronounced immune-related transcriptional changes in the spinal cord, including upregulation of innate immune, pro-resolution, and neutrophil-associated pathways. Functional studies demonstrated that neutrophil depletion attenuated SCS-induced analgesia, whereas intrathecal S100A8 treatment mimicked therapeutic effects via CD69/SOCS3 signaling. These findings identify dual-frequency SCS as a promising strategy to prolong analgesia and highlight a critical role for neuroimmune modulation in sustained pain relief.",
+      "authors": [
+        "Huh, Y.",
+        "Song, S.",
+        "Chen, J.",
+        "Chen, T.",
+        "Zhang, T.",
+        "Hershey, B.",
+        "Esteller, R.",
+        "Ji, R.-R."
+      ],
+      "categories": [
+        "neuroscience"
+      ],
+      "citation_count": null,
+      "classic_status": null,
+      "code_url": null,
+      "deep_read_note_url": null,
+      "difficulty": null,
+      "enrichment_sources": [],
+      "existing_note_url": null,
+      "external_ids": {
+        "DOI": "10.64898/2026.08.06.742589"
+      },
+      "field": null,
+      "fields_of_study": [
+        "Neuroscience"
+      ],
+      "id": "biorxiv:10.64898/2026.08.06.742589",
+      "identifiers": {
+        "DOI": "10.64898/2026.08.06.742589",
+        "doi": "10.64898/2026.08.06.742589",
+        "server": "biorxiv"
+      },
+      "influential_citation_count": null,
+      "institutions": [],
+      "latest_note_url": null,
+      "note_count": 0,
+      "open_access_pdf_url": null,
+      "pdf_url": null,
+      "project_url": null,
+      "published_at": "2026-12-06",
+      "published_date": "2026-12-06",
+      "reading_advice": "save_for_later",
+      "reading_status": "backlog",
+      "recommendation_level": "B",
+      "score": 0.653,
+      "scores": {
+        "classic_value": 0.35,
+        "engineering_transferability": 0.48,
+        "recency": 0.78,
+        "source_quality": 0.68,
+        "total": 0.653,
+        "user_relevance": 0.75
+      },
+      "selected_for_s_level": false,
+      "source": "biorxiv",
+      "source_group": "cognition_social",
+      "source_type": "recent_7d",
+      "source_url": "https://doi.org/10.64898/2026.08.06.742589",
+      "suggested_note_title": null,
+      "suggested_note_type": null,
+      "tags": [
+        "neuroscience",
+        "cognition_social",
+        "biorxiv"
+      ],
+      "title": "Combination spinal cord stimulation at different frequencies produces sustained pain relief with immune activation",
+      "title_zh": null,
+      "topics": [
+        "cognition"
+      ],
+      "url": "https://doi.org/10.64898/2026.08.06.742589",
+      "venue": "bioRxiv",
+      "why_recommended": "Ranked by recency signal across configured topics."
+    },
+    {
+      "abstract": "Successful movement requires continuous adjustments in response to changes in internal and external environments. To do so, neural circuits continuously compare efference copies of motor commands with sensory feedback to respond to sensorimotor errors. Some responses occur within milliseconds, indicating that they are likely mediated by circuits within the spinal cord. Here, by using mouse genetics combined with viral tracing, electrophysiology, and behavioural testing, we describe spinal cord circuits involving dI3 neurons, showing that they receive multimodal sensory inputs and direct efferent copies from Renshaw cells. We further show that they form connections to flexor and extensor motor pools. Reducing dI3 neuronal activity diminished phase dependent stumbling corrective responses, as did disrupting Renshaw cell circuits. Altogether our findings suggest the presence, in the spinal cord, of intrinsic state-dependent corrective circuits that compare efferent copies with sensory feedback to generate immediate corrections of movements.",
+      "authors": [
+        "Ozyurt, M. G.",
+        "Chiasson, S.",
+        "Laliberte, A. M.",
+        "Nascimento, F.",
+        "Khan, E.",
+        "Mayer, W. P.",
+        "Bhumbra, G. S.",
+        "Akay, T.",
+        "Bui, T. V.",
+        "Beato, M.",
+        "Brownstone, R. M.",
+        "Ronzano, R."
+      ],
+      "categories": [
+        "neuroscience"
+      ],
+      "citation_count": null,
+      "classic_status": null,
+      "code_url": null,
+      "deep_read_note_url": null,
+      "difficulty": null,
+      "enrichment_sources": [],
+      "existing_note_url": null,
+      "external_ids": {
+        "DOI": "10.1101/2025.08.27.672590"
+      },
+      "field": null,
+      "fields_of_study": [
+        "Neuroscience"
+      ],
+      "id": "biorxiv:10.1101/2025.08.27.672590",
+      "identifiers": {
+        "DOI": "10.1101/2025.08.27.672590",
+        "doi": "10.1101/2025.08.27.672590",
+        "server": "biorxiv"
+      },
+      "influential_citation_count": null,
+      "institutions": [],
+      "latest_note_url": null,
+      "note_count": 0,
+      "open_access_pdf_url": null,
+      "pdf_url": null,
+      "project_url": null,
+      "published_at": "2026-12-06",
+      "published_date": "2026-12-06",
+      "reading_advice": "save_for_later",
+      "reading_status": "backlog",
+      "recommendation_level": "B",
+      "score": 0.653,
+      "scores": {
+        "classic_value": 0.35,
+        "engineering_transferability": 0.48,
+        "recency": 0.78,
+        "source_quality": 0.68,
+        "total": 0.653,
+        "user_relevance": 0.75
+      },
+      "selected_for_s_level": false,
+      "source": "biorxiv",
+      "source_group": "cognition_social",
+      "source_type": "recent_7d",
+      "source_url": "https://doi.org/10.1101/2025.08.27.672590",
+      "suggested_note_title": null,
+      "suggested_note_type": null,
+      "tags": [
+        "neuroscience",
+        "cognition_social",
+        "biorxiv"
+      ],
+      "title": "Intrinsic spinal cord circuits compare sensory inputs and efference copies to correct for perturbations to ongoing movement",
+      "title_zh": null,
+      "topics": [
+        "cognition"
+      ],
+      "url": "https://doi.org/10.1101/2025.08.27.672590",
+      "venue": "bioRxiv",
+      "why_recommended": "Ranked by recency signal across configured topics."
+    }
+  ],
+  "public_json_version": "0.4",
+  "s_level_candidate_ids": [],
+  "s_level_paper_id": null,
+  "source_mode_summary": {
+    "recent_7d": 6
+  },
+  "summary": "Selected 6 papers: 6 recent candidates and 0 classic fallback items."
+}
