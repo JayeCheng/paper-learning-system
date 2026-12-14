@@ -541,6 +541,12 @@ arxiv:2612.17282v1,backlog,medium,,2026-12-11T11:30:41+00:00,"How AI Agents Refa
 arxiv:2612.17303v1,backlog,medium,,2026-12-11T11:30:41+00:00,Random Splits Overstate Knowledge Tracing,llm_agent,B
 arxiv:2612.17344v1,backlog,medium,,2026-12-11T11:30:41+00:00,SoPhy: Physically Plausible Video Generation via Self-Distillation,gpu_graphics,B
 arxiv:2612.17345v1,backlog,medium,,2026-12-11T11:30:41+00:00,VITRO: Extracting Objects Sealed in Refractive Containers with Gaussian Ray Tracing,gpu_graphics,B
+arxiv:2612.18582v1,backlog,medium,,2026-12-14T09:56:44+00:00,MDO: A File Format for Teaching LLMs to Define a Design Space,cognition_social,B
+arxiv:2612.18788v1,backlog,medium,,2026-12-14T09:56:44+00:00,Boosting FP64 Linear Algebra on Apple Silicon with GPU Neural Accelerators via the Ozaki-II Scheme,architecture,A
+arxiv:2612.18988v1,backlog,medium,,2026-12-14T09:56:44+00:00,Looking Without Seeing: Visual Grounding Is Frozen at the Prompt in Vision-Language Models,gpu_graphics,B
+arxiv:2612.19026v1,backlog,medium,,2026-12-14T09:56:44+00:00,A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies,llm_agent,B
+arxiv:2612.19031v1,backlog,medium,,2026-12-14T09:56:44+00:00,Beyond Compliance: Norm Internalisation in Multi-Agent Systems,llm_agent,B
+arxiv:2612.19038v1,backlog,medium,,2026-12-14T09:56:44+00:00,ArcheOne-3D: Grounding Any 3D Object in the Wild,gpu_graphics,B
 biorxiv:10.1101/2023.01.10.523479,backlog,medium,,2026-09-28T00:33:07+00:00,How Occam's razor guides human decision-making,cognition_social,B
 biorxiv:10.1101/2023.10.14.562359,backlog,medium,,2026-12-03T21:27:24+00:00,Enhanced KNa1.1 Channel Underlies Cortical Hyperexcitability and Seizure Susceptibility after Traumatic Brain Injury,cognition_social,B
 biorxiv:10.1101/2024.03.07.583890,backlog,medium,,2026-10-19T00:08:58+00:00,Computation or Weight Adaptation? Rethinking the Role of Plasticity in Learning,cognition_social,B

@@ -4863,6 +4863,54 @@
     {
       "confidence": 0.5,
       "relation": "related_to",
+      "source": "arxiv:2612.18582v1",
+      "target": "llm_agent"
+    },
+    {
+      "confidence": 0.5,
+      "relation": "related_to",
+      "source": "arxiv:2612.18582v1",
+      "target": "cognition"
+    },
+    {
+      "confidence": 0.5,
+      "relation": "related_to",
+      "source": "arxiv:2612.18582v1",
+      "target": "cognition_social"
+    },
+    {
+      "confidence": 0.5,
+      "relation": "related_to",
+      "source": "arxiv:2612.18788v1",
+      "target": "architecture"
+    },
+    {
+      "confidence": 0.5,
+      "relation": "related_to",
+      "source": "arxiv:2612.18988v1",
+      "target": "gpu_graphics"
+    },
+    {
+      "confidence": 0.5,
+      "relation": "related_to",
+      "source": "arxiv:2612.19026v1",
+      "target": "llm_agent"
+    },
+    {
+      "confidence": 0.5,
+      "relation": "related_to",
+      "source": "arxiv:2612.19031v1",
+      "target": "llm_agent"
+    },
+    {
+      "confidence": 0.5,
+      "relation": "related_to",
+      "source": "arxiv:2612.19038v1",
+      "target": "gpu_graphics"
+    },
+    {
+      "confidence": 0.5,
+      "relation": "related_to",
       "source": "biorxiv:10.1101/2023.01.10.523479",
       "target": "cognition"
     },
@@ -11026,6 +11074,55 @@
       "type": "paper"
     },
     {
+      "id": "arxiv:2612.18582v1",
+      "label": "MDO: A File Format for Teaching LLMs to Define a Design Space",
+      "topics": [
+        "llm_agent",
+        "cognition"
+      ],
+      "type": "paper"
+    },
+    {
+      "id": "arxiv:2612.18788v1",
+      "label": "Boosting FP64 Linear Algebra on Apple Silicon with GPU Neural Accelerators via the Ozaki-II Scheme",
+      "topics": [
+        "architecture"
+      ],
+      "type": "paper"
+    },
+    {
+      "id": "arxiv:2612.18988v1",
+      "label": "Looking Without Seeing: Visual Grounding Is Frozen at the Prompt in Vision-Language Models",
+      "topics": [
+        "gpu_graphics"
+      ],
+      "type": "paper"
+    },
+    {
+      "id": "arxiv:2612.19026v1",
+      "label": "A$\u03c4$A: A Benchmark for Multi-Agent Interaction in Agentic Economies",
+      "topics": [
+        "llm_agent"
+      ],
+      "type": "paper"
+    },
+    {
+      "id": "arxiv:2612.19031v1",
+      "label": "Beyond Compliance: Norm Internalisation in Multi-Agent Systems",
+      "topics": [
+        "llm_agent"
+      ],
+      "type": "paper"
+    },
+    {
+      "id": "arxiv:2612.19038v1",
+      "label": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
+      "topics": [
+        "gpu_graphics"
+      ],
+      "type": "paper"
+    },
+    {
       "id": "biorxiv:10.1101/2023.01.10.523479",
       "label": "How Occam's razor guides human decision-making",
       "topics": [
@@ -12211,5 +12308,5 @@
     }
   ],
   "public_json_version": "0.4",
-  "updated_at": "2026-12-13T09:34:51+00:00"
+  "updated_at": "2026-12-14T09:56:44+00:00"
 }

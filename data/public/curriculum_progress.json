@@ -11,7 +11,7 @@
         "arxiv:2611.24331v1",
         "arxiv:2611.30159v1"
       ],
-      "planned_count": 99
+      "planned_count": 100
     },
     {
       "completed_count": 0,
@@ -23,7 +23,7 @@
         "arxiv:2612.13330v1",
         "arxiv:2609.36898v1"
       ],
-      "planned_count": 208
+      "planned_count": 209
     },
     {
       "completed_count": 0,
@@ -35,7 +35,7 @@
         "arxiv:2612.13330v1",
         "arxiv:2611.41383v1"
       ],
-      "planned_count": 230
+      "planned_count": 231
     },
     {
       "completed_count": 0,
@@ -47,7 +47,7 @@
         "arxiv:2610.11653v1",
         "arxiv:2611.05802v1"
       ],
-      "planned_count": 197
+      "planned_count": 199
     },
     {
       "completed_count": 0,
@@ -59,7 +59,7 @@
         "arxiv:2611.05892v1",
         "arxiv:2611.24165v1"
       ],
-      "planned_count": 314
+      "planned_count": 317
     },
     {
       "completed_count": 0,
@@ -74,5 +74,5 @@
       "planned_count": 18
     }
   ],
-  "updated_at": "2026-12-13T09:34:51+00:00"
+  "updated_at": "2026-12-14T09:56:44+00:00"
 }
