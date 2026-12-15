@@ -547,6 +547,12 @@ arxiv:2612.18988v1,backlog,medium,,2026-12-14T09:56:44+00:00,Looking Without See
 arxiv:2612.19026v1,backlog,medium,,2026-12-14T09:56:44+00:00,A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies,llm_agent,B
 arxiv:2612.19031v1,backlog,medium,,2026-12-14T09:56:44+00:00,Beyond Compliance: Norm Internalisation in Multi-Agent Systems,llm_agent,B
 arxiv:2612.19038v1,backlog,medium,,2026-12-14T09:56:44+00:00,ArcheOne-3D: Grounding Any 3D Object in the Wild,gpu_graphics,B
+arxiv:2612.21977v1,backlog,medium,,2026-12-15T15:58:53+00:00,Enabling Real-Time Full-Duplex Omni-Modal Inference on Smartphones,architecture,A
+arxiv:2612.22583v1,backlog,medium,,2026-12-15T15:58:53+00:00,Social Media Analysis in the Transformers Era: Insights and Recommendations from a COVID-19 Case Study on Multilingual Sentiment Analysis,cognition_social,A
+arxiv:2612.22727v1,backlog,medium,,2026-12-15T15:58:53+00:00,"YOLOEZ: A Graphical Interface for Data Labeling, Training, and Inference with YOLO",gpu_graphics,A
+arxiv:2612.22772v1,backlog,medium,,2026-12-15T15:58:53+00:00,Direct Text-Driven Humanoid Control as Motion Diffusion,gpu_graphics,A
+arxiv:2612.22849v1,backlog,medium,,2026-12-15T15:58:53+00:00,Auditing the Winner: An Upper Bound on What Critic Disagreement Adds Beyond the Selector on SWE-Agent Trajectories,llm_agent,A
+arxiv:2612.22869v1,backlog,medium,,2026-12-15T15:58:53+00:00,SHIGURE: Connecting Software Architecture Analysis and Evolution in One Geometry,llm_agent,A
 biorxiv:10.1101/2023.01.10.523479,backlog,medium,,2026-09-28T00:33:07+00:00,How Occam's razor guides human decision-making,cognition_social,B
 biorxiv:10.1101/2023.10.14.562359,backlog,medium,,2026-12-03T21:27:24+00:00,Enhanced KNa1.1 Channel Underlies Cortical Hyperexcitability and Seizure Susceptibility after Traumatic Brain Injury,cognition_social,B
 biorxiv:10.1101/2024.03.07.583890,backlog,medium,,2026-10-19T00:08:58+00:00,Computation or Weight Adaptation? Rethinking the Role of Plasticity in Learning,cognition_social,B
