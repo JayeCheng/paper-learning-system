@@ -5025,6 +5025,42 @@
     {
       "confidence": 0.5,
       "relation": "related_to",
+      "source": "arxiv:2612.25749v1",
+      "target": "gpu_graphics"
+    },
+    {
+      "confidence": 0.5,
+      "relation": "related_to",
+      "source": "arxiv:2612.25751v1",
+      "target": "gpu_graphics"
+    },
+    {
+      "confidence": 0.5,
+      "relation": "related_to",
+      "source": "arxiv:2612.25779v1",
+      "target": "llm_agent"
+    },
+    {
+      "confidence": 0.5,
+      "relation": "related_to",
+      "source": "arxiv:2612.25800v1",
+      "target": "architecture"
+    },
+    {
+      "confidence": 0.5,
+      "relation": "related_to",
+      "source": "arxiv:2612.25800v1",
+      "target": "llm_agent"
+    },
+    {
+      "confidence": 0.5,
+      "relation": "related_to",
+      "source": "arxiv:2612.25816v1",
+      "target": "llm_agent"
+    },
+    {
+      "confidence": 0.5,
+      "relation": "related_to",
       "source": "biorxiv:10.1101/2023.01.10.523479",
       "target": "cognition"
     },
@@ -11338,6 +11374,47 @@
       "type": "paper"
     },
     {
+      "id": "arxiv:2612.25749v1",
+      "label": "PhenoGen: Per-Genotype 4D Plant Generation from Reconstructed Plants",
+      "topics": [
+        "gpu_graphics"
+      ],
+      "type": "paper"
+    },
+    {
+      "id": "arxiv:2612.25751v1",
+      "label": "Realistic Composite Fabrics",
+      "topics": [
+        "gpu_graphics"
+      ],
+      "type": "paper"
+    },
+    {
+      "id": "arxiv:2612.25779v1",
+      "label": "Disagree to Deploy: Discordance Retrieval for Sparse Evaluation of LLMs",
+      "topics": [
+        "llm_agent"
+      ],
+      "type": "paper"
+    },
+    {
+      "id": "arxiv:2612.25800v1",
+      "label": "Which vLLM? Baseline Identity and Version Sensitivity in Multi-LoRA Serving Evaluations",
+      "topics": [
+        "architecture",
+        "llm_agent"
+      ],
+      "type": "paper"
+    },
+    {
+      "id": "arxiv:2612.25816v1",
+      "label": "Internalizing the Unspoken: Test-Time Self-Distillation for Implicit Response Control in Speech Language Models",
+      "topics": [
+        "llm_agent"
+      ],
+      "type": "paper"
+    },
+    {
       "id": "biorxiv:10.1101/2023.01.10.523479",
       "label": "How Occam's razor guides human decision-making",
       "topics": [
@@ -12523,5 +12600,5 @@
     }
   ],
   "public_json_version": "0.4",
-  "updated_at": "2026-12-16T09:46:15+00:00"
+  "updated_at": "2026-12-17T02:13:25+00:00"
 }

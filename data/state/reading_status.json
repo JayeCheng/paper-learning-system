@@ -7840,6 +7840,76 @@
       "status": "backlog",
       "updated_at": "2026-12-16T09:46:15+00:00"
     },
+    "arxiv:2612.25749v1": {
+      "history": [
+        {
+          "at": "2026-12-17T02:13:25+00:00",
+          "source": "daily_pipeline",
+          "status": "backlog"
+        }
+      ],
+      "notes_path": null,
+      "paper_id": "arxiv:2612.25749v1",
+      "priority": "medium",
+      "status": "backlog",
+      "updated_at": "2026-12-17T02:13:25+00:00"
+    },
+    "arxiv:2612.25751v1": {
+      "history": [
+        {
+          "at": "2026-12-17T02:13:25+00:00",
+          "source": "daily_pipeline",
+          "status": "backlog"
+        }
+      ],
+      "notes_path": null,
+      "paper_id": "arxiv:2612.25751v1",
+      "priority": "medium",
+      "status": "backlog",
+      "updated_at": "2026-12-17T02:13:25+00:00"
+    },
+    "arxiv:2612.25779v1": {
+      "history": [
+        {
+          "at": "2026-12-17T02:13:25+00:00",
+          "source": "daily_pipeline",
+          "status": "backlog"
+        }
+      ],
+      "notes_path": null,
+      "paper_id": "arxiv:2612.25779v1",
+      "priority": "medium",
+      "status": "backlog",
+      "updated_at": "2026-12-17T02:13:25+00:00"
+    },
+    "arxiv:2612.25800v1": {
+      "history": [
+        {
+          "at": "2026-12-17T02:13:25+00:00",
+          "source": "daily_pipeline",
+          "status": "backlog"
+        }
+      ],
+      "notes_path": null,
+      "paper_id": "arxiv:2612.25800v1",
+      "priority": "medium",
+      "status": "backlog",
+      "updated_at": "2026-12-17T02:13:25+00:00"
+    },
+    "arxiv:2612.25816v1": {
+      "history": [
+        {
+          "at": "2026-12-17T02:13:25+00:00",
+          "source": "daily_pipeline",
+          "status": "backlog"
+        }
+      ],
+      "notes_path": null,
+      "paper_id": "arxiv:2612.25816v1",
+      "priority": "medium",
+      "status": "backlog",
+      "updated_at": "2026-12-17T02:13:25+00:00"
+    },
     "biorxiv:10.1101/2023.01.10.523479": {
       "history": [
         {
@@ -9816,5 +9886,5 @@
     }
   },
   "state_version": "0.3",
-  "updated_at": "2026-12-16T09:46:15+00:00"
+  "updated_at": "2026-12-17T02:13:25+00:00"
 }

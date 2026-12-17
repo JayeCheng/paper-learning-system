@@ -11,7 +11,7 @@
         "arxiv:2611.24331v1",
         "arxiv:2611.30159v1"
       ],
-      "planned_count": 102
+      "planned_count": 103
     },
     {
       "completed_count": 0,
@@ -47,7 +47,7 @@
         "arxiv:2610.11653v1",
         "arxiv:2611.05802v1"
       ],
-      "planned_count": 204
+      "planned_count": 206
     },
     {
       "completed_count": 0,
@@ -59,7 +59,7 @@
         "arxiv:2611.05892v1",
         "arxiv:2611.24165v1"
       ],
-      "planned_count": 325
+      "planned_count": 328
     },
     {
       "completed_count": 0,
@@ -74,5 +74,5 @@
       "planned_count": 19
     }
   ],
-  "updated_at": "2026-12-16T09:46:15+00:00"
+  "updated_at": "2026-12-17T02:13:25+00:00"
 }

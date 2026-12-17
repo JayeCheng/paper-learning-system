@@ -553,12 +553,17 @@ arxiv:2612.22727v1,backlog,medium,,2026-12-15T15:58:53+00:00,"YOLOEZ: A Graphica
 arxiv:2612.22772v1,backlog,medium,,2026-12-15T15:58:53+00:00,Direct Text-Driven Humanoid Control as Motion Diffusion,gpu_graphics,A
 arxiv:2612.22849v1,backlog,medium,,2026-12-15T15:58:53+00:00,Auditing the Winner: An Upper Bound on What Critic Disagreement Adds Beyond the Selector on SWE-Agent Trajectories,llm_agent,A
 arxiv:2612.22869v1,backlog,medium,,2026-12-15T15:58:53+00:00,SHIGURE: Connecting Software Architecture Analysis and Evolution in One Geometry,llm_agent,A
-arxiv:2612.24909v1,backlog,medium,,2026-12-16T09:46:15+00:00,A foundation model of visual brain activity across modalities and species,cognition_social,A
+arxiv:2612.24909v1,backlog,medium,,2026-12-16T09:46:15+00:00,A foundation model of visual brain activity across modalities and species,cognition_social,B
 arxiv:2612.25078v1,backlog,medium,,2026-12-16T09:46:15+00:00,Estimating LLM Serving Latency Near and Beyond the Training Data,architecture,A
 arxiv:2612.25133v1,backlog,medium,,2026-12-16T09:46:15+00:00,Training for Track & Field: A Benchmark of Machine-Learning-Based Track Finders in High-Luminosity LHC Conditions,llm_agent,A
 arxiv:2612.25141v1,backlog,medium,,2026-12-16T09:46:15+00:00,SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards,gpu_graphics,A
 arxiv:2612.25144v1,backlog,medium,,2026-12-16T09:46:15+00:00,PokeBot: Physics-Ready Digital Twins from a Phone and a Poke,llm_agent,A
 arxiv:2612.25145v1,backlog,medium,,2026-12-16T09:46:15+00:00,MapSplat: Feed-Forward Geometry Beyond Visible Surfaces,gpu_graphics,A
+arxiv:2612.25749v1,backlog,medium,,2026-12-17T02:13:25+00:00,PhenoGen: Per-Genotype 4D Plant Generation from Reconstructed Plants,gpu_graphics,A
+arxiv:2612.25751v1,backlog,medium,,2026-12-17T02:13:25+00:00,Realistic Composite Fabrics,gpu_graphics,A
+arxiv:2612.25779v1,backlog,medium,,2026-12-17T02:13:25+00:00,Disagree to Deploy: Discordance Retrieval for Sparse Evaluation of LLMs,llm_agent,A
+arxiv:2612.25800v1,backlog,medium,,2026-12-17T02:13:25+00:00,Which vLLM? Baseline Identity and Version Sensitivity in Multi-LoRA Serving Evaluations,architecture,A
+arxiv:2612.25816v1,backlog,medium,,2026-12-17T02:13:25+00:00,Internalizing the Unspoken: Test-Time Self-Distillation for Implicit Response Control in Speech Language Models,llm_agent,A
 biorxiv:10.1101/2023.01.10.523479,backlog,medium,,2026-09-28T00:33:07+00:00,How Occam's razor guides human decision-making,cognition_social,B
 biorxiv:10.1101/2023.10.14.562359,backlog,medium,,2026-12-03T21:27:24+00:00,Enhanced KNa1.1 Channel Underlies Cortical Hyperexcitability and Seizure Susceptibility after Traumatic Brain Injury,cognition_social,B
 biorxiv:10.1101/2024.03.07.583890,backlog,medium,,2026-10-19T00:08:58+00:00,Computation or Weight Adaptation? Rethinking the Role of Plasticity in Learning,cognition_social,B
