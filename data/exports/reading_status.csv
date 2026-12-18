@@ -564,6 +564,12 @@ arxiv:2612.25751v1,backlog,medium,,2026-12-17T02:13:25+00:00,Realistic Composite
 arxiv:2612.25779v1,backlog,medium,,2026-12-17T02:13:25+00:00,Disagree to Deploy: Discordance Retrieval for Sparse Evaluation of LLMs,llm_agent,A
 arxiv:2612.25800v1,backlog,medium,,2026-12-17T02:13:25+00:00,Which vLLM? Baseline Identity and Version Sensitivity in Multi-LoRA Serving Evaluations,architecture,A
 arxiv:2612.25816v1,backlog,medium,,2026-12-17T02:13:25+00:00,Internalizing the Unspoken: Test-Time Self-Distillation for Implicit Response Control in Speech Language Models,llm_agent,A
+arxiv:2612.26712v1,backlog,medium,,2026-12-18T01:23:52+00:00,Vibe-Anime: Making 2D Performances Programmable through a Unified Object Model and Synchronized Spatial Computation,cognition_social,B
+arxiv:2612.27113v1,backlog,medium,,2026-12-18T01:23:52+00:00,Feature Selection for Trajectory Inference,llm_agent,B
+arxiv:2612.27192v1,backlog,medium,,2026-12-18T01:23:52+00:00,Perceptually Uniform Sliders for 3D Editing,gpu_graphics,B
+arxiv:2612.27211v1,backlog,medium,,2026-12-18T01:23:52+00:00,Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design,architecture,A
+arxiv:2612.27220v1,backlog,medium,,2026-12-18T01:23:52+00:00,DeFormer: Latent-Based Music Source Separation Beyond Four Stems,llm_agent,B
+arxiv:2612.27229v1,backlog,medium,,2026-12-18T01:23:52+00:00,Cardea: Learning How Much Robot Policies Should Rely on Imagination,gpu_graphics,B
 biorxiv:10.1101/2023.01.10.523479,backlog,medium,,2026-09-28T00:33:07+00:00,How Occam's razor guides human decision-making,cognition_social,B
 biorxiv:10.1101/2023.10.14.562359,backlog,medium,,2026-12-03T21:27:24+00:00,Enhanced KNa1.1 Channel Underlies Cortical Hyperexcitability and Seizure Susceptibility after Traumatic Brain Injury,cognition_social,B
 biorxiv:10.1101/2024.03.07.583890,backlog,medium,,2026-10-19T00:08:58+00:00,Computation or Weight Adaptation? Rethinking the Role of Plasticity in Learning,cognition_social,B
