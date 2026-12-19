@@ -570,6 +570,12 @@ arxiv:2612.27192v1,backlog,medium,,2026-12-18T01:23:52+00:00,Perceptually Unifor
 arxiv:2612.27211v1,backlog,medium,,2026-12-18T01:23:52+00:00,Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design,architecture,A
 arxiv:2612.27220v1,backlog,medium,,2026-12-18T01:23:52+00:00,DeFormer: Latent-Based Music Source Separation Beyond Four Stems,llm_agent,B
 arxiv:2612.27229v1,backlog,medium,,2026-12-18T01:23:52+00:00,Cardea: Learning How Much Robot Policies Should Rely on Imagination,gpu_graphics,B
+arxiv:2612.28755v1,backlog,medium,,2026-12-19T01:11:49+00:00,FlowShard: Breaking Serialization Bottlenecks in GPU Graph-Based Search,architecture,A
+arxiv:2612.29127v1,backlog,medium,,2026-12-19T01:11:49+00:00,Artificial intelligence assistant versus manual search of national and local clinical guidelines by doctors (Clinical Arena): randomised crossover study,cognition_social,B
+arxiv:2612.29384v1,backlog,medium,,2026-12-19T01:11:49+00:00,Self-Induced Livelock in LLM Agent Harnesses,llm_agent,B
+arxiv:2612.29437v1,backlog,medium,,2026-12-19T01:11:49+00:00,Joint Discrete Diffusion,llm_agent,B
+arxiv:2612.29445v1,backlog,medium,,2026-12-19T01:11:49+00:00,OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation,gpu_graphics,B
+arxiv:2612.29449v1,backlog,medium,,2026-12-19T01:11:49+00:00,AMoMo: The Future as a Query for World Motion Models,gpu_graphics,B
 biorxiv:10.1101/2023.01.10.523479,backlog,medium,,2026-09-28T00:33:07+00:00,How Occam's razor guides human decision-making,cognition_social,B
 biorxiv:10.1101/2023.10.14.562359,backlog,medium,,2026-12-03T21:27:24+00:00,Enhanced KNa1.1 Channel Underlies Cortical Hyperexcitability and Seizure Susceptibility after Traumatic Brain Injury,cognition_social,B
 biorxiv:10.1101/2024.03.07.583890,backlog,medium,,2026-10-19T00:08:58+00:00,Computation or Weight Adaptation? Rethinking the Role of Plasticity in Learning,cognition_social,B

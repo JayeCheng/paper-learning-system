@@ -7998,6 +7998,90 @@
     {
       "history": [
         {
+          "at": "2026-12-19T01:11:49+00:00",
+          "source": "daily_pipeline",
+          "status": "backlog"
+        }
+      ],
+      "notes_path": null,
+      "paper_id": "arxiv:2612.28755v1",
+      "priority": "medium",
+      "status": "backlog",
+      "updated_at": "2026-12-19T01:11:49+00:00"
+    },
+    {
+      "history": [
+        {
+          "at": "2026-12-19T01:11:49+00:00",
+          "source": "daily_pipeline",
+          "status": "backlog"
+        }
+      ],
+      "notes_path": null,
+      "paper_id": "arxiv:2612.29127v1",
+      "priority": "medium",
+      "status": "backlog",
+      "updated_at": "2026-12-19T01:11:49+00:00"
+    },
+    {
+      "history": [
+        {
+          "at": "2026-12-19T01:11:49+00:00",
+          "source": "daily_pipeline",
+          "status": "backlog"
+        }
+      ],
+      "notes_path": null,
+      "paper_id": "arxiv:2612.29384v1",
+      "priority": "medium",
+      "status": "backlog",
+      "updated_at": "2026-12-19T01:11:49+00:00"
+    },
+    {
+      "history": [
+        {
+          "at": "2026-12-19T01:11:49+00:00",
+          "source": "daily_pipeline",
+          "status": "backlog"
+        }
+      ],
+      "notes_path": null,
+      "paper_id": "arxiv:2612.29437v1",
+      "priority": "medium",
+      "status": "backlog",
+      "updated_at": "2026-12-19T01:11:49+00:00"
+    },
+    {
+      "history": [
+        {
+          "at": "2026-12-19T01:11:49+00:00",
+          "source": "daily_pipeline",
+          "status": "backlog"
+        }
+      ],
+      "notes_path": null,
+      "paper_id": "arxiv:2612.29445v1",
+      "priority": "medium",
+      "status": "backlog",
+      "updated_at": "2026-12-19T01:11:49+00:00"
+    },
+    {
+      "history": [
+        {
+          "at": "2026-12-19T01:11:49+00:00",
+          "source": "daily_pipeline",
+          "status": "backlog"
+        }
+      ],
+      "notes_path": null,
+      "paper_id": "arxiv:2612.29449v1",
+      "priority": "medium",
+      "status": "backlog",
+      "updated_at": "2026-12-19T01:11:49+00:00"
+    },
+    {
+      "history": [
+        {
           "at": "2026-09-28T00:33:07+00:00",
           "source": "daily_pipeline",
           "status": "backlog"
@@ -9970,5 +10054,5 @@
       "updated_at": "2026-07-09T09:48:54+00:00"
     }
   ],
-  "updated_at": "2026-12-18T01:23:52+00:00"
+  "updated_at": "2026-12-19T01:11:49+00:00"
 }
