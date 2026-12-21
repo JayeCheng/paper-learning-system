@@ -573,8 +573,11 @@ arxiv:2612.27229v1,backlog,medium,,2026-12-18T01:23:52+00:00,Cardea: Learning Ho
 arxiv:2612.28755v1,backlog,medium,,2026-12-19T01:11:49+00:00,FlowShard: Breaking Serialization Bottlenecks in GPU Graph-Based Search,architecture,A
 arxiv:2612.29127v1,backlog,medium,,2026-12-19T01:11:49+00:00,Artificial intelligence assistant versus manual search of national and local clinical guidelines by doctors (Clinical Arena): randomised crossover study,cognition_social,B
 arxiv:2612.29384v1,backlog,medium,,2026-12-19T01:11:49+00:00,Self-Induced Livelock in LLM Agent Harnesses,llm_agent,B
+arxiv:2612.29421v1,backlog,medium,,2026-12-21T01:10:02+00:00,Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding,gpu_graphics,B
 arxiv:2612.29437v1,backlog,medium,,2026-12-19T01:11:49+00:00,Joint Discrete Diffusion,llm_agent,B
+arxiv:2612.29442v1,backlog,medium,,2026-12-21T01:10:02+00:00,DriveMirror: Benchmarking Executable Driving Scene Construction from Video and Language,gpu_graphics,B
 arxiv:2612.29445v1,backlog,medium,,2026-12-19T01:11:49+00:00,OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation,gpu_graphics,B
+arxiv:2612.29446v1,backlog,medium,,2026-12-21T01:10:02+00:00,"What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models",gpu_graphics,B
 arxiv:2612.29449v1,backlog,medium,,2026-12-19T01:11:49+00:00,AMoMo: The Future as a Query for World Motion Models,gpu_graphics,B
 biorxiv:10.1101/2023.01.10.523479,backlog,medium,,2026-09-28T00:33:07+00:00,How Occam's razor guides human decision-making,cognition_social,B
 biorxiv:10.1101/2023.10.14.562359,backlog,medium,,2026-12-03T21:27:24+00:00,Enhanced KNa1.1 Channel Underlies Cortical Hyperexcitability and Seizure Susceptibility after Traumatic Brain Injury,cognition_social,B

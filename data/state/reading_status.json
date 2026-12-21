@@ -8036,6 +8036,20 @@
       "status": "backlog",
       "updated_at": "2026-12-19T01:11:49+00:00"
     },
+    "arxiv:2612.29421v1": {
+      "history": [
+        {
+          "at": "2026-12-21T01:10:02+00:00",
+          "source": "daily_pipeline",
+          "status": "backlog"
+        }
+      ],
+      "notes_path": null,
+      "paper_id": "arxiv:2612.29421v1",
+      "priority": "medium",
+      "status": "backlog",
+      "updated_at": "2026-12-21T01:10:02+00:00"
+    },
     "arxiv:2612.29437v1": {
       "history": [
         {
@@ -8050,6 +8064,20 @@
       "status": "backlog",
       "updated_at": "2026-12-19T01:11:49+00:00"
     },
+    "arxiv:2612.29442v1": {
+      "history": [
+        {
+          "at": "2026-12-21T01:10:02+00:00",
+          "source": "daily_pipeline",
+          "status": "backlog"
+        }
+      ],
+      "notes_path": null,
+      "paper_id": "arxiv:2612.29442v1",
+      "priority": "medium",
+      "status": "backlog",
+      "updated_at": "2026-12-21T01:10:02+00:00"
+    },
     "arxiv:2612.29445v1": {
       "history": [
         {
@@ -8063,6 +8091,20 @@
       "priority": "medium",
       "status": "backlog",
       "updated_at": "2026-12-19T01:11:49+00:00"
+    },
+    "arxiv:2612.29446v1": {
+      "history": [
+        {
+          "at": "2026-12-21T01:10:02+00:00",
+          "source": "daily_pipeline",
+          "status": "backlog"
+        }
+      ],
+      "notes_path": null,
+      "paper_id": "arxiv:2612.29446v1",
+      "priority": "medium",
+      "status": "backlog",
+      "updated_at": "2026-12-21T01:10:02+00:00"
     },
     "arxiv:2612.29449v1": {
       "history": [
@@ -10054,5 +10096,5 @@
     }
   },
   "state_version": "0.3",
-  "updated_at": "2026-12-19T01:11:49+00:00"
+  "updated_at": "2026-12-21T01:10:02+00:00"
 }
