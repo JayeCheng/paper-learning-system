@@ -5193,6 +5193,60 @@
     {
       "confidence": 0.5,
       "relation": "related_to",
+      "source": "arxiv:2612.32405v1",
+      "target": "llm_agent"
+    },
+    {
+      "confidence": 0.5,
+      "relation": "related_to",
+      "source": "arxiv:2612.32405v1",
+      "target": "architecture"
+    },
+    {
+      "confidence": 0.5,
+      "relation": "related_to",
+      "source": "arxiv:2612.32484v1",
+      "target": "cognition"
+    },
+    {
+      "confidence": 0.5,
+      "relation": "related_to",
+      "source": "arxiv:2612.32484v1",
+      "target": "cognition_social"
+    },
+    {
+      "confidence": 0.5,
+      "relation": "related_to",
+      "source": "arxiv:2612.32499v1",
+      "target": "gpu_graphics"
+    },
+    {
+      "confidence": 0.5,
+      "relation": "related_to",
+      "source": "arxiv:2612.32502v1",
+      "target": "gpu_graphics"
+    },
+    {
+      "confidence": 0.5,
+      "relation": "related_to",
+      "source": "arxiv:2612.32502v1",
+      "target": "llm_agent"
+    },
+    {
+      "confidence": 0.5,
+      "relation": "related_to",
+      "source": "arxiv:2612.32528v1",
+      "target": "llm_agent"
+    },
+    {
+      "confidence": 0.5,
+      "relation": "related_to",
+      "source": "arxiv:2612.32531v1",
+      "target": "llm_agent"
+    },
+    {
+      "confidence": 0.5,
+      "relation": "related_to",
       "source": "biorxiv:10.1101/2023.01.10.523479",
       "target": "cognition"
     },
@@ -11672,6 +11726,56 @@
       "type": "paper"
     },
     {
+      "id": "arxiv:2612.32405v1",
+      "label": "Asymmetric Gradient Boosting for Carbon Forecasting and Deadline-Aware Green-Window Scheduling",
+      "topics": [
+        "llm_agent",
+        "architecture"
+      ],
+      "type": "paper"
+    },
+    {
+      "id": "arxiv:2612.32484v1",
+      "label": "DCL: A Decision Control Layer for Graded Proactive UI Adaptation in VR",
+      "topics": [
+        "cognition"
+      ],
+      "type": "paper"
+    },
+    {
+      "id": "arxiv:2612.32499v1",
+      "label": "Spend Bits Where the Renderer Looks: Observability-Guided Rate-Distortion Optimization for Dynamic Gaussian Splatting Compression",
+      "topics": [
+        "gpu_graphics"
+      ],
+      "type": "paper"
+    },
+    {
+      "id": "arxiv:2612.32502v1",
+      "label": "Caladan: Multimodal 3D World Generation",
+      "topics": [
+        "gpu_graphics",
+        "llm_agent"
+      ],
+      "type": "paper"
+    },
+    {
+      "id": "arxiv:2612.32528v1",
+      "label": "DiVaST: Distilling a Small Transformer for Joint Vulnerability and SATD Detection",
+      "topics": [
+        "llm_agent"
+      ],
+      "type": "paper"
+    },
+    {
+      "id": "arxiv:2612.32531v1",
+      "label": "How Software Will Get So Reliable With Proof",
+      "topics": [
+        "llm_agent"
+      ],
+      "type": "paper"
+    },
+    {
       "id": "biorxiv:10.1101/2023.01.10.523479",
       "label": "How Occam's razor guides human decision-making",
       "topics": [
@@ -12857,5 +12961,5 @@
     }
   ],
   "public_json_version": "0.4",
-  "updated_at": "2026-12-21T01:10:02+00:00"
+  "updated_at": "2026-12-22T03:15:06+00:00"
 }

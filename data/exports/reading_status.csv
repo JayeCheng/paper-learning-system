@@ -579,6 +579,12 @@ arxiv:2612.29442v1,backlog,medium,,2026-12-21T01:10:02+00:00,DriveMirror: Benchm
 arxiv:2612.29445v1,backlog,medium,,2026-12-19T01:11:49+00:00,OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation,gpu_graphics,B
 arxiv:2612.29446v1,backlog,medium,,2026-12-21T01:10:02+00:00,"What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models",gpu_graphics,B
 arxiv:2612.29449v1,backlog,medium,,2026-12-19T01:11:49+00:00,AMoMo: The Future as a Query for World Motion Models,gpu_graphics,B
+arxiv:2612.32405v1,backlog,medium,,2026-12-22T03:15:06+00:00,Asymmetric Gradient Boosting for Carbon Forecasting and Deadline-Aware Green-Window Scheduling,architecture,A
+arxiv:2612.32484v1,backlog,medium,,2026-12-22T03:15:06+00:00,DCL: A Decision Control Layer for Graded Proactive UI Adaptation in VR,cognition_social,B
+arxiv:2612.32499v1,backlog,medium,,2026-12-22T03:15:06+00:00,Spend Bits Where the Renderer Looks: Observability-Guided Rate-Distortion Optimization for Dynamic Gaussian Splatting Compression,gpu_graphics,B
+arxiv:2612.32502v1,backlog,medium,,2026-12-22T03:15:06+00:00,Caladan: Multimodal 3D World Generation,gpu_graphics,B
+arxiv:2612.32528v1,backlog,medium,,2026-12-22T03:15:06+00:00,DiVaST: Distilling a Small Transformer for Joint Vulnerability and SATD Detection,llm_agent,B
+arxiv:2612.32531v1,backlog,medium,,2026-12-22T03:15:06+00:00,How Software Will Get So Reliable With Proof,llm_agent,B
 biorxiv:10.1101/2023.01.10.523479,backlog,medium,,2026-09-28T00:33:07+00:00,How Occam's razor guides human decision-making,cognition_social,B
 biorxiv:10.1101/2023.10.14.562359,backlog,medium,,2026-12-03T21:27:24+00:00,Enhanced KNa1.1 Channel Underlies Cortical Hyperexcitability and Seizure Susceptibility after Traumatic Brain Injury,cognition_social,B
 biorxiv:10.1101/2024.03.07.583890,backlog,medium,,2026-10-19T00:08:58+00:00,Computation or Weight Adaptation? Rethinking the Role of Plasticity in Learning,cognition_social,B

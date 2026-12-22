@@ -39944,6 +39944,412 @@
       "why_recommended": "Ranked by recency signal across configured topics."
     },
     {
+      "abstract": "Standard grid-computing baselines rarely couple environmental forecasts with resource allocation: first-come-first-served (FCFS) scheduling disregards carbon signals, while direct carbon-footprint (CFP) regression ignores the physical link between energy and emissions. We present GreenGuardian, a two-stage system for the GreenDIGIT ECML-PKDD 2026 Challenge: an asymmetric LightGBM forecaster trained on a pseudo-Huber surrogate objective with the number of boosting rounds chosen by validation symmetric mean absolute percentage error (sMAPE), paired with physical carbon interpolation, and a GreenWindowScheduler combining a multi-resource capacity ledger with a slack-bounded Deadline Guard. On Task A, our forecaster improves ScoreTA from 0.765 to 0.644; an ablation of three components shows each contributes, with carbon interpolation the largest single factor. On Task B (Nov. 2025-Mar. 2026, 28,662 jobs) against the carbon-blind FCFS reference, using the challenge's offline signal table, GreenGuardian reduces carbon by 89.9% and energy by 89.1%, with unchanged makespan, 100.0% deadline compliance, and a final score of 0.732. Overall, GreenGuardian achieved first place on the official competition leaderboard. The retained carbon factorizes exactly into retained energy times the change in effective intensity, and we report that split rather than the aggregate alone. Code, data preparation, and the commands and score files for every reported run are public.",
+      "authors": [
+        "Nikolaos Vatopoulos",
+        "Dimitrios Thanasoulias"
+      ],
+      "categories": [
+        "cs.LG",
+        "cs.DC"
+      ],
+      "citation_count": null,
+      "classic_status": null,
+      "code_url": "https://github.com/GreenGuardianProject/greenguardian",
+      "deep_read_note_url": null,
+      "difficulty": null,
+      "enrichment_sources": [],
+      "existing_note_url": null,
+      "external_ids": {},
+      "field": null,
+      "fields_of_study": [],
+      "id": "arxiv:2612.32405v1",
+      "identifiers": {
+        "arxiv_id": "2612.32405v1"
+      },
+      "influential_citation_count": null,
+      "institutions": [],
+      "latest_note_url": null,
+      "note_count": 0,
+      "open_access_pdf_url": null,
+      "pdf_url": "https://arxiv.org/pdf/2612.32405v1",
+      "project_url": null,
+      "published_at": "2026-12-19",
+      "published_date": "2026-12-19",
+      "reading_advice": "quick_read",
+      "reading_status": "backlog",
+      "recommendation_level": "A",
+      "score": 0.762,
+      "scores": {
+        "classic_value": 0.35,
+        "engineering_transferability": 0.9500000000000001,
+        "recency": 0.78,
+        "source_quality": 0.78,
+        "total": 0.762,
+        "user_relevance": 0.75
+      },
+      "selected_for_s_level": false,
+      "source": "arxiv",
+      "source_group": "architecture",
+      "source_type": "recent_7d",
+      "source_url": "http://arxiv.org/abs/2612.32405v1",
+      "suggested_note_title": null,
+      "suggested_note_type": null,
+      "tags": [
+        "cs.LG",
+        "cs.DC"
+      ],
+      "title": "Asymmetric Gradient Boosting for Carbon Forecasting and Deadline-Aware Green-Window Scheduling",
+      "title_zh": null,
+      "topics": [
+        "llm_agent",
+        "architecture"
+      ],
+      "url": "http://arxiv.org/abs/2612.32405v1",
+      "venue": null,
+      "why_recommended": "Ranked by engineering transferability signal across configured topics."
+    },
+    {
+      "abstract": "In Virtual Reality (VR) proactive interfaces reduce the effort of accessing assistive tools, but poorly timed or prominent cues can disrupt task flow. We introduce a Decision Control Layer (DCL) that uses gaze-derived cognitive offloading (CO) likelihood to regulate cue timing and salience through behavior-grounded temporal thresholds and graded surfacing. Across four VR user studies, we evaluate the contributions of these components. CO-driven timing improved task performance by 11% over activity recognition alone (Study-1, N=18). The Full DCL improved performance by 16% and 21% over fixed thresholds and peripheral-only surfacing, respectively, while reducing peripheral exposure in both comparisons (Study-2, N=14). CO-driven cueing improved performance by 53% over matched elapsed-time-based cueing at selected settings (Study-3, N=11). Temporal scaling improved document-auditing performance by 39% over the Unscaled DCL (Study-4, N=12). Together, these findings support translating passively sensed behavioral evidence into temporally calibrated, graded interface actions across structured VR workflows.",
+      "authors": [
+        "Anish S. Narkar",
+        "G. Nikki Alabanza",
+        "Brendan David-John"
+      ],
+      "categories": [
+        "cs.HC"
+      ],
+      "citation_count": null,
+      "classic_status": null,
+      "code_url": null,
+      "deep_read_note_url": null,
+      "difficulty": null,
+      "enrichment_sources": [],
+      "existing_note_url": null,
+      "external_ids": {},
+      "field": null,
+      "fields_of_study": [],
+      "id": "arxiv:2612.32484v1",
+      "identifiers": {
+        "arxiv_id": "2612.32484v1"
+      },
+      "influential_citation_count": null,
+      "institutions": [],
+      "latest_note_url": null,
+      "note_count": 0,
+      "open_access_pdf_url": null,
+      "pdf_url": "https://arxiv.org/pdf/2612.32484v1",
+      "project_url": null,
+      "published_at": "2026-12-19",
+      "published_date": "2026-12-19",
+      "reading_advice": "save_for_later",
+      "reading_status": "backlog",
+      "recommendation_level": "B",
+      "score": 0.662,
+      "scores": {
+        "classic_value": 0.35,
+        "engineering_transferability": 0.45,
+        "recency": 0.78,
+        "source_quality": 0.78,
+        "total": 0.662,
+        "user_relevance": 0.75
+      },
+      "selected_for_s_level": false,
+      "source": "arxiv",
+      "source_group": "cognition_social",
+      "source_type": "recent_7d",
+      "source_url": "http://arxiv.org/abs/2612.32484v1",
+      "suggested_note_title": null,
+      "suggested_note_type": null,
+      "tags": [
+        "cs.HC"
+      ],
+      "title": "DCL: A Decision Control Layer for Graded Proactive UI Adaptation in VR",
+      "title_zh": null,
+      "topics": [
+        "cognition"
+      ],
+      "url": "http://arxiv.org/abs/2612.32484v1",
+      "venue": null,
+      "why_recommended": "Ranked by recency signal across configured topics."
+    },
+    {
+      "abstract": "Compressing a trained dynamic Gaussian representation requires understanding both how parameter perturbations affect rendered images and when a primitive's contribution can be transferred to a persistent substitute. We introduce ORDO-GS (Observability-guided Rate-Distortion Optimization), a post-training compression framework informed by render-space observability, a diagnostic measure of the expected sensitivity of rendered images to parameter perturbations. Our analysis identifies a pronounced storage-observability mismatch: positions occupy little storage but require high precision to preserve rendering quality, whereas appearance dominates storage and can be compressed more aggressively. ORDO-GS combines render-aware structural reduction with subsequent attribute-specific compression. Structural reduction combines reconstruction-aware importance with trajectory compatibility to determine which primitives to retain and which contributions to transfer. Persistent co-location motivates complementary prune-only and unified delete-merge reduction branches, selected by a lightweight no-fine-tuning probe. For attribute compression, we derive a position-precision prior from a local render-distortion model and adopt channel-specific compact representations for temporal and appearance attributes. At matched primitive counts, ORDO-GS outperforms OMG4 by 0.30 dB while reducing storage by 12.6% on N3DV, and by 0.80 dB with 2.9% less storage on SelfCap. ORDO-GS also transfers to Ex4DGS and shared-deformation representations, including 4DGS and Swift4D, with consistent rate-distortion improvements. Project page: https://sim233.github.io/ORDO-GS/.",
+      "authors": [
+        "Simo Zhu",
+        "Hengyu Zhou",
+        "Hao Pan",
+        "Weikai Chen",
+        "Hui Zhang",
+        "Bin Wang"
+      ],
+      "categories": [
+        "cs.CV"
+      ],
+      "citation_count": null,
+      "classic_status": null,
+      "code_url": null,
+      "deep_read_note_url": null,
+      "difficulty": null,
+      "enrichment_sources": [],
+      "existing_note_url": null,
+      "external_ids": {},
+      "field": null,
+      "fields_of_study": [],
+      "id": "arxiv:2612.32499v1",
+      "identifiers": {
+        "arxiv_id": "2612.32499v1"
+      },
+      "influential_citation_count": null,
+      "institutions": [],
+      "latest_note_url": null,
+      "note_count": 0,
+      "open_access_pdf_url": null,
+      "pdf_url": "https://arxiv.org/pdf/2612.32499v1",
+      "project_url": "https://sim233.github.io/ORDO-GS/",
+      "published_at": "2026-12-19",
+      "published_date": "2026-12-19",
+      "reading_advice": "save_for_later",
+      "reading_status": "backlog",
+      "recommendation_level": "B",
+      "score": 0.692,
+      "scores": {
+        "classic_value": 0.35,
+        "engineering_transferability": 0.6,
+        "recency": 0.78,
+        "source_quality": 0.78,
+        "total": 0.692,
+        "user_relevance": 0.75
+      },
+      "selected_for_s_level": false,
+      "source": "arxiv",
+      "source_group": "gpu_graphics",
+      "source_type": "recent_7d",
+      "source_url": "http://arxiv.org/abs/2612.32499v1",
+      "suggested_note_title": null,
+      "suggested_note_type": null,
+      "tags": [
+        "cs.CV"
+      ],
+      "title": "Spend Bits Where the Renderer Looks: Observability-Guided Rate-Distortion Optimization for Dynamic Gaussian Splatting Compression",
+      "title_zh": null,
+      "topics": [
+        "gpu_graphics"
+      ],
+      "url": "http://arxiv.org/abs/2612.32499v1",
+      "venue": null,
+      "why_recommended": "Ranked by recency signal across configured topics."
+    },
+    {
+      "abstract": "Realistic 3D world simulation is essential for scalable, closed-loop robot learning. We present Caladan, a multimodal 3D world generator which unifies 3D generation and native sensor rendering in unbounded environments. Caladan generates a coarse scene representation composed of geometry and sensor attributes via latent-free flow matching, then lifts this into 3D Gaussians in a single feed-forward pass, trained adversarially in the union of all sensor domains. The resulting representation supports photorealistic camera and LiDAR rendering with view-dependent intensity and ray-drop. Caladan performs controllable generation of unbounded indoor and outdoor environments across multiple data modalities. By jointly generating scene structure and sensor appearance, Caladan addresses fundamental limitations of existing approaches that recover appearance through inverse rendering, generate observations exclusively in sensor space, or decouple 3D geometry generation from sensor rendering. Experiments on real-world indoor and outdoor datasets show that Caladan outperforms conditional scene generators and dedicated LiDAR generators across image and LiDAR metrics, matches multi-camera video models in realism with higher geometric consistency, and generates scenes up to an order of magnitude faster.",
+      "authors": [
+        "Amogh Joshi",
+        "Julian Ost",
+        "Felix Heide"
+      ],
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.GR"
+      ],
+      "citation_count": null,
+      "classic_status": null,
+      "code_url": null,
+      "deep_read_note_url": null,
+      "difficulty": null,
+      "enrichment_sources": [],
+      "existing_note_url": null,
+      "external_ids": {},
+      "field": null,
+      "fields_of_study": [],
+      "id": "arxiv:2612.32502v1",
+      "identifiers": {
+        "arxiv_id": "2612.32502v1"
+      },
+      "influential_citation_count": null,
+      "institutions": [],
+      "latest_note_url": null,
+      "note_count": 0,
+      "open_access_pdf_url": null,
+      "pdf_url": "https://arxiv.org/pdf/2612.32502v1",
+      "project_url": null,
+      "published_at": "2026-12-19",
+      "published_date": "2026-12-19",
+      "reading_advice": "save_for_later",
+      "reading_status": "backlog",
+      "recommendation_level": "B",
+      "score": 0.732,
+      "scores": {
+        "classic_value": 0.35,
+        "engineering_transferability": 0.8,
+        "recency": 0.78,
+        "source_quality": 0.78,
+        "total": 0.732,
+        "user_relevance": 0.75
+      },
+      "selected_for_s_level": false,
+      "source": "arxiv",
+      "source_group": "gpu_graphics",
+      "source_type": "recent_7d",
+      "source_url": "http://arxiv.org/abs/2612.32502v1",
+      "suggested_note_title": null,
+      "suggested_note_type": null,
+      "tags": [
+        "cs.CV",
+        "cs.AI",
+        "cs.GR"
+      ],
+      "title": "Caladan: Multimodal 3D World Generation",
+      "title_zh": null,
+      "topics": [
+        "gpu_graphics",
+        "llm_agent"
+      ],
+      "url": "http://arxiv.org/abs/2612.32502v1",
+      "venue": null,
+      "why_recommended": "Ranked by engineering transferability signal across configured topics."
+    },
+    {
+      "abstract": "Self-Admitted Technical Debt (SATD) and vulnerabilities often occur in the same functions, yet detecting both is hard in practice, as running a transformer on every function is expensive and long functions push their task tags out of the model input. This paper proposes DiVaST (Distilled Vulnerability and SATD Transformer), a solution that distills a CodeBERTa-small teacher into a three-layer student built from the layers of the teacher itself. We address the cost of the teacher using layer selection and per-label temperature-scaled distillation, and the lost task tags using truncation that keeps the end of long functions. Evaluated on the NLBSE'27 dataset of 306,552 C and C++ functions, our distilled student reaches average F1 0.930 at 666,673 GFLOPs and 60.53s runtime. It keeps 99.4% of the teacher's F1 at half its GFLOPs and raises the competition score from 0.720 for the CodeBERT baseline to 0.901.",
+      "authors": [
+        "Md Nafiu Rahman",
+        "Anika Islam"
+      ],
+      "categories": [
+        "cs.CR",
+        "cs.SE"
+      ],
+      "citation_count": null,
+      "classic_status": null,
+      "code_url": null,
+      "deep_read_note_url": null,
+      "difficulty": null,
+      "enrichment_sources": [],
+      "existing_note_url": null,
+      "external_ids": {},
+      "field": null,
+      "fields_of_study": [],
+      "id": "arxiv:2612.32528v1",
+      "identifiers": {
+        "arxiv_id": "2612.32528v1"
+      },
+      "influential_citation_count": null,
+      "institutions": [],
+      "latest_note_url": null,
+      "note_count": 0,
+      "open_access_pdf_url": null,
+      "pdf_url": "https://arxiv.org/pdf/2612.32528v1",
+      "project_url": null,
+      "published_at": "2026-12-19",
+      "published_date": "2026-12-19",
+      "reading_advice": "save_for_later",
+      "reading_status": "backlog",
+      "recommendation_level": "B",
+      "score": 0.732,
+      "scores": {
+        "classic_value": 0.35,
+        "engineering_transferability": 0.8,
+        "recency": 0.78,
+        "source_quality": 0.78,
+        "total": 0.732,
+        "user_relevance": 0.75
+      },
+      "selected_for_s_level": false,
+      "source": "arxiv",
+      "source_group": "llm_agent",
+      "source_type": "recent_7d",
+      "source_url": "http://arxiv.org/abs/2612.32528v1",
+      "suggested_note_title": null,
+      "suggested_note_type": null,
+      "tags": [
+        "cs.CR",
+        "cs.SE"
+      ],
+      "title": "DiVaST: Distilling a Small Transformer for Joint Vulnerability and SATD Detection",
+      "title_zh": null,
+      "topics": [
+        "llm_agent"
+      ],
+      "url": "http://arxiv.org/abs/2612.32528v1",
+      "venue": null,
+      "why_recommended": "Ranked by engineering transferability signal across configured topics."
+    },
+    {
+      "abstract": "This paper shows how prevalent program proof and testing complement one another to dramatically enhance software. Our theoretical foundations are couched in the terminology of soundness and completeness, with direct counterparts in bug detection precision and recall. Prevalent proof also opens exciting new opportunities for software engineering. We give initial results for genetic improvement, deep parameter optimisation and slicing to illustrate the transformative effects of formal proof on these software engineering techniques. Specifically, for the FastLZ compression utility, we were able to construct a proved space of 584 billion parameter settings using provable deep parameter optimisation, within which we obtained proved settings that yield 4.2% additional compression. Proof-preserving pre-post conditioned slicing deleted 39% of the code, all of which turned out to be semantically bound to performance characteristics rather than functionality. However, despite the considerable power of formal proof, we also show how testing is needed more than ever to overcome its remaining limitations. We highlight four semantic gaps that proof cannot reach but testing can. As a consequence, bugs may remain in production despite the presence of a certified formal proof, thereby necessitating further testing. We conclude with open problems for the research community setting out the exciting new research agenda of verification and testing for this rapidly emerging era of prevalent proof.",
+      "authors": [
+        "Mark Harman",
+        "Sacha-\u00c9lie Ayoun",
+        "Maya Bechler-Speicher",
+        "Pascal Kesseli",
+        "\u00c1kos Hajdu",
+        "David Pichardie",
+        "Azalea Raad",
+        "Robert Rusch",
+        "Opale Sj\u00f6stedt",
+        "Martin Trojer",
+        "Zheng Zhao",
+        "Peter O'Hearn"
+      ],
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ],
+      "citation_count": null,
+      "classic_status": null,
+      "code_url": null,
+      "deep_read_note_url": null,
+      "difficulty": null,
+      "enrichment_sources": [],
+      "existing_note_url": null,
+      "external_ids": {},
+      "field": null,
+      "fields_of_study": [],
+      "id": "arxiv:2612.32531v1",
+      "identifiers": {
+        "arxiv_id": "2612.32531v1"
+      },
+      "influential_citation_count": null,
+      "institutions": [],
+      "latest_note_url": null,
+      "note_count": 0,
+      "open_access_pdf_url": null,
+      "pdf_url": "https://arxiv.org/pdf/2612.32531v1",
+      "project_url": null,
+      "published_at": "2026-12-19",
+      "published_date": "2026-12-19",
+      "reading_advice": "save_for_later",
+      "reading_status": "backlog",
+      "recommendation_level": "B",
+      "score": 0.732,
+      "scores": {
+        "classic_value": 0.35,
+        "engineering_transferability": 0.8,
+        "recency": 0.78,
+        "source_quality": 0.78,
+        "total": 0.732,
+        "user_relevance": 0.75
+      },
+      "selected_for_s_level": false,
+      "source": "arxiv",
+      "source_group": "llm_agent",
+      "source_type": "recent_7d",
+      "source_url": "http://arxiv.org/abs/2612.32531v1",
+      "suggested_note_title": null,
+      "suggested_note_type": null,
+      "tags": [
+        "cs.SE",
+        "cs.AI"
+      ],
+      "title": "How Software Will Get So Reliable With Proof",
+      "title_zh": null,
+      "topics": [
+        "llm_agent"
+      ],
+      "url": "http://arxiv.org/abs/2612.32531v1",
+      "venue": null,
+      "why_recommended": "Ranked by engineering transferability signal across configured topics."
+    },
+    {
       "abstract": "Occam's razor is the principle that, all else being equal, simpler explanations should be preferred over more complex ones. This principle is thought to guide human decision-making, but the nature of this guidance is not known. Here we used preregistered behavioral experiments to show that people tend to prefer the simpler of two alternative explanations for uncertain data. These preferences align quantitatively with predictions of formal theories of model selection that penalize excessive flexibility. These penalties emerge when considering not just the best explanation but the integral over all possible, relevant explanations. We further show that these simplicity preferences persist in humans, but not in certain artificial neural networks, even when they are maladaptive. Our results imply that principled notions of statistical model selection, including integrating over possible, latent causes to avoid overfitting to noisy data, may play a central role in human decision-making.",
       "authors": [
         "Piasini, E.",
@@ -50558,5 +50964,5 @@
     }
   ],
   "public_json_version": "0.4",
-  "updated_at": "2026-12-21T01:10:02+00:00"
+  "updated_at": "2026-12-22T03:15:06+00:00"
 }
