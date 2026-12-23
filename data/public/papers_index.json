@@ -40350,6 +40350,424 @@
       "why_recommended": "Ranked by engineering transferability signal across configured topics."
     },
     {
+      "abstract": "We present BioSET, a set-based visual analytics approach for exploring and analyzing terabyte-scale biological multi-volume tissue data at cellular resolution. Advances in 3D immunofluorescence microscopy enable detailed observation of protein biomarkers that reflect cellular functions. Regions where these biomarkers co-localize can reveal cellular interactions and mechanisms underlying diseases such as cancer. BioSET enables the analysis of these co-localizations through visual guidance methods integrated with scalable, interactive multi-volume visualization. Our workflow quantifies intersections of biomarkers across spatial scales, from direct overlap to broader neighborhoods, and presents them through two complementary approaches: UpSet plots summarize marker expressions and co-localizing marker sets, while spatial visual cues embedded in the volume guide users to the corresponding regions of interest (ROIs). A user-steered lens can display optimal viewing angles of an ROI, maximizing co-localization clarity. To enrich these regions with semantic context and assist users in interpretation, BioSET queries vision-language models (VLMs) that evaluate the scene to generate two forms of textual output: labels rendered directly into the volume, and reports for bookmarked ROIs. We validate our approach through hands-on user studies that evaluate the guidance functionality, case studies with domain experts on cancerous tissues, biological validation through comparison with published findings and a VLM ablation study.",
+      "authors": [
+        "Chahat Kalsi",
+        "Hossein Fathollahian",
+        "Luca Reichmann",
+        "Sophia Gaupp",
+        "Yuancheng Shen",
+        "Aleksandra Shabanova",
+        "Ada Junquera",
+        "Ang\u00e9la Szab\u00f3",
+        "Alfredo Rodr\u00edguez",
+        "Tuulia Vallius",
+        "Meri Rogava",
+        "G. Elisabeta Marai",
+        "Michael Krone",
+        "Saeed Boorboor",
+        "Robert Kr\u00fcger"
+      ],
+      "categories": [
+        "cs.HC",
+        "cs.GR"
+      ],
+      "citation_count": null,
+      "classic_status": null,
+      "code_url": null,
+      "deep_read_note_url": null,
+      "difficulty": null,
+      "enrichment_sources": [],
+      "existing_note_url": null,
+      "external_ids": {},
+      "field": null,
+      "fields_of_study": [],
+      "id": "arxiv:2612.35829v1",
+      "identifiers": {
+        "arxiv_id": "2612.35829v1"
+      },
+      "influential_citation_count": null,
+      "institutions": [],
+      "latest_note_url": null,
+      "note_count": 0,
+      "open_access_pdf_url": null,
+      "pdf_url": "https://arxiv.org/pdf/2612.35829v1",
+      "project_url": null,
+      "published_at": "2026-12-21",
+      "published_date": "2026-12-21",
+      "reading_advice": "save_for_later",
+      "reading_status": "backlog",
+      "recommendation_level": "B",
+      "score": 0.732,
+      "scores": {
+        "classic_value": 0.35,
+        "engineering_transferability": 0.8,
+        "recency": 0.78,
+        "source_quality": 0.78,
+        "total": 0.732,
+        "user_relevance": 0.75
+      },
+      "selected_for_s_level": false,
+      "source": "arxiv",
+      "source_group": "cognition_social",
+      "source_type": "recent_7d",
+      "source_url": "http://arxiv.org/abs/2612.35829v1",
+      "suggested_note_title": null,
+      "suggested_note_type": null,
+      "tags": [
+        "cs.HC",
+        "cs.GR"
+      ],
+      "title": "BioSET: Interactive Visual Analysis of Biomarker Co-localization in Large Multi-Volume Tissue Data",
+      "title_zh": null,
+      "topics": [
+        "cognition",
+        "gpu_graphics"
+      ],
+      "url": "http://arxiv.org/abs/2612.35829v1",
+      "venue": null,
+      "why_recommended": "Ranked by engineering transferability signal across configured topics."
+    },
+    {
+      "abstract": "AI coding agents ask people to approve their actions through permission requests, also called approval prompts, and people approve almost all of them. One vendor calls the result approval fatigue. It now lets a classifier built on a large language model (LLM) decide in the person's place. A permission request asks whether an action may run. We ask what else developers did with it, and what changes when the decision is automated. We analyze 88,787 tasks and 1,142,417 tool calls from real sessions of Claude Code, covering the months in which its auto mode arrived. Refusals were rare, about 3.5% of inferred requests to edit a file. In 29% of refusals in the default mode the developer typed text. Of the 437 typed texts, 64% tell the agent to change its approach, scope or sequence, and 5% mention a danger. Read against the session, 88% of these redirecting texts state a requirement the developer had not given before, and 69% choose among options that would have worked. The agent's next relevant action followed the text in 86% of cases. Developers also typed guidance while approving. Where the system did not ask, the same developers almost never refused. The classifier blocks ordinary commands 5.7 times less often than people declined them, and a block carries no new instruction from the developer. Among 47 developers who moved from ask-first modes to auto mode, the share of tasks with a refusal fell by 2.3 percentage points from 4.0%. Interruptions and feedback on plans show no clear increase, and where the requirements go remains open. In mixed-initiative terms, a permission request is also an occasion to specify the work. Evaluations of automated approval and of human oversight of AI agents should measure the opportunities people keep to guide work before it happens.",
+      "authors": [
+        "Zihan Chen",
+        "Di Zhu",
+        "Lei Nico Zheng"
+      ],
+      "categories": [
+        "cs.HC",
+        "cs.AI",
+        "cs.SE"
+      ],
+      "citation_count": null,
+      "classic_status": null,
+      "code_url": null,
+      "deep_read_note_url": null,
+      "difficulty": null,
+      "enrichment_sources": [],
+      "existing_note_url": null,
+      "external_ids": {},
+      "field": null,
+      "fields_of_study": [],
+      "id": "arxiv:2612.36092v1",
+      "identifiers": {
+        "arxiv_id": "2612.36092v1"
+      },
+      "influential_citation_count": null,
+      "institutions": [],
+      "latest_note_url": null,
+      "note_count": 0,
+      "open_access_pdf_url": null,
+      "pdf_url": "https://arxiv.org/pdf/2612.36092v1",
+      "project_url": null,
+      "published_at": "2026-12-22",
+      "published_date": "2026-12-22",
+      "reading_advice": "quick_read",
+      "reading_status": "backlog",
+      "recommendation_level": "A",
+      "score": 0.787,
+      "scores": {
+        "classic_value": 0.35,
+        "engineering_transferability": 0.8,
+        "recency": 1.0,
+        "source_quality": 0.78,
+        "total": 0.787,
+        "user_relevance": 0.75
+      },
+      "selected_for_s_level": false,
+      "source": "arxiv",
+      "source_group": "llm_agent",
+      "source_type": "recent_24h",
+      "source_url": "http://arxiv.org/abs/2612.36092v1",
+      "suggested_note_title": null,
+      "suggested_note_type": null,
+      "tags": [
+        "cs.HC",
+        "cs.AI",
+        "cs.SE"
+      ],
+      "title": "Who Is Watching Now, LLM or Human? How People Supervise AI Agents Once Approval Is Automated",
+      "title_zh": null,
+      "topics": [
+        "cognition",
+        "llm_agent"
+      ],
+      "url": "http://arxiv.org/abs/2612.36092v1",
+      "venue": null,
+      "why_recommended": "Ranked by recency signal across configured topics."
+    },
+    {
+      "abstract": "Message-level simulators of distributed training replay one trace per rank, so their cost grows with the simulated cluster. Most ranks perform the same operations, but a rank can be omitted only if its messages still arrive at the right times, which depends on the placement of the ranks. Before the simulation, ORBIT finds symmetries, permutations of the ranks that preserve every program and every message delay. Ranks that a symmetry maps onto each other act at the same times, so ORBIT retains one of them and computes when the others' messages arrive. A theorem, mechanized in Lean 4 for a formal model of the simulator, states that every retained rank then sees the same timed events as in the full run, provided that message delays do not depend on traffic and the simulator treats all ranks alike. In ASTRA-sim 2.0, extended to break ties within each rank, ORBIT reproduces the full run's finish times in all 664 comparisons, including 187 in which simulating one rank per pipeline stage is wrong. Over 468 designs of 4,096 ranks under its default rule, trace generation and simulation take 92 times less time in total, and the reduced runs need a median of 72.8 times less memory.",
+      "authors": [
+        "Zhan Song",
+        "Bahar Asgari",
+        "Cunxi Yu"
+      ],
+      "categories": [
+        "cs.DC",
+        "cs.AR"
+      ],
+      "citation_count": null,
+      "classic_status": null,
+      "code_url": null,
+      "deep_read_note_url": null,
+      "difficulty": null,
+      "enrichment_sources": [],
+      "existing_note_url": null,
+      "external_ids": {},
+      "field": null,
+      "fields_of_study": [],
+      "id": "arxiv:2612.36121v1",
+      "identifiers": {
+        "arxiv_id": "2612.36121v1"
+      },
+      "influential_citation_count": null,
+      "institutions": [],
+      "latest_note_url": null,
+      "note_count": 0,
+      "open_access_pdf_url": null,
+      "pdf_url": "https://arxiv.org/pdf/2612.36121v1",
+      "project_url": null,
+      "published_at": "2026-12-22",
+      "published_date": "2026-12-22",
+      "reading_advice": "quick_read",
+      "reading_status": "backlog",
+      "recommendation_level": "A",
+      "score": 0.787,
+      "scores": {
+        "classic_value": 0.35,
+        "engineering_transferability": 0.8,
+        "recency": 1.0,
+        "source_quality": 0.78,
+        "total": 0.787,
+        "user_relevance": 0.75
+      },
+      "selected_for_s_level": false,
+      "source": "arxiv",
+      "source_group": "architecture",
+      "source_type": "recent_24h",
+      "source_url": "http://arxiv.org/abs/2612.36121v1",
+      "suggested_note_title": null,
+      "suggested_note_type": null,
+      "tags": [
+        "cs.DC",
+        "cs.AR"
+      ],
+      "title": "ORBIT: Exact Symmetry Reduction for Distributed Training Simulation",
+      "title_zh": null,
+      "topics": [
+        "architecture"
+      ],
+      "url": "http://arxiv.org/abs/2612.36121v1",
+      "venue": null,
+      "why_recommended": "Ranked by recency signal across configured topics."
+    },
+    {
+      "abstract": "Deep neural networks are increasingly used both as encoding models of visual cortex and as controllers that synthesize images to drive neural responses toward desired states. Recent in vivo experiments reveal a striking dissociation: models with nearly identical held-out accuracy can generate qualitatively different stimuli and differ sharply in control; across models, control performance is more closely associated with input-gradient structure than with predictive accuracy. We develop a geometric and analytical account of this phenomenon in a linear teacher-student model. The key is that control creates a self-generated distribution shift. Natural-image generalization, self-accentuation, and peer review evaluate the same fitted predictor under three different input distributions; correspondingly, their equal-error sets in weight space are ellipsoids, spheres, and hyperplanes. Using deterministic equivalents for ridge regression, we show that prediction-optimal and control-optimal regularization satisfy different spectral conditions, so cross-validation can leave large control error when responses are noisy and inputs are anisotropic. Extending the analysis to fixed linear feature maps, we construct a prediction-preserving gauge family with identical generalization and cross-validated regularization but arbitrarily different control. Control is most fragile when feature directions that survive regularization backpropagate into low-variance, high-spatial-frequency image directions. The resulting gradient-geometry factor extends to nonlinear networks as a Jacobian-based diagnostic and predicts across-model variation in in vivo control better than held-out prediction error. Thus predictive accuracy alone cannot certify control; the model's gradient geometry or generated stimuli must also be evaluated.",
+      "authors": [
+        "Binxu Wang",
+        "Jacob S. Prince",
+        "Margaret S. Livingstone",
+        "Talia Konkle",
+        "Cengiz Pehlevan"
+      ],
+      "categories": [
+        "q-bio.NC",
+        "cond-mat.dis-nn",
+        "cs.CV"
+      ],
+      "citation_count": null,
+      "classic_status": null,
+      "code_url": "https://github.com/Animadversio/prediction-control-dissociation-rmt",
+      "deep_read_note_url": null,
+      "difficulty": null,
+      "enrichment_sources": [],
+      "existing_note_url": null,
+      "external_ids": {},
+      "field": null,
+      "fields_of_study": [],
+      "id": "arxiv:2612.36122v1",
+      "identifiers": {
+        "arxiv_id": "2612.36122v1"
+      },
+      "influential_citation_count": null,
+      "institutions": [],
+      "latest_note_url": null,
+      "note_count": 0,
+      "open_access_pdf_url": null,
+      "pdf_url": "https://arxiv.org/pdf/2612.36122v1",
+      "project_url": null,
+      "published_at": "2026-12-22",
+      "published_date": "2026-12-22",
+      "reading_advice": "quick_read",
+      "reading_status": "backlog",
+      "recommendation_level": "A",
+      "score": 0.747,
+      "scores": {
+        "classic_value": 0.35,
+        "engineering_transferability": 0.6,
+        "recency": 1.0,
+        "source_quality": 0.78,
+        "total": 0.747,
+        "user_relevance": 0.75
+      },
+      "selected_for_s_level": false,
+      "source": "arxiv",
+      "source_group": "gpu_graphics",
+      "source_type": "recent_24h",
+      "source_url": "http://arxiv.org/abs/2612.36122v1",
+      "suggested_note_title": null,
+      "suggested_note_type": null,
+      "tags": [
+        "q-bio.NC",
+        "cond-mat.dis-nn",
+        "cs.CV"
+      ],
+      "title": "When Good Brain Predictors Make Bad Brain Controllers: A Regression Theory of Prediction-Control Dissociation",
+      "title_zh": null,
+      "topics": [
+        "cognition",
+        "gpu_graphics"
+      ],
+      "url": "http://arxiv.org/abs/2612.36122v1",
+      "venue": null,
+      "why_recommended": "Ranked by recency signal across configured topics."
+    },
+    {
+      "abstract": "Physics simulation underpins reinforcement learning and agentic robotics. Training and evaluating manipulation policies requires plausible contact with deformable objects at a limited cost per step. Global truncation can require successive updates to resolve multiple impacts, while local truncation can suppress feasible motion between neighboring bodies. We propose EnJade, a robotics-oriented simulator that retains the motion predicted by implicit dynamics and jointly selects admissible rigid and deformable displacements under contact and joint constraints. Our experiments show that EnJade can produce physically plausible motion that respects contact constraints within a fixed computational budget. Code: https://github.com/HaizhouZ/enjade.",
+      "authors": [
+        "Haizhou Zhao",
+        "Dian Yu",
+        "Ludovic Righetti",
+        "Majid Khadiv"
+      ],
+      "categories": [
+        "cs.RO",
+        "cs.GR"
+      ],
+      "citation_count": null,
+      "classic_status": null,
+      "code_url": "https://github.com/HaizhouZ/enjade",
+      "deep_read_note_url": null,
+      "difficulty": null,
+      "enrichment_sources": [],
+      "existing_note_url": null,
+      "external_ids": {},
+      "field": null,
+      "fields_of_study": [],
+      "id": "arxiv:2612.36140v1",
+      "identifiers": {
+        "arxiv_id": "2612.36140v1"
+      },
+      "influential_citation_count": null,
+      "institutions": [],
+      "latest_note_url": null,
+      "note_count": 0,
+      "open_access_pdf_url": null,
+      "pdf_url": "https://arxiv.org/pdf/2612.36140v1",
+      "project_url": null,
+      "published_at": "2026-12-22",
+      "published_date": "2026-12-22",
+      "reading_advice": "quick_read",
+      "reading_status": "backlog",
+      "recommendation_level": "A",
+      "score": 0.817,
+      "scores": {
+        "classic_value": 0.35,
+        "engineering_transferability": 0.9500000000000001,
+        "recency": 1.0,
+        "source_quality": 0.78,
+        "total": 0.817,
+        "user_relevance": 0.75
+      },
+      "selected_for_s_level": false,
+      "source": "arxiv",
+      "source_group": "gpu_graphics",
+      "source_type": "recent_24h",
+      "source_url": "http://arxiv.org/abs/2612.36140v1",
+      "suggested_note_title": null,
+      "suggested_note_type": null,
+      "tags": [
+        "cs.RO",
+        "cs.GR"
+      ],
+      "title": "EnJade: Simulating Coupled Multi-Joint and Deformable Contact Dynamics",
+      "title_zh": null,
+      "topics": [
+        "gpu_graphics"
+      ],
+      "url": "http://arxiv.org/abs/2612.36140v1",
+      "venue": null,
+      "why_recommended": "Ranked by recency signal across configured topics."
+    },
+    {
+      "abstract": "Effective medical consultation requires clinicians to elicit key information across multiple turns. Both clinicians and medical large language models (LLMs) can repeat questions, overlook relevant evidence, or reach a diagnosis prematurely. Existing approaches often fine-tune the Doctor LLM itself, making supervision difficult to reuse across models. We introduce MedPreceptor, an external supervisor that monitors the consultation and intervenes selectively without modifying the Doctor LLM. A two-stage annotation pipeline grounds each intervention decision in the dialogue available at that point to prevent leakage from future turns. We train the supervisor on trajectories generated by three Doctor LLMs and on real doctor-patient dialogues. Our Decision-Guided Selective On-Policy Distillation (DG-OPD) method selects teacher signals based on the intervention decision to teach the supervisor when to intervene and what advice to give. We also introduce the Clinically Annotated Consultation Intervention Benchmark (CACI), which comprises 1,664 expert-annotated consultation states. Across five Doctor LLMs on MAQuE, MedPreceptor improves diagnostic accuracy by up to 10.27 percentage points. Across seven Doctor LLMs on MedDialogRubrics, it improves coverage of clinically important information by up to 7.08 percentage points. For models that did not generate training trajectories, the gains range from 2.65 to 5.24 percentage points on MAQuE and from 4.24 to 5.03 on MedDialogRubrics. On CACI, MedPreceptor achieves 66.11% accuracy and 67.70% F1 for intervention decisions and scores 9.600/12 for corrective advice quality. Code is available at https://github.com/LiliviaWu/MedPreceptor.",
+      "authors": [
+        "Lili Wu",
+        "Lingyun Wu",
+        "Bufang Yang",
+        "Guoliang Xing",
+        "Hongkai Chen"
+      ],
+      "categories": [
+        "cs.CL"
+      ],
+      "citation_count": null,
+      "classic_status": null,
+      "code_url": "https://github.com/LiliviaWu/MedPreceptor",
+      "deep_read_note_url": null,
+      "difficulty": null,
+      "enrichment_sources": [],
+      "existing_note_url": null,
+      "external_ids": {},
+      "field": null,
+      "fields_of_study": [],
+      "id": "arxiv:2612.36143v1",
+      "identifiers": {
+        "arxiv_id": "2612.36143v1"
+      },
+      "influential_citation_count": null,
+      "institutions": [],
+      "latest_note_url": null,
+      "note_count": 0,
+      "open_access_pdf_url": null,
+      "pdf_url": "https://arxiv.org/pdf/2612.36143v1",
+      "project_url": null,
+      "published_at": "2026-12-22",
+      "published_date": "2026-12-22",
+      "reading_advice": "quick_read",
+      "reading_status": "backlog",
+      "recommendation_level": "A",
+      "score": 0.747,
+      "scores": {
+        "classic_value": 0.35,
+        "engineering_transferability": 0.6,
+        "recency": 1.0,
+        "source_quality": 0.78,
+        "total": 0.747,
+        "user_relevance": 0.75
+      },
+      "selected_for_s_level": false,
+      "source": "arxiv",
+      "source_group": "llm_agent",
+      "source_type": "recent_24h",
+      "source_url": "http://arxiv.org/abs/2612.36143v1",
+      "suggested_note_title": null,
+      "suggested_note_type": null,
+      "tags": [
+        "cs.CL"
+      ],
+      "title": "MedPreceptor: Decoupled Process Supervision for Active Clinical Inquiry in Multi-Turn Medical Consultations",
+      "title_zh": null,
+      "topics": [
+        "llm_agent"
+      ],
+      "url": "http://arxiv.org/abs/2612.36143v1",
+      "venue": null,
+      "why_recommended": "Ranked by recency signal across configured topics."
+    },
+    {
       "abstract": "Occam's razor is the principle that, all else being equal, simpler explanations should be preferred over more complex ones. This principle is thought to guide human decision-making, but the nature of this guidance is not known. Here we used preregistered behavioral experiments to show that people tend to prefer the simpler of two alternative explanations for uncertain data. These preferences align quantitatively with predictions of formal theories of model selection that penalize excessive flexibility. These penalties emerge when considering not just the best explanation but the integral over all possible, relevant explanations. We further show that these simplicity preferences persist in humans, but not in certain artificial neural networks, even when they are maladaptive. Our results imply that principled notions of statistical model selection, including integrating over possible, latent causes to avoid overfitting to noisy data, may play a central role in human decision-making.",
       "authors": [
         "Piasini, E.",
@@ -50964,5 +51382,5 @@
     }
   ],
   "public_json_version": "0.4",
-  "updated_at": "2026-12-22T03:15:06+00:00"
+  "updated_at": "2026-12-23T02:08:24+00:00"
 }

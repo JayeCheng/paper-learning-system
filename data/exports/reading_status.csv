@@ -585,6 +585,12 @@ arxiv:2612.32499v1,backlog,medium,,2026-12-22T03:15:06+00:00,Spend Bits Where th
 arxiv:2612.32502v1,backlog,medium,,2026-12-22T03:15:06+00:00,Caladan: Multimodal 3D World Generation,gpu_graphics,B
 arxiv:2612.32528v1,backlog,medium,,2026-12-22T03:15:06+00:00,DiVaST: Distilling a Small Transformer for Joint Vulnerability and SATD Detection,llm_agent,B
 arxiv:2612.32531v1,backlog,medium,,2026-12-22T03:15:06+00:00,How Software Will Get So Reliable With Proof,llm_agent,B
+arxiv:2612.35829v1,backlog,medium,,2026-12-23T02:08:24+00:00,BioSET: Interactive Visual Analysis of Biomarker Co-localization in Large Multi-Volume Tissue Data,cognition_social,B
+arxiv:2612.36092v1,backlog,medium,,2026-12-23T02:08:24+00:00,"Who Is Watching Now, LLM or Human? How People Supervise AI Agents Once Approval Is Automated",llm_agent,A
+arxiv:2612.36121v1,backlog,medium,,2026-12-23T02:08:24+00:00,ORBIT: Exact Symmetry Reduction for Distributed Training Simulation,architecture,A
+arxiv:2612.36122v1,backlog,medium,,2026-12-23T02:08:24+00:00,When Good Brain Predictors Make Bad Brain Controllers: A Regression Theory of Prediction-Control Dissociation,gpu_graphics,A
+arxiv:2612.36140v1,backlog,medium,,2026-12-23T02:08:24+00:00,EnJade: Simulating Coupled Multi-Joint and Deformable Contact Dynamics,gpu_graphics,A
+arxiv:2612.36143v1,backlog,medium,,2026-12-23T02:08:24+00:00,MedPreceptor: Decoupled Process Supervision for Active Clinical Inquiry in Multi-Turn Medical Consultations,llm_agent,A
 biorxiv:10.1101/2023.01.10.523479,backlog,medium,,2026-09-28T00:33:07+00:00,How Occam's razor guides human decision-making,cognition_social,B
 biorxiv:10.1101/2023.10.14.562359,backlog,medium,,2026-12-03T21:27:24+00:00,Enhanced KNa1.1 Channel Underlies Cortical Hyperexcitability and Seizure Susceptibility after Traumatic Brain Injury,cognition_social,B
 biorxiv:10.1101/2024.03.07.583890,backlog,medium,,2026-10-19T00:08:58+00:00,Computation or Weight Adaptation? Rethinking the Role of Plasticity in Learning,cognition_social,B
