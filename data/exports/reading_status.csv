@@ -591,6 +591,12 @@ arxiv:2612.36121v1,backlog,medium,,2026-12-23T02:08:24+00:00,ORBIT: Exact Symmet
 arxiv:2612.36122v1,backlog,medium,,2026-12-23T02:08:24+00:00,When Good Brain Predictors Make Bad Brain Controllers: A Regression Theory of Prediction-Control Dissociation,gpu_graphics,A
 arxiv:2612.36140v1,backlog,medium,,2026-12-23T02:08:24+00:00,EnJade: Simulating Coupled Multi-Joint and Deformable Contact Dynamics,gpu_graphics,A
 arxiv:2612.36143v1,backlog,medium,,2026-12-23T02:08:24+00:00,MedPreceptor: Decoupled Process Supervision for Active Clinical Inquiry in Multi-Turn Medical Consultations,llm_agent,A
+arxiv:2612.38109v1,backlog,medium,,2026-12-24T02:26:24+00:00,CMACS: Concrete Microarchitecture-Aware Cache Side-Channel Analysis Framework,architecture,A
+arxiv:2612.38217v1,backlog,medium,,2026-12-24T02:26:24+00:00,Self-Sampling Guess-Verify-Refine: Fast and Exact Top-K Selection for Long-Context Sparse Attention across GPU Generations,llm_agent,A
+arxiv:2612.38243v1,backlog,medium,,2026-12-24T02:26:24+00:00,DynAI: Coupled Dynamic Behavior Synthesis for Frontier LLM System Simulation,llm_agent,A
+arxiv:2612.38245v1,backlog,medium,,2026-12-24T02:26:24+00:00,TraceWeaver: Multi-Level Visual Investigation of Ethereum Arbitrage from Execution Traces,cognition_social,A
+arxiv:2612.38290v1,backlog,medium,,2026-12-24T02:26:24+00:00,QIRTrack: Quality-Identity Routing for Single Object Tracking,gpu_graphics,A
+arxiv:2612.38305v1,backlog,medium,,2026-12-24T02:26:24+00:00,4DCVS: Feed-Forward 4D Reconstruction of High-Speed Scenes via Complementary Vision Sensors,gpu_graphics,A
 biorxiv:10.1101/2023.01.10.523479,backlog,medium,,2026-09-28T00:33:07+00:00,How Occam's razor guides human decision-making,cognition_social,B
 biorxiv:10.1101/2023.10.14.562359,backlog,medium,,2026-12-03T21:27:24+00:00,Enhanced KNa1.1 Channel Underlies Cortical Hyperexcitability and Seizure Susceptibility after Traumatic Brain Injury,cognition_social,B
 biorxiv:10.1101/2024.03.07.583890,backlog,medium,,2026-10-19T00:08:58+00:00,Computation or Weight Adaptation? Rethinking the Role of Plasticity in Learning,cognition_social,B
