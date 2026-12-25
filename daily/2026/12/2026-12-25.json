@@ -1,0 +1,456 @@
+{
+  "date": "2026-12-25",
+  "frontend_entry": "data/public/latest.json",
+  "generated_at": "2026-12-25T02:24:05+00:00",
+  "generated_paths": {
+    "exports_csv": "data/exports/papers.csv",
+    "exports_daily_csv": "data/exports/daily_papers.csv",
+    "exports_jsonl": "data/exports/papers.jsonl",
+    "exports_notes_index": "data/exports/notes_index.csv",
+    "exports_reading_status": "data/exports/reading_status.csv",
+    "json": "daily/2026/12/2026-12-25.json",
+    "markdown": "daily/2026/12/2026-12-25.md",
+    "public_curriculum_progress": "data/public/curriculum_progress.json",
+    "public_daily_index": "data/public/daily_index.json",
+    "public_knowledge_graph": "data/public/knowledge_graph.json",
+    "public_latest": "data/public/latest.json",
+    "public_notes_index": "data/public/notes_index.json",
+    "public_papers_index": "data/public/papers_index.json",
+    "public_reading_status": "data/public/reading_status.json",
+    "state_notes_index": "data/state/notes_index.json",
+    "state_papers": "data/state/papers.jsonl",
+    "state_reading_status": "data/state/reading_status.json",
+    "state_run_history": "data/state/run_history.json"
+  },
+  "knowledge_graph_delta": [
+    "paper:arxiv:2612.40133v1",
+    "paper:arxiv:2612.40239v1",
+    "paper:arxiv:2612.40290v1",
+    "paper:arxiv:2612.40263v1",
+    "paper:arxiv:2612.40287v1",
+    "paper:arxiv:2612.39567v1"
+  ],
+  "learning_route_position": "v0.4 GitHub-owned note bridge",
+  "next_actions": [
+    "Review S-level candidate",
+    "Update reading status after skim",
+    "Promote durable concepts into the knowledge graph"
+  ],
+  "papers": [
+    {
+      "abstract": "We present a novel generative model that synthesizes photorealistic, biophysically plausible faces by capturing the intricate relationships between facial geometry and biophysical attributes. Our approach models facial appearance in a biophysically grounded manner, allowing for the editing of both high-level attributes such as age and gender, as well as low-level biophysical properties such as melanin level and blood content. This enables continuous modeling of physical skin properties that correlate changes in skin properties with shape changes. We showcase the capabilities of our framework beyond its role as a generative model through two practical applications: editing the texture maps of 3D faces that have already been captured, and serving as a strong prior for face reconstruction when combined with differentiable rendering. Our model allows for the creation of physically-based relightable, editable faces with consistent topology and uv layout that can be integrated into traditional computer graphics pipelines.",
+      "authors": [
+        "Minghao Liu",
+        "Stephane Grabli",
+        "S\u00e9bastien Speierer",
+        "Nikolaos Sarafianos",
+        "Lukas Bode",
+        "Matt Chiang",
+        "Christophe Hery",
+        "James Davis",
+        "Carlos Aliaga"
+      ],
+      "categories": [
+        "cs.GR",
+        "cs.AI"
+      ],
+      "citation_count": null,
+      "classic_status": null,
+      "code_url": null,
+      "deep_read_note_url": null,
+      "difficulty": null,
+      "enrichment_sources": [],
+      "existing_note_url": null,
+      "external_ids": {},
+      "field": null,
+      "fields_of_study": [],
+      "id": "arxiv:2612.40133v1",
+      "identifiers": {
+        "arxiv_id": "2612.40133v1"
+      },
+      "influential_citation_count": null,
+      "institutions": [],
+      "latest_note_url": null,
+      "note_count": 0,
+      "open_access_pdf_url": null,
+      "pdf_url": "https://arxiv.org/pdf/2612.40133v1",
+      "project_url": null,
+      "published_at": "2026-12-24",
+      "published_date": "2026-12-24",
+      "reading_advice": "quick_read",
+      "reading_status": "backlog",
+      "recommendation_level": "A",
+      "score": 0.787,
+      "scores": {
+        "classic_value": 0.35,
+        "engineering_transferability": 0.8,
+        "recency": 1.0,
+        "source_quality": 0.78,
+        "total": 0.787,
+        "user_relevance": 0.75
+      },
+      "selected_for_s_level": false,
+      "source": "arxiv",
+      "source_group": "gpu_graphics",
+      "source_type": "recent_24h",
+      "source_url": "http://arxiv.org/abs/2612.40133v1",
+      "suggested_note_title": null,
+      "suggested_note_type": null,
+      "tags": [
+        "cs.GR",
+        "cs.AI"
+      ],
+      "title": "Controllable Biophysical Human Faces",
+      "title_zh": null,
+      "topics": [
+        "gpu_graphics",
+        "llm_agent"
+      ],
+      "url": "http://arxiv.org/abs/2612.40133v1",
+      "venue": null,
+      "why_recommended": "Ranked by recency signal across configured topics."
+    },
+    {
+      "abstract": "Public benchmarks for spacecraft pose estimation remain predominantly monocular or purely synthetic, leaving a shortage of open-source resources with calibrated real stereo imagery of physical non-cooperative targets. We present ASTRA-6D v1, an open-source dual-scale dataset releasing 77,476 core images (100,476 with extension), calibrated camera parameters, reference 6D poses, independent stereo-matched depth maps and three-dimensional spacecraft CAD models. At 1:5 scale, ASTRA-6D pairs 5,550 real laboratory stereo pairs with 6,000 synthetic stereo pairs under an identical stereo calibration across physical distances of 0.807-2.273 m (equivalent to 4.04-11.36 m at full scale in terms of apparent angular size), capturing fortyfold illuminance variation (500-20,000 lx) at fixed camera exposure alongside structural and surface differences between the non-cooperative physical mock-up and the nominal CAD model. At full scale, 50,776 monocular renders and 1,800 pose-matched stereo pairs along orbital trajectories compare deep-space black and Earth backgrounds at identical motion states. Benchmark evaluations at 50 mm and $5^\\circ$ show that physics-motivated domain randomization unlocks a consistent 2.76-percentage-point stereo advantage over monocular estimation on real imagery, while twofold target-region enlargement raises distant laboratory pass rates from 22.65% to 70.97%. Across full-scale trajectories, estimates remain robust to Earth backgrounds throughout the training range, with failures confined to scale extrapolation at very close range.",
+      "authors": [
+        "Yifan Yang",
+        "Zongwu Xie",
+        "Tianqi Tang",
+        "Yang Liu",
+        "Yonglong Zhang",
+        "Shuyuan Li",
+        "Guanning Yao"
+      ],
+      "categories": [
+        "cs.CV"
+      ],
+      "citation_count": null,
+      "classic_status": null,
+      "code_url": "https://github.com/hit-last-rookie/ASTRA-6D-v1",
+      "deep_read_note_url": null,
+      "difficulty": null,
+      "enrichment_sources": [],
+      "existing_note_url": null,
+      "external_ids": {},
+      "field": null,
+      "fields_of_study": [],
+      "id": "arxiv:2612.40239v1",
+      "identifiers": {
+        "arxiv_id": "2612.40239v1"
+      },
+      "influential_citation_count": null,
+      "institutions": [],
+      "latest_note_url": null,
+      "note_count": 0,
+      "open_access_pdf_url": null,
+      "pdf_url": "https://arxiv.org/pdf/2612.40239v1",
+      "project_url": "https://huggingface.co/datasets/HIT-last-rookie/ASTRA-6D-v1",
+      "published_at": "2026-12-24",
+      "published_date": "2026-12-24",
+      "reading_advice": "quick_read",
+      "reading_status": "backlog",
+      "recommendation_level": "A",
+      "score": 0.747,
+      "scores": {
+        "classic_value": 0.35,
+        "engineering_transferability": 0.6,
+        "recency": 1.0,
+        "source_quality": 0.78,
+        "total": 0.747,
+        "user_relevance": 0.75
+      },
+      "selected_for_s_level": false,
+      "source": "arxiv",
+      "source_group": "gpu_graphics",
+      "source_type": "recent_24h",
+      "source_url": "http://arxiv.org/abs/2612.40239v1",
+      "suggested_note_title": null,
+      "suggested_note_type": null,
+      "tags": [
+        "cs.CV"
+      ],
+      "title": "ASTRA-6D: A dual-scale synthetic and laboratory dataset for monocular and stereo spacecraft pose estimation",
+      "title_zh": null,
+      "topics": [
+        "gpu_graphics"
+      ],
+      "url": "http://arxiv.org/abs/2612.40239v1",
+      "venue": null,
+      "why_recommended": "Ranked by recency signal across configured topics."
+    },
+    {
+      "abstract": "Matrix multiplication (matmul) is the building block of large language models (LLMs). State-of-the-art matmul libraries implementing the cubic matmul algorithm achieve close to peak throughput of hardware. As matmul is the main bottleneck of training and inference of LLMs, to achieve more performance improvement we need efficient implementations of sub-cubic algorithms that are algorithmically faster than the cubic algorithm. Although state-of-the-art sub-cubic matmul libraries provide faster matmuls than the cubic matmul libraries, a direct integration of sub-cubic libraries in LLMs leaves significant performance on the table. Therefore, we present SubCubic-LLM, the first system for training and inference of LLMs using sub-cubic matmul algorithms. SubCubic-LLM includes the following techniques to improve the runtime performance and accuracy of sub-cubic matmul-based LLMs. First, it provides quantization techniques to reduce the error of a sub-cubic matmul over the cubic matmul for smaller quantization types. Second, it provides new techniques to fuse sub-cubic matmul with later non-linear activations and quantization operations. Third, it optimizes the overlap of sub-cubic matmul with communication operations. Finally, it caches the summation of weights and manages them with the KV cache. We evaluated SubCubic-LLM's runtime performance and accuracy in training and inference on three LLMs. It reduces the training time by up to 12% over PyTorch FSDP and P90 latency for prefill by up to 28% and decode by up to 10% over vLLM on H200 GPUs, with negligible reduction in benchmark accuracy.",
+      "authors": [
+        "Abhinav Jangda"
+      ],
+      "categories": [
+        "cs.DC"
+      ],
+      "citation_count": null,
+      "classic_status": null,
+      "code_url": null,
+      "deep_read_note_url": null,
+      "difficulty": null,
+      "enrichment_sources": [],
+      "existing_note_url": null,
+      "external_ids": {},
+      "field": null,
+      "fields_of_study": [],
+      "id": "arxiv:2612.40290v1",
+      "identifiers": {
+        "arxiv_id": "2612.40290v1"
+      },
+      "influential_citation_count": null,
+      "institutions": [],
+      "latest_note_url": null,
+      "note_count": 0,
+      "open_access_pdf_url": null,
+      "pdf_url": "https://arxiv.org/pdf/2612.40290v1",
+      "project_url": null,
+      "published_at": "2026-12-24",
+      "published_date": "2026-12-24",
+      "reading_advice": "quick_read",
+      "reading_status": "backlog",
+      "recommendation_level": "A",
+      "score": 0.787,
+      "scores": {
+        "classic_value": 0.35,
+        "engineering_transferability": 0.8,
+        "recency": 1.0,
+        "source_quality": 0.78,
+        "total": 0.787,
+        "user_relevance": 0.75
+      },
+      "selected_for_s_level": false,
+      "source": "arxiv",
+      "source_group": "architecture",
+      "source_type": "recent_24h",
+      "source_url": "http://arxiv.org/abs/2612.40290v1",
+      "suggested_note_title": null,
+      "suggested_note_type": null,
+      "tags": [
+        "cs.DC"
+      ],
+      "title": "Faster Inference and Training of Large Language Models using Strassen-like Matrix Multiplication Algorithms",
+      "title_zh": null,
+      "topics": [
+        "architecture"
+      ],
+      "url": "http://arxiv.org/abs/2612.40290v1",
+      "venue": null,
+      "why_recommended": "Ranked by recency signal across configured topics."
+    },
+    {
+      "abstract": "Fault-tolerant quantum computers running Shor's algorithm threaten widely deployed RSA and elliptic-curve cryptography. Migrating affected software to post-quantum cryptography requires identifying which source occurrences need modification and which can be dismissed. We propose SOVA-Q, a neuro-symbolic triage method that separates semantic review from dismissal authority: heuristics and large language model (LLM) roles propose interpretations, while source-based verification authorizes removal. On 602 historical occurrences in Python, Java, and JavaScript, SOVA-Q retains 297 of 298 reference positives. Relative to the single-LLM baseline, recall rises from 88.59% to 99.66% and F1 from 66.17% to 70.55%. Across four LLMs, replaying identical role judgments with source-obligation dismissal improves F1 by 3.96--4.66 percentage points. A separate C++ feasibility pilot comprises 36 component and 16 configuration questions. The symbolic layer requires no additional LLM requests over the multi-agent baseline. These emerging results support source-verified triage and motivate broader checking contracts and reviewed migration changes.",
+      "authors": [
+        "Lei Zhang"
+      ],
+      "categories": [
+        "cs.CR",
+        "cs.SE"
+      ],
+      "citation_count": null,
+      "classic_status": null,
+      "code_url": null,
+      "deep_read_note_url": null,
+      "difficulty": null,
+      "enrichment_sources": [],
+      "existing_note_url": null,
+      "external_ids": {},
+      "field": null,
+      "fields_of_study": [],
+      "id": "arxiv:2612.40263v1",
+      "identifiers": {
+        "arxiv_id": "2612.40263v1"
+      },
+      "influential_citation_count": null,
+      "institutions": [],
+      "latest_note_url": null,
+      "note_count": 0,
+      "open_access_pdf_url": null,
+      "pdf_url": "https://arxiv.org/pdf/2612.40263v1",
+      "project_url": null,
+      "published_at": "2026-12-24",
+      "published_date": "2026-12-24",
+      "reading_advice": "quick_read",
+      "reading_status": "backlog",
+      "recommendation_level": "A",
+      "score": 0.787,
+      "scores": {
+        "classic_value": 0.35,
+        "engineering_transferability": 0.8,
+        "recency": 1.0,
+        "source_quality": 0.78,
+        "total": 0.787,
+        "user_relevance": 0.75
+      },
+      "selected_for_s_level": false,
+      "source": "arxiv",
+      "source_group": "llm_agent",
+      "source_type": "recent_24h",
+      "source_url": "http://arxiv.org/abs/2612.40263v1",
+      "suggested_note_title": null,
+      "suggested_note_type": null,
+      "tags": [
+        "cs.CR",
+        "cs.SE"
+      ],
+      "title": "Don't Trust, Certify: Neuro-Symbolic Triage of Quantum-Vulnerable Cryptography",
+      "title_zh": null,
+      "topics": [
+        "llm_agent"
+      ],
+      "url": "http://arxiv.org/abs/2612.40263v1",
+      "venue": null,
+      "why_recommended": "Ranked by recency signal across configured topics."
+    },
+    {
+      "abstract": "Simulating driven-dissipative wave systems and modeling asynchronous continuous-time sequences share a core computational challenge. Both tasks must preserve phase-coherent relational interactions across distributed modes. At the same time, they must integrate external forcing across irregular temporal intervals ($\u0394t_n$). Unfortunately, existing methods suffer from major conceptual limitations. Standard numerical integrators incur step-size stiffness or operator-splitting errors across coarse irregular intervals. Heuristic neural sequence layers conflate oscillatory phase mixing with dissipative amplitude decay. In this paper, we attack these limitations by introducing Dual-Interaction Wave Dynamics (DIWD). The guiding idea is to decouple wave evolution into two complementary operators: (1) an internal phase-coherent interference operator (PadongInterference), motivated by unitary superposition, that modulates modal squared-modulus intensities across coupled sub-waves without collapsing wave amplitudes; and (2) an external continuous-time integration operator (DAWINLinear) based on exact zero-order-hold (ZOH) propagation under a non-Hermitian effective generator. We establish exact norm-preservation conditions for the interference kernel. We also prove sampling-independent spectral boundedness and perturbation contraction for the exact ZOH recurrence, and formalize its correspondence to driven conditional non-Hermitian wave equations. Numerical experiments across a 32-mode stiff linear lattice and an independent spatially coupled nonlinear wave lattice with heterogeneous damping demonstrate stable exact propagation for the specified linear dynamics and lower prediction error than classical Strang operator splitting and complex-valued recurrent baselines.",
+      "authors": [
+        "Byunggu Yu"
+      ],
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "physics.comp-ph",
+        "quant-ph"
+      ],
+      "citation_count": null,
+      "classic_status": null,
+      "code_url": "https://github.com/yumakemore/DIWM",
+      "deep_read_note_url": null,
+      "difficulty": null,
+      "enrichment_sources": [],
+      "existing_note_url": null,
+      "external_ids": {},
+      "field": null,
+      "fields_of_study": [],
+      "id": "arxiv:2612.40287v1",
+      "identifiers": {
+        "arxiv_id": "2612.40287v1"
+      },
+      "influential_citation_count": null,
+      "institutions": [],
+      "latest_note_url": null,
+      "note_count": 0,
+      "open_access_pdf_url": null,
+      "pdf_url": "https://arxiv.org/pdf/2612.40287v1",
+      "project_url": null,
+      "published_at": "2026-12-24",
+      "published_date": "2026-12-24",
+      "reading_advice": "quick_read",
+      "reading_status": "backlog",
+      "recommendation_level": "A",
+      "score": 0.747,
+      "scores": {
+        "classic_value": 0.35,
+        "engineering_transferability": 0.6,
+        "recency": 1.0,
+        "source_quality": 0.78,
+        "total": 0.747,
+        "user_relevance": 0.75
+      },
+      "selected_for_s_level": false,
+      "source": "arxiv",
+      "source_group": "llm_agent",
+      "source_type": "recent_24h",
+      "source_url": "http://arxiv.org/abs/2612.40287v1",
+      "suggested_note_title": null,
+      "suggested_note_type": null,
+      "tags": [
+        "cs.LG",
+        "cs.AI",
+        "physics.comp-ph",
+        "quant-ph"
+      ],
+      "title": "Dual-Interaction Wave Dynamics: Phase-Coherent Interference and Dissipative Integration in Computational Wave Systems",
+      "title_zh": null,
+      "topics": [
+        "llm_agent"
+      ],
+      "url": "http://arxiv.org/abs/2612.40287v1",
+      "venue": null,
+      "why_recommended": "Ranked by recency signal across configured topics."
+    },
+    {
+      "abstract": "Developers and artificial intelligence (AI) coding agents can edit the same code several times before a commit. Edits made between commits may never enter Git's history, and the prompts and decisions behind them can be lost. We present Vibe-It, a Visual Studio Code extension that keeps this history. Vibe-It automatically attributes an edit to an AI agent only when replaying a recorded agent operation reproduces the edit exactly. It then tracks the attributed text through later edits. A partly attributed line is labeled a possible human--AI mix, and its unattributed text is not credited to anyone. When later edits replace attributed text, a separate journal keeps the matched operation. Developers can also link a decision to the code it concerns and record a review of that code. If the code changes, Vibe-It marks the review as outdated and leaves the decision out of the context it prepares for the next agent task. Selected records can be shared through Git notes or as a GitHub pull-request summary. We describe the design and implementation of Vibe-It 0.9.5.",
+      "authors": [
+        "Nam Huynh",
+        "Samiul Mushfik",
+        "Egawati Panjei",
+        "Sanjana Mudduluru",
+        "Jie Cao",
+        "Sean Mackay",
+        "Sridhar Radhakrishnan",
+        "Ze Shi Li"
+      ],
+      "categories": [
+        "cs.SE",
+        "cs.HC"
+      ],
+      "citation_count": null,
+      "classic_status": null,
+      "code_url": null,
+      "deep_read_note_url": null,
+      "difficulty": null,
+      "enrichment_sources": [],
+      "existing_note_url": null,
+      "external_ids": {},
+      "field": null,
+      "fields_of_study": [],
+      "id": "arxiv:2612.39567v1",
+      "identifiers": {
+        "arxiv_id": "2612.39567v1"
+      },
+      "influential_citation_count": null,
+      "institutions": [],
+      "latest_note_url": null,
+      "note_count": 0,
+      "open_access_pdf_url": null,
+      "pdf_url": "https://arxiv.org/pdf/2612.39567v1",
+      "project_url": null,
+      "published_at": "2026-12-23",
+      "published_date": "2026-12-23",
+      "reading_advice": "save_for_later",
+      "reading_status": "backlog",
+      "recommendation_level": "B",
+      "score": 0.732,
+      "scores": {
+        "classic_value": 0.35,
+        "engineering_transferability": 0.8,
+        "recency": 0.78,
+        "source_quality": 0.78,
+        "total": 0.732,
+        "user_relevance": 0.75
+      },
+      "selected_for_s_level": false,
+      "source": "arxiv",
+      "source_group": "cognition_social",
+      "source_type": "recent_7d",
+      "source_url": "http://arxiv.org/abs/2612.39567v1",
+      "suggested_note_title": null,
+      "suggested_note_type": null,
+      "tags": [
+        "cs.SE",
+        "cs.HC"
+      ],
+      "title": "Vibe-It: Tracking AI Code Contributions and Developer Decisions across Revisions",
+      "title_zh": null,
+      "topics": [
+        "llm_agent",
+        "cognition"
+      ],
+      "url": "http://arxiv.org/abs/2612.39567v1",
+      "venue": null,
+      "why_recommended": "Ranked by engineering transferability signal across configured topics."
+    }
+  ],
+  "public_json_version": "0.4",
+  "s_level_candidate_ids": [],
+  "s_level_paper_id": null,
+  "source_mode_summary": {
+    "recent_24h": 5,
+    "recent_7d": 1
+  },
+  "summary": "Selected 6 papers: 6 recent candidates and 0 classic fallback items."
+}

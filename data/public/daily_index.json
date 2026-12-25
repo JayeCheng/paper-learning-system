@@ -1,15 +1,24 @@
 {
   "latest": {
-    "date": "2026-12-24",
-    "generated_at": "2026-12-24T02:26:24+00:00",
-    "json_path": "daily/2026/12/2026-12-24.json",
-    "markdown_path": "daily/2026/12/2026-12-24.md",
+    "date": "2026-12-25",
+    "generated_at": "2026-12-25T02:24:05+00:00",
+    "json_path": "daily/2026/12/2026-12-25.json",
+    "markdown_path": "daily/2026/12/2026-12-25.md",
     "paper_count": 6,
     "s_level_paper_id": null,
     "status": "success"
   },
   "public_json_version": "0.4",
   "reports": [
+    {
+      "date": "2026-12-25",
+      "generated_at": "2026-12-25T02:24:05+00:00",
+      "json_path": "daily/2026/12/2026-12-25.json",
+      "markdown_path": "daily/2026/12/2026-12-25.md",
+      "paper_count": 6,
+      "s_level_paper_id": null,
+      "status": "success"
+    },
     {
       "date": "2026-12-24",
       "generated_at": "2026-12-24T02:26:24+00:00",
