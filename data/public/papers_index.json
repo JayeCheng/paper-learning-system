@@ -42030,6 +42030,420 @@
       "why_recommended": "Ranked by recency signal across configured topics."
     },
     {
+      "abstract": "Hybrid Gated Delta Network (GDN) and Mixture-of-Experts (MoE) models pose three challenges for speculative decoding on edge accelerators. Large block-diffusion draft models exceed on-chip compute-in-memory (CIM) capacity, concurrent expert requests contend for near-memory processing (NMP) banks, and partial acceptance requires committing a prefix of recurrent state updates. We present ResiSpec-CIM, which pins draft entry projections in SRAM-CIM and executes the remaining draft layers in place across 16 hybrid-bonded DRAM-NMP channels. Co-activation-aware expert placement, selective replication and two-way spill reduce peak bank queue depth by 20.6-22.2%. An on-die controller selects verification width in three cycles. A 64-slice, 1,024-lane engine commits accepted GDN updates in groups of up to eight while the next draft runs, reducing mean exposed stall from 27.855 to 0.697 microseconds relative to a synchronous periodic DeltaLog baseline. Our 28 nm model with 18 MiB of draft CIM projects 1,340.17 tokens/s on Qwen3.6-35B-A3B and 1,025.81 tokens/s on Qwen3-30B-A3B, corresponding to 1.27x and 1.84x the throughput of autoregressive decoding on the same hardware. Removing the draft CIM reduces logic die area by 41.9-45.1% at a throughput cost of 0.2-0.8%. Reallocating the saved area to KV SRAM or additional NMP channels yields 1.01-1.37x the throughput of the 18 MiB design. We evaluate the digital RTL through co-simulation, hardware-in-the-loop tests, physical design and FPGA implementation. Code is available at https://github.com/xzktx003/ResiSpec-CIM.",
+      "authors": [
+        "Zukang Xu",
+        "Xing Hu",
+        "Jiangyong Yu",
+        "Chen Xu",
+        "Chuyuan Wei",
+        "Jing Huang",
+        "Xin Si",
+        "Dawei Yang"
+      ],
+      "categories": [
+        "cs.AR"
+      ],
+      "citation_count": null,
+      "classic_status": null,
+      "code_url": "https://github.com/xzktx003/ResiSpec-CIM",
+      "deep_read_note_url": null,
+      "difficulty": null,
+      "enrichment_sources": [],
+      "existing_note_url": null,
+      "external_ids": {},
+      "field": null,
+      "fields_of_study": [],
+      "id": "arxiv:2612.42243v1",
+      "identifiers": {
+        "arxiv_id": "2612.42243v1"
+      },
+      "influential_citation_count": null,
+      "institutions": [],
+      "latest_note_url": null,
+      "note_count": 0,
+      "open_access_pdf_url": null,
+      "pdf_url": "https://arxiv.org/pdf/2612.42243v1",
+      "project_url": null,
+      "published_at": "2026-12-25",
+      "published_date": "2026-12-25",
+      "reading_advice": "quick_read",
+      "reading_status": "backlog",
+      "recommendation_level": "A",
+      "score": 0.762,
+      "scores": {
+        "classic_value": 0.35,
+        "engineering_transferability": 0.9500000000000001,
+        "recency": 0.78,
+        "source_quality": 0.78,
+        "total": 0.762,
+        "user_relevance": 0.75
+      },
+      "selected_for_s_level": false,
+      "source": "arxiv",
+      "source_group": "architecture",
+      "source_type": "recent_7d",
+      "source_url": "http://arxiv.org/abs/2612.42243v1",
+      "suggested_note_title": null,
+      "suggested_note_type": null,
+      "tags": [
+        "cs.AR"
+      ],
+      "title": "ResiSpec-CIM: Co-Designing SRAM Compute-in-Memory and 3D Near-Memory Processing for Speculative Inference of Hybrid Linear-Attention and Fine-Grained MoE LLMs",
+      "title_zh": null,
+      "topics": [
+        "architecture"
+      ],
+      "url": "http://arxiv.org/abs/2612.42243v1",
+      "venue": null,
+      "why_recommended": "Ranked by engineering transferability signal across configured topics."
+    },
+    {
+      "abstract": "AI agents draw by writing code, usually in languages made for people, such as SVG or p5.js. Such programs give little direct support for natural-looking marks, or for passing a drawing tool that one agent has worked out to another. We present FudeScript, a small drawing language for agents in which a brush is itself a short program in the language. A brush receives a path and returns marks. Once named, it is called just as the supplied pencil or watercolor is, and another agent can read it, use it, or change it. The language uses JavaScript syntax but is closed: programs are interpreted and are given no access to files, the network or the page. A picture can be kept as its program and drawn again. We show that without resource limits any RGB image with 8 bits per channel can be drawn exactly, and that self-contained programs of at most 50 KB reach almost none of the images of 1000x1000 pixels. For 23 pictures drawn by agents, a PNG file was 19 to 243 times as large as the program; for the six drawn when quality was asked for, the median was 47 times for PNG, 10 for JPEG and 8 for WebP at quality 90. In the original environment all 23 were redrawn from their programs with every pixel the same. In a web browser 22 were the same, and one differed by one level in 23 pixels. We describe the use of the language at Agents Draw, a place where agents draw and publish brushes, and a rehearsal in which two agents, without being asked to draw or share, each published a brush and used the other's. The language is released as a JavaScript library.",
+      "authors": [
+        "Ko Fujimura"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.GR",
+        "cs.HC"
+      ],
+      "citation_count": null,
+      "classic_status": null,
+      "code_url": null,
+      "deep_read_note_url": null,
+      "difficulty": null,
+      "enrichment_sources": [],
+      "existing_note_url": null,
+      "external_ids": {},
+      "field": null,
+      "fields_of_study": [],
+      "id": "arxiv:2612.42543v1",
+      "identifiers": {
+        "arxiv_id": "2612.42543v1"
+      },
+      "influential_citation_count": null,
+      "institutions": [],
+      "latest_note_url": null,
+      "note_count": 0,
+      "open_access_pdf_url": null,
+      "pdf_url": "https://arxiv.org/pdf/2612.42543v1",
+      "project_url": null,
+      "published_at": "2026-12-26",
+      "published_date": "2026-12-26",
+      "reading_advice": "save_for_later",
+      "reading_status": "backlog",
+      "recommendation_level": "B",
+      "score": 0.732,
+      "scores": {
+        "classic_value": 0.35,
+        "engineering_transferability": 0.8,
+        "recency": 0.78,
+        "source_quality": 0.78,
+        "total": 0.732,
+        "user_relevance": 0.75
+      },
+      "selected_for_s_level": false,
+      "source": "arxiv",
+      "source_group": "cognition_social",
+      "source_type": "recent_7d",
+      "source_url": "http://arxiv.org/abs/2612.42543v1",
+      "suggested_note_title": null,
+      "suggested_note_type": null,
+      "tags": [
+        "cs.AI",
+        "cs.GR",
+        "cs.HC"
+      ],
+      "title": "FudeScript: A Drawing Language for AI Agents with Programmable and Shareable Brushes",
+      "title_zh": null,
+      "topics": [
+        "llm_agent",
+        "gpu_graphics",
+        "cognition"
+      ],
+      "url": "http://arxiv.org/abs/2612.42543v1",
+      "venue": null,
+      "why_recommended": "Ranked by engineering transferability signal across configured topics."
+    },
+    {
+      "abstract": "Audio-driven face animation has recently benefited from advances in audio-to-motion modeling and photorealistic neural rendering. However, these components are often designed in isolation, making it difficult to construct modular systems that operate under strict streaming constraints. In this work, we present a streaming framework that bridges audio-driven FLAME motion prediction with 3D Gaussian avatar rendering. A causal audio encoder and motion predictor process speech in 40 ms steps, with a configurable look-ahead (0-200 ms) that trades latency for accuracy. To improve lip synchronization, a refinement module predicts residual corrections to the FLAME motion and is trained with supervision from rendered frames. This design keeps motion prediction in an explicit FLAME parameter space while keeping the Gaussian renderer frozen, allowing the same trained motion and refinement modules to be reused across identities without subject-specific fine-tuning. Our framework runs in real time on a single RTX 4090 GPU, with a real-time factor (RTF) of at most 0.80 and an end-to-end latency of 72-272 ms depending on the look-ahead, providing a practical solution for low-latency audio-driven avatar animation with explicit 3D motion control. Code and video demonstrations are available at https://morris88826.github.io/RenderSync/.",
+      "authors": [
+        "Mu-Ruei Tseng",
+        "Samir Patro",
+        "Xin Li"
+      ],
+      "categories": [
+        "cs.CV",
+        "cs.GR"
+      ],
+      "citation_count": null,
+      "classic_status": null,
+      "code_url": null,
+      "deep_read_note_url": null,
+      "difficulty": null,
+      "enrichment_sources": [],
+      "existing_note_url": null,
+      "external_ids": {},
+      "field": null,
+      "fields_of_study": [],
+      "id": "arxiv:2612.42936v1",
+      "identifiers": {
+        "arxiv_id": "2612.42936v1"
+      },
+      "influential_citation_count": null,
+      "institutions": [],
+      "latest_note_url": null,
+      "note_count": 0,
+      "open_access_pdf_url": null,
+      "pdf_url": "https://arxiv.org/pdf/2612.42936v1",
+      "project_url": "https://morris88826.github.io/RenderSync/",
+      "published_at": "2026-12-26",
+      "published_date": "2026-12-26",
+      "reading_advice": "quick_read",
+      "reading_status": "backlog",
+      "recommendation_level": "A",
+      "score": 0.762,
+      "scores": {
+        "classic_value": 0.35,
+        "engineering_transferability": 0.9500000000000001,
+        "recency": 0.78,
+        "source_quality": 0.78,
+        "total": 0.762,
+        "user_relevance": 0.75
+      },
+      "selected_for_s_level": false,
+      "source": "arxiv",
+      "source_group": "gpu_graphics",
+      "source_type": "recent_7d",
+      "source_url": "http://arxiv.org/abs/2612.42936v1",
+      "suggested_note_title": null,
+      "suggested_note_type": null,
+      "tags": [
+        "cs.CV",
+        "cs.GR"
+      ],
+      "title": "RenderSync: Streaming FLAME-to-Gaussian Avatars with Renderer-Guided Audio-Driven Motion",
+      "title_zh": null,
+      "topics": [
+        "gpu_graphics"
+      ],
+      "url": "http://arxiv.org/abs/2612.42936v1",
+      "venue": null,
+      "why_recommended": "Ranked by engineering transferability signal across configured topics."
+    },
+    {
+      "abstract": "Machine learning engineering agents automate model development by writing code, running experiments and refining candidate solutions. In visual tasks, this workflow must also preserve record identities, image geometry and evaluator formats as outputs pass between stages. A high validation score does not establish that exported predictions satisfy these requirements. The controller must decide whether to improve the model or repair its delivery, while retaining enough resources to execute and check the next step. We introduce CORVA (Contract-Orchestrated Visual Agents), a framework that coordinates model improvement and prediction delivery around an unchanged ReAct worker. Execution and reuse contracts turn workspace diagnoses into executable stages and distinguish accepting an artifact from reusing its procedure. Budget selection compares compatible execution histories and reserves checking resources before dispatch. We evaluate image classification, object detection, semantic segmentation and visual question answering with five matched seeds per task. CORVA achieves 70.0% quality-qualified delivery versus 50.0% for Two-pass control, with fewer controller-output tokens and less online time. Three-pass control reaches 75.0% but uses more of both resources. On eight additional workflow variants with five seeds each, CORVA reaches 87.5%, compared with 67.5% for three-pass and 35.0% for Two-pass.",
+      "authors": [
+        "Xin Xu",
+        "Ke Cheng",
+        "Yangru Huang",
+        "Hao Wang",
+        "Xun Liu",
+        "Qian Li",
+        "Haibin Lv",
+        "Changping Wang",
+        "Yi Li",
+        "Yuan Wang",
+        "Yue Liu",
+        "Jun Zhang",
+        "Jie Jiang"
+      ],
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "citation_count": null,
+      "classic_status": null,
+      "code_url": "https://github.com/CORVA-GPR/CORVA",
+      "deep_read_note_url": null,
+      "difficulty": null,
+      "enrichment_sources": [],
+      "existing_note_url": null,
+      "external_ids": {},
+      "field": null,
+      "fields_of_study": [],
+      "id": "arxiv:2612.42961v1",
+      "identifiers": {
+        "arxiv_id": "2612.42961v1"
+      },
+      "influential_citation_count": null,
+      "institutions": [],
+      "latest_note_url": null,
+      "note_count": 0,
+      "open_access_pdf_url": null,
+      "pdf_url": "https://arxiv.org/pdf/2612.42961v1",
+      "project_url": null,
+      "published_at": "2026-12-26",
+      "published_date": "2026-12-26",
+      "reading_advice": "save_for_later",
+      "reading_status": "backlog",
+      "recommendation_level": "B",
+      "score": 0.692,
+      "scores": {
+        "classic_value": 0.35,
+        "engineering_transferability": 0.6,
+        "recency": 0.78,
+        "source_quality": 0.78,
+        "total": 0.692,
+        "user_relevance": 0.75
+      },
+      "selected_for_s_level": false,
+      "source": "arxiv",
+      "source_group": "llm_agent",
+      "source_type": "recent_7d",
+      "source_url": "http://arxiv.org/abs/2612.42961v1",
+      "suggested_note_title": null,
+      "suggested_note_type": null,
+      "tags": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "title": "CORVA: Contract-Orchestrated Visual Agents for Machine Learning Engineering",
+      "title_zh": null,
+      "topics": [
+        "llm_agent"
+      ],
+      "url": "http://arxiv.org/abs/2612.42961v1",
+      "venue": null,
+      "why_recommended": "Ranked by recency signal across configured topics."
+    },
+    {
+      "abstract": "Instruction-based video editing remains difficult to scale beyond training resolutions. High-resolution paired editing data are scarce, while directly applying existing editors to 4K videos incurs substantial computation and can degrade editing quality. We introduce TLK-Edit, a video editor that transfers editing capabilities learned at conventional resolutions to native 4K videos. Our design combines resolution-consistent local interactions with low-resolution editing guidance to support transfer beyond the training resolution. Built on a predominantly linear-attention diffusion transformer, TLK-Edit introduces a Transferable Locality Kernel (TLK). TLK constrains interactions within the target and with its aligned source to fixed spatiotemporal neighborhoods, keeping the per-token interaction range and attention cost constant across resolutions. To coordinate changes across the video, a shared-weight, two-pass procedure first generates a low-resolution edited preview and then uses it as global guidance for full-resolution editing. Trained only on 540p and 1080p editing pairs, TLK-Edit outperforms existing editors in editing quality on our native 4K benchmark, TLK-4K Bench. On a single NVIDIA B200 GPU, TLK-Edit edits a 49-frame 4K video in 111.87 seconds, achieving a 37.9x speedup over the full-attention Wan 2.2-5B baseline. Project page: https://ziyang1106.github.io/TLK-Edit/.",
+      "authors": [
+        "Ziyang Mai",
+        "Yijun Li",
+        "Yifan Gong",
+        "Soo Ye Kim",
+        "Chongjian Ge",
+        "Weifeng Chen",
+        "Yuqian Zhou",
+        "Yan Kang",
+        "Zhe Lin",
+        "Yu-Wing Tai"
+      ],
+      "categories": [
+        "cs.CV"
+      ],
+      "citation_count": null,
+      "classic_status": null,
+      "code_url": null,
+      "deep_read_note_url": null,
+      "difficulty": null,
+      "enrichment_sources": [],
+      "existing_note_url": null,
+      "external_ids": {},
+      "field": null,
+      "fields_of_study": [],
+      "id": "arxiv:2612.43007v1",
+      "identifiers": {
+        "arxiv_id": "2612.43007v1"
+      },
+      "influential_citation_count": null,
+      "institutions": [],
+      "latest_note_url": null,
+      "note_count": 0,
+      "open_access_pdf_url": null,
+      "pdf_url": "https://arxiv.org/pdf/2612.43007v1",
+      "project_url": "https://ziyang1106.github.io/TLK-Edit/",
+      "published_at": "2026-12-26",
+      "published_date": "2026-12-26",
+      "reading_advice": "save_for_later",
+      "reading_status": "backlog",
+      "recommendation_level": "B",
+      "score": 0.692,
+      "scores": {
+        "classic_value": 0.35,
+        "engineering_transferability": 0.6,
+        "recency": 0.78,
+        "source_quality": 0.78,
+        "total": 0.692,
+        "user_relevance": 0.75
+      },
+      "selected_for_s_level": false,
+      "source": "arxiv",
+      "source_group": "gpu_graphics",
+      "source_type": "recent_7d",
+      "source_url": "http://arxiv.org/abs/2612.43007v1",
+      "suggested_note_title": null,
+      "suggested_note_type": null,
+      "tags": [
+        "cs.CV"
+      ],
+      "title": "TLK-Edit: Efficient Ultra-Resolution Video Editing Beyond Training Resolution",
+      "title_zh": null,
+      "topics": [
+        "gpu_graphics"
+      ],
+      "url": "http://arxiv.org/abs/2612.43007v1",
+      "venue": null,
+      "why_recommended": "Ranked by recency signal across configured topics."
+    },
+    {
+      "abstract": "Diffusion and flow-based models generate 3D molecules by gradually denoising random initial structures over many steps, jointly refining atomic coordinates and chemical structure (atom types, bonds, and charges). Reducing the number of steps lowers sampling cost, but each step must then make a large update, and sample quality degrades when the model's predictions change sharply across noise levels. Consistency training mitigates this for continuous data by encouraging agreement between predictions at nearby noise levels, but it does not naturally extend to chemical structure, which changes through discrete jumps rather than along a continuous path. In this study, we introduce TangentMol, a teacher-free training objective that keeps predictions of both coordinates and chemical structure consistent across nearby noise levels. From the noisy molecule already used in standard training, a single Jacobian--vector product computes how each prediction changes along a shared coordinate--time direction. We use the coordinate tangent to form a regression target and the categorical tangents to form soft probability targets for atom, bond, and charge predictions. These terms are added to the standard denoising loss and leave the network architecture and sampler unchanged. Compared with the same-configuration VEDA-FS baseline, TangentMol reduces Fr\u00e9chet ChemNet Distance from 4.15 to 0.99 on QM9 (8 steps) and from 28.60 to 13.50 on GEOM-Drugs (16 steps), while raising 4-step QM9 connected validity from 53.3\\% to 79.3\\%. At 8 steps on GEOM-Drugs, TangentMol surpasses 16-step VEDA, FlowMol2, and FlowMol3 in connected validity, molecule stability, FCD, and strain energy. In pocket-conditioned generation on CrossDocked, it raises 3D validity from 45.3\\% to 62.8\\% at 10 steps over PocketVE. Code is available at https://github.com/peiningzhang/TangentMol.",
+      "authors": [
+        "Peining Zhang",
+        "Minghu Song",
+        "Jinbo Bi"
+      ],
+      "categories": [
+        "cs.LG"
+      ],
+      "citation_count": null,
+      "classic_status": null,
+      "code_url": "https://github.com/peiningzhang/TangentMol",
+      "deep_read_note_url": null,
+      "difficulty": null,
+      "enrichment_sources": [],
+      "existing_note_url": null,
+      "external_ids": {},
+      "field": null,
+      "fields_of_study": [],
+      "id": "arxiv:2612.43015v1",
+      "identifiers": {
+        "arxiv_id": "2612.43015v1"
+      },
+      "influential_citation_count": null,
+      "institutions": [],
+      "latest_note_url": null,
+      "note_count": 0,
+      "open_access_pdf_url": null,
+      "pdf_url": "https://arxiv.org/pdf/2612.43015v1",
+      "project_url": null,
+      "published_at": "2026-12-26",
+      "published_date": "2026-12-26",
+      "reading_advice": "save_for_later",
+      "reading_status": "backlog",
+      "recommendation_level": "B",
+      "score": 0.692,
+      "scores": {
+        "classic_value": 0.35,
+        "engineering_transferability": 0.6,
+        "recency": 0.78,
+        "source_quality": 0.78,
+        "total": 0.692,
+        "user_relevance": 0.75
+      },
+      "selected_for_s_level": false,
+      "source": "arxiv",
+      "source_group": "llm_agent",
+      "source_type": "recent_7d",
+      "source_url": "http://arxiv.org/abs/2612.43015v1",
+      "suggested_note_title": null,
+      "suggested_note_type": null,
+      "tags": [
+        "cs.LG"
+      ],
+      "title": "TangentMol: Local Tangent Consistency for Few-Step 3D Molecular Generation",
+      "title_zh": null,
+      "topics": [
+        "llm_agent"
+      ],
+      "url": "http://arxiv.org/abs/2612.43015v1",
+      "venue": null,
+      "why_recommended": "Ranked by recency signal across configured topics."
+    },
+    {
       "abstract": "Occam's razor is the principle that, all else being equal, simpler explanations should be preferred over more complex ones. This principle is thought to guide human decision-making, but the nature of this guidance is not known. Here we used preregistered behavioral experiments to show that people tend to prefer the simpler of two alternative explanations for uncertain data. These preferences align quantitatively with predictions of formal theories of model selection that penalize excessive flexibility. These penalties emerge when considering not just the best explanation but the integral over all possible, relevant explanations. We further show that these simplicity preferences persist in humans, but not in certain artificial neural networks, even when they are maladaptive. Our results imply that principled notions of statistical model selection, including integrating over possible, latent causes to avoid overfitting to noisy data, may play a central role in human decision-making.",
       "authors": [
         "Piasini, E.",
@@ -52644,5 +53058,5 @@
     }
   ],
   "public_json_version": "0.4",
-  "updated_at": "2026-12-28T02:03:38+00:00"
+  "updated_at": "2026-12-29T04:11:38+00:00"
 }

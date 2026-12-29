@@ -609,6 +609,12 @@ arxiv:2612.41435v1,backlog,medium,,2026-12-26T02:12:05+00:00,"Ramulus: A Multi-A
 arxiv:2612.41437v1,backlog,medium,,2026-12-26T02:12:05+00:00,RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents,llm_agent,B
 arxiv:2612.41456v1,backlog,medium,,2026-12-26T02:12:05+00:00,One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction,gpu_graphics,B
 arxiv:2612.41457v1,backlog,medium,,2026-12-26T02:12:05+00:00,Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions,gpu_graphics,B
+arxiv:2612.42243v1,backlog,medium,,2026-12-29T04:11:38+00:00,ResiSpec-CIM: Co-Designing SRAM Compute-in-Memory and 3D Near-Memory Processing for Speculative Inference of Hybrid Linear-Attention and Fine-Grained MoE LLMs,architecture,A
+arxiv:2612.42543v1,backlog,medium,,2026-12-29T04:11:38+00:00,FudeScript: A Drawing Language for AI Agents with Programmable and Shareable Brushes,cognition_social,B
+arxiv:2612.42936v1,backlog,medium,,2026-12-29T04:11:38+00:00,RenderSync: Streaming FLAME-to-Gaussian Avatars with Renderer-Guided Audio-Driven Motion,gpu_graphics,A
+arxiv:2612.42961v1,backlog,medium,,2026-12-29T04:11:38+00:00,CORVA: Contract-Orchestrated Visual Agents for Machine Learning Engineering,llm_agent,B
+arxiv:2612.43007v1,backlog,medium,,2026-12-29T04:11:38+00:00,TLK-Edit: Efficient Ultra-Resolution Video Editing Beyond Training Resolution,gpu_graphics,B
+arxiv:2612.43015v1,backlog,medium,,2026-12-29T04:11:38+00:00,TangentMol: Local Tangent Consistency for Few-Step 3D Molecular Generation,llm_agent,B
 biorxiv:10.1101/2023.01.10.523479,backlog,medium,,2026-09-28T00:33:07+00:00,How Occam's razor guides human decision-making,cognition_social,B
 biorxiv:10.1101/2023.10.14.562359,backlog,medium,,2026-12-03T21:27:24+00:00,Enhanced KNa1.1 Channel Underlies Cortical Hyperexcitability and Seizure Susceptibility after Traumatic Brain Injury,cognition_social,B
 biorxiv:10.1101/2024.03.07.583890,backlog,medium,,2026-10-19T00:08:58+00:00,Computation or Weight Adaptation? Rethinking the Role of Plasticity in Learning,cognition_social,B
