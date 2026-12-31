@@ -621,6 +621,12 @@ arxiv:2612.45906v1,backlog,medium,,2026-12-30T02:35:50+00:00,HistBound: Checking
 arxiv:2612.45908v1,backlog,medium,,2026-12-30T02:35:50+00:00,ReKey: Benchmarking and Learning Agentic Keyframe Reflection for Video Generation,gpu_graphics,A
 arxiv:2612.45942v1,backlog,medium,,2026-12-30T02:35:50+00:00,Why Do LLM Guardrails Overturn Correct Decisions? Diagnosing and Repairing Late-Layer Errors,llm_agent,A
 arxiv:2612.45946v1,backlog,medium,,2026-12-30T02:35:50+00:00,EmbleMR: Gaze-Gesture Multimodal Interaction with Real-World Objects in Mixed Reality,cognition_social,B
+arxiv:2612.47438v1,backlog,medium,,2026-12-31T02:27:25+00:00,SignoffBench: What Do LLM Agents Say When They Ask for Approval?,cognition_social,B
+arxiv:2612.47693v1,backlog,medium,,2026-12-31T02:27:25+00:00,ByteHand: How Many Bytes Do We Need for 2D Hand Pose Estimation?,gpu_graphics,A
+arxiv:2612.47694v1,backlog,medium,,2026-12-31T02:27:25+00:00,Impossible Requests: Eliciting Library Hallucinations in Python Code,llm_agent,A
+arxiv:2612.47705v1,backlog,medium,,2026-12-31T02:27:25+00:00,Toward Reliable RAN and Unthrottled LLM Serving for AI-and-RAN,architecture,A
+arxiv:2612.47715v1,backlog,medium,,2026-12-31T02:27:25+00:00,"Quantisation Preserves Accuracy, Not Resistance to Pressure: A Four-Check Audit of Quantised Language Models",llm_agent,A
+arxiv:2612.47729v1,backlog,medium,,2026-12-31T02:27:25+00:00,Patronus: Lighting as Geometric Supervision for 3D Gaussian Splatting,gpu_graphics,A
 biorxiv:10.1101/2023.01.10.523479,backlog,medium,,2026-09-28T00:33:07+00:00,How Occam's razor guides human decision-making,cognition_social,B
 biorxiv:10.1101/2023.10.14.562359,backlog,medium,,2026-12-03T21:27:24+00:00,Enhanced KNa1.1 Channel Underlies Cortical Hyperexcitability and Seizure Susceptibility after Traumatic Brain Injury,cognition_social,B
 biorxiv:10.1101/2024.03.07.583890,backlog,medium,,2026-10-19T00:08:58+00:00,Computation or Weight Adaptation? Rethinking the Role of Plasticity in Learning,cognition_social,B

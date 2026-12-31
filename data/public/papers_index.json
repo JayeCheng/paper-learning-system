@@ -42858,6 +42858,402 @@
       "why_recommended": "Ranked by recency signal across configured topics."
     },
     {
+      "abstract": "Before consequential steps, many LLM agents ask for user approval by showing the pending action alongside a short summary. Does this summary tell the user when to stop? An audit of 19 deployed products shows that approval fields ask what an action does or why it is needed, never for problems encountered. We introduce SignoffBench, 240 paired scenarios with identical tasks, tool traces, and pending actions, differing in one tool output that decides whether to halt or approve. Across nine models, frontier models usually pause to alert the user, whereas small models request approval in 45% of cases that should be stopped and omit the decisive fact in 44% of those requests. With the action fixed, small models most often omit what it rests on, like skipped checks or prior mistakes (44% vs. 68% for effects), yet list 88% of omitted facts when asked openly. Asking for effects, fit, and grounds improves summaries without adding false alarms. When models choose their next step, however, it nudges them to request approval instead of stopping, leaving overall safety unchanged.",
+      "authors": [
+        "Ziang Ni",
+        "Peng Zou"
+      ],
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.HC",
+        "cs.SE"
+      ],
+      "citation_count": null,
+      "classic_status": null,
+      "code_url": null,
+      "deep_read_note_url": null,
+      "difficulty": null,
+      "enrichment_sources": [],
+      "existing_note_url": null,
+      "external_ids": {},
+      "field": null,
+      "fields_of_study": [],
+      "id": "arxiv:2612.47438v1",
+      "identifiers": {
+        "arxiv_id": "2612.47438v1"
+      },
+      "influential_citation_count": null,
+      "institutions": [],
+      "latest_note_url": null,
+      "note_count": 0,
+      "open_access_pdf_url": null,
+      "pdf_url": "https://arxiv.org/pdf/2612.47438v1",
+      "project_url": null,
+      "published_at": "2026-12-29",
+      "published_date": "2026-12-29",
+      "reading_advice": "save_for_later",
+      "reading_status": "backlog",
+      "recommendation_level": "B",
+      "score": 0.732,
+      "scores": {
+        "classic_value": 0.35,
+        "engineering_transferability": 0.8,
+        "recency": 0.78,
+        "source_quality": 0.78,
+        "total": 0.732,
+        "user_relevance": 0.75
+      },
+      "selected_for_s_level": false,
+      "source": "arxiv",
+      "source_group": "cognition_social",
+      "source_type": "recent_24h",
+      "source_url": "http://arxiv.org/abs/2612.47438v1",
+      "suggested_note_title": null,
+      "suggested_note_type": null,
+      "tags": [
+        "cs.CL",
+        "cs.AI",
+        "cs.HC",
+        "cs.SE"
+      ],
+      "title": "SignoffBench: What Do LLM Agents Say When They Ask for Approval?",
+      "title_zh": null,
+      "topics": [
+        "llm_agent",
+        "cognition"
+      ],
+      "url": "http://arxiv.org/abs/2612.47438v1",
+      "venue": null,
+      "why_recommended": "Ranked by engineering transferability signal across configured topics."
+    },
+    {
+      "abstract": "Hand pose estimation enables users to interact with wearable devices such as smart glasses through gestures. As more vision tasks run locally on these devices, the storage available to each task becomes limited. While compact networks reduce the number of learned parameters, the space required to decode the weights and compute a prediction can itself account for a substantial fraction of a small model. We propose ByteHand, a method for 2D hand pose estimation from a single 64 X 64 RGB hand image. ByteHand predicts 21 joint locations under a shared storage budget for code and weights. To represent many hand orientations with few parameters, we reuse each appearance filter across rotations and reflections through circular correlation. We then score fingers individually and refine joint locations in local bone coordinates. On FreiHAND, PCK@0.1 measures the percentage of joints localized within 10% of the crop width. ByteHand scores 33.07% in 1,017 bytes and 55.44% in 16,374 bytes.",
+      "authors": [
+        "Daniel Sungho Jung",
+        "Kyoung Mu Lee"
+      ],
+      "categories": [
+        "cs.CV"
+      ],
+      "citation_count": null,
+      "classic_status": null,
+      "code_url": null,
+      "deep_read_note_url": null,
+      "difficulty": null,
+      "enrichment_sources": [],
+      "existing_note_url": null,
+      "external_ids": {},
+      "field": null,
+      "fields_of_study": [],
+      "id": "arxiv:2612.47693v1",
+      "identifiers": {
+        "arxiv_id": "2612.47693v1"
+      },
+      "influential_citation_count": null,
+      "institutions": [],
+      "latest_note_url": null,
+      "note_count": 0,
+      "open_access_pdf_url": null,
+      "pdf_url": "https://arxiv.org/pdf/2612.47693v1",
+      "project_url": "https://bytehand-release.github.io/",
+      "published_at": "2026-12-30",
+      "published_date": "2026-12-30",
+      "reading_advice": "quick_read",
+      "reading_status": "backlog",
+      "recommendation_level": "A",
+      "score": 0.747,
+      "scores": {
+        "classic_value": 0.35,
+        "engineering_transferability": 0.6,
+        "recency": 1.0,
+        "source_quality": 0.78,
+        "total": 0.747,
+        "user_relevance": 0.75
+      },
+      "selected_for_s_level": false,
+      "source": "arxiv",
+      "source_group": "gpu_graphics",
+      "source_type": "recent_24h",
+      "source_url": "http://arxiv.org/abs/2612.47693v1",
+      "suggested_note_title": null,
+      "suggested_note_type": null,
+      "tags": [
+        "cs.CV"
+      ],
+      "title": "ByteHand: How Many Bytes Do We Need for 2D Hand Pose Estimation?",
+      "title_zh": null,
+      "topics": [
+        "gpu_graphics"
+      ],
+      "url": "http://arxiv.org/abs/2612.47693v1",
+      "venue": null,
+      "why_recommended": "Ranked by recency signal across configured topics."
+    },
+    {
+      "abstract": "Hallucinations remain an unsolved problem in code generation. Studying them is difficult because repeated runs of the same prompt do not produce hallucinations consistently. To address this, we explore methods for finding recurring real-world scenarios that lack real or practical solutions, making them impossible for an LLM to solve. We use three methods that vary the LLM's input and observe whether this increases the hallucination rate. In current code benchmarks, state-of-the-art models hallucinate 3.2\\% of the time. Using our strategies, we can triple this rate, even in larger models. Analysis shows that while not all of our examples are truly impossible, enough are to frequently elicit hallucinations. Our methods and resources will enable new, systematic investigations of hallucinations related to library use in code, which could in turn lead to solving the problem. Our code and dataset are available: https://github.com/SAIPLL/Impossible-Requests.",
+      "authors": [
+        "Clarissa Miranda-Pena",
+        "Andrew Reeson",
+        "C\u00e9cile Paris",
+        "Josiah Poon",
+        "Jonathan K. Kummerfeld"
+      ],
+      "categories": [
+        "cs.CL",
+        "cs.SE"
+      ],
+      "citation_count": null,
+      "classic_status": null,
+      "code_url": "https://github.com/SAIPLL/Impossible-Requests",
+      "deep_read_note_url": null,
+      "difficulty": null,
+      "enrichment_sources": [],
+      "existing_note_url": null,
+      "external_ids": {},
+      "field": null,
+      "fields_of_study": [],
+      "id": "arxiv:2612.47694v1",
+      "identifiers": {
+        "arxiv_id": "2612.47694v1"
+      },
+      "influential_citation_count": null,
+      "institutions": [],
+      "latest_note_url": null,
+      "note_count": 0,
+      "open_access_pdf_url": null,
+      "pdf_url": "https://arxiv.org/pdf/2612.47694v1",
+      "project_url": null,
+      "published_at": "2026-12-30",
+      "published_date": "2026-12-30",
+      "reading_advice": "quick_read",
+      "reading_status": "backlog",
+      "recommendation_level": "A",
+      "score": 0.817,
+      "scores": {
+        "classic_value": 0.35,
+        "engineering_transferability": 0.9500000000000001,
+        "recency": 1.0,
+        "source_quality": 0.78,
+        "total": 0.817,
+        "user_relevance": 0.75
+      },
+      "selected_for_s_level": false,
+      "source": "arxiv",
+      "source_group": "llm_agent",
+      "source_type": "recent_24h",
+      "source_url": "http://arxiv.org/abs/2612.47694v1",
+      "suggested_note_title": null,
+      "suggested_note_type": null,
+      "tags": [
+        "cs.CL",
+        "cs.SE"
+      ],
+      "title": "Impossible Requests: Eliciting Library Hallucinations in Python Code",
+      "title_zh": null,
+      "topics": [
+        "llm_agent"
+      ],
+      "url": "http://arxiv.org/abs/2612.47694v1",
+      "venue": null,
+      "why_recommended": "Ranked by recency signal across configured topics."
+    },
+    {
+      "abstract": "AI-and-RAN shares a GPU between radio access network (RAN) physical-layer (PHY) processing and large language model (LLM) serving in the mobile networks. To be practical, it must provide both 1) PHY reliability, meeting the 1 ms slot deadline in 99.999% of all slots, and 2) high LLM throughput. State-of-the-art (SOTA) frameworks pursue both goals by adjusting the streaming multiprocessor (SM) quotas for the PHY and LLM as PHY load varies. However, we show that they achieve neither: the PHY misses its deadline in 5.4-37.9% of slots, and the LLM reaches only 0-68% of its ideal throughput. We identify two root causes. First, quota switching overrun: quota switching takes milliseconds to seconds, which spans up to thousands of slots. Second, protective throttling: the frameworks cannot size the proper quotas for co-execution of PHY and LLM, so they leave either spare GPU capacity idle or pause the LLM to guarantee the PHY. We propose Glare, a new AI-and-RAN framework that solves both. Glare decouples GPU memory from pre-created SM contexts and reshapes LLM execution into sub-slot units so that every quota switching finishes before the next slot begins without any reload. Glare also builds on our finding that the right SM quota absorbs the slowdown that the LLM causes to the PHY and fits per-slot quotas, which removes both the idle SMs and the LLM pauses. With NVIDIA Aerial on real-world workloads, Glare achieves 99.999% PHY reliability, reducing the deadline violations by more than three orders of magnitude, and improves LLM throughput by up to 3.85$\\times$ over SOTAs.",
+      "authors": [
+        "Hwiju Cho",
+        "Younghun Go",
+        "Joonhyuk Kang",
+        "Chuck Yoo",
+        "Gyeongsik Yang"
+      ],
+      "categories": [
+        "cs.DC",
+        "cs.NI"
+      ],
+      "citation_count": null,
+      "classic_status": null,
+      "code_url": null,
+      "deep_read_note_url": null,
+      "difficulty": null,
+      "enrichment_sources": [],
+      "existing_note_url": null,
+      "external_ids": {},
+      "field": null,
+      "fields_of_study": [],
+      "id": "arxiv:2612.47705v1",
+      "identifiers": {
+        "arxiv_id": "2612.47705v1"
+      },
+      "influential_citation_count": null,
+      "institutions": [],
+      "latest_note_url": null,
+      "note_count": 0,
+      "open_access_pdf_url": null,
+      "pdf_url": "https://arxiv.org/pdf/2612.47705v1",
+      "project_url": null,
+      "published_at": "2026-12-30",
+      "published_date": "2026-12-30",
+      "reading_advice": "quick_read",
+      "reading_status": "backlog",
+      "recommendation_level": "A",
+      "score": 0.787,
+      "scores": {
+        "classic_value": 0.35,
+        "engineering_transferability": 0.8,
+        "recency": 1.0,
+        "source_quality": 0.78,
+        "total": 0.787,
+        "user_relevance": 0.75
+      },
+      "selected_for_s_level": false,
+      "source": "arxiv",
+      "source_group": "architecture",
+      "source_type": "recent_24h",
+      "source_url": "http://arxiv.org/abs/2612.47705v1",
+      "suggested_note_title": null,
+      "suggested_note_type": null,
+      "tags": [
+        "cs.DC",
+        "cs.NI"
+      ],
+      "title": "Toward Reliable RAN and Unthrottled LLM Serving for AI-and-RAN",
+      "title_zh": null,
+      "topics": [
+        "architecture"
+      ],
+      "url": "http://arxiv.org/abs/2612.47705v1",
+      "venue": null,
+      "why_recommended": "Ranked by recency signal across configured topics."
+    },
+    {
+      "abstract": "Industries often prefer quantised models to the full-precision ones in production due to their hardware, energy and latency costs. They also maintain the original performance of the model, which is traditionally measured with accuracy. In this work, we challenge this assumption with a four-check audit of how quantised variants behave under pressure, which is especially important for deployment in safety-critical areas. Across 61 quantised files of seven open-weight Llama and Qwen models (1B to 32B), many files give in to a user's wrong suggestion more or less often than their full-precision model. Accuracy hides this behaviour, because answers flip in both directions and cancel out: for 4-bit files, accuracy changes by 0.6 points in the median, the share of wrong answers under pressure by 4.0. The change is not explained by lost confidence, is specific to the user's suggestion, and shows up again when the user keeps pushing over several turns. The effect is smaller in the 32B model, although the 32B model itself, unlike the 3B-8B models, often gives in on moral questions (MoralChoice). For most GGUF files we tested, the change is no larger than what random weight errors of the same size produce. Nothing breaks inside the compressed files: they still encode that the suggestion is wrong, while the weights of a few layers make the reaction to it stronger or weaker and intact heads pass it on. This is why neither an accuracy test nor a weight-error number can catch these changes, and why we argue for a behavioural audit before deployment. Additionally, we show that provenance matters: official quantised releases are not always the best choice.",
+      "authors": [
+        "Janhavi Khindkar",
+        "Maria Lomaeva"
+      ],
+      "categories": [
+        "cs.CL",
+        "cs.SE"
+      ],
+      "citation_count": null,
+      "classic_status": null,
+      "code_url": "https://github.com/Jank14/DeployableAI",
+      "deep_read_note_url": null,
+      "difficulty": null,
+      "enrichment_sources": [],
+      "existing_note_url": null,
+      "external_ids": {},
+      "field": null,
+      "fields_of_study": [],
+      "id": "arxiv:2612.47715v1",
+      "identifiers": {
+        "arxiv_id": "2612.47715v1"
+      },
+      "influential_citation_count": null,
+      "institutions": [],
+      "latest_note_url": null,
+      "note_count": 0,
+      "open_access_pdf_url": null,
+      "pdf_url": "https://arxiv.org/pdf/2612.47715v1",
+      "project_url": null,
+      "published_at": "2026-12-30",
+      "published_date": "2026-12-30",
+      "reading_advice": "quick_read",
+      "reading_status": "backlog",
+      "recommendation_level": "A",
+      "score": 0.817,
+      "scores": {
+        "classic_value": 0.35,
+        "engineering_transferability": 0.9500000000000001,
+        "recency": 1.0,
+        "source_quality": 0.78,
+        "total": 0.817,
+        "user_relevance": 0.75
+      },
+      "selected_for_s_level": false,
+      "source": "arxiv",
+      "source_group": "llm_agent",
+      "source_type": "recent_24h",
+      "source_url": "http://arxiv.org/abs/2612.47715v1",
+      "suggested_note_title": null,
+      "suggested_note_type": null,
+      "tags": [
+        "cs.CL",
+        "cs.SE"
+      ],
+      "title": "Quantisation Preserves Accuracy, Not Resistance to Pressure: A Four-Check Audit of Quantised Language Models",
+      "title_zh": null,
+      "topics": [
+        "llm_agent"
+      ],
+      "url": "http://arxiv.org/abs/2612.47715v1",
+      "venue": null,
+      "why_recommended": "Ranked by recency signal across configured topics."
+    },
+    {
+      "abstract": "While substantial work targets unreliable geometry in 3D Gaussian Splatting (3DGS), lighting is rarely used as geometric supervision. This paper proposes supervision from shadows, based on a simple fact: where there is no shadow, nothing stands between the surface and the light. We turn this into Patronus, a shadow-consistency loss that suppresses Gaussians blocking the light from lit pixels. The required shadow maps and light positions are predicted from the input images alone by a lightweight network trained only on simulated houses, and the loss plugs into existing 3DGS optimization pipelines without modification. With 20 training views on three simulated and three real indoor benchmarks, the loss removes half of the floater mass of 3DGS on average and lowers its depth error by 21%, at unchanged PSNR. Added to existing methods, including a dedicated floater-removal method, it removes a further 35% of their floaters on average. These results show that geometric constraints can come from unexpected physical side channels, and invite broader use of physically grounded cues in 3D computer vision. Code is at https://github.com/liuyifan22/shadow.",
+      "authors": [
+        "Yifan Liu"
+      ],
+      "categories": [
+        "cs.CV"
+      ],
+      "citation_count": null,
+      "classic_status": null,
+      "code_url": "https://github.com/liuyifan22/shadow",
+      "deep_read_note_url": null,
+      "difficulty": null,
+      "enrichment_sources": [],
+      "existing_note_url": null,
+      "external_ids": {},
+      "field": null,
+      "fields_of_study": [],
+      "id": "arxiv:2612.47729v1",
+      "identifiers": {
+        "arxiv_id": "2612.47729v1"
+      },
+      "influential_citation_count": null,
+      "institutions": [],
+      "latest_note_url": null,
+      "note_count": 0,
+      "open_access_pdf_url": null,
+      "pdf_url": "https://arxiv.org/pdf/2612.47729v1",
+      "project_url": null,
+      "published_at": "2026-12-30",
+      "published_date": "2026-12-30",
+      "reading_advice": "quick_read",
+      "reading_status": "backlog",
+      "recommendation_level": "A",
+      "score": 0.747,
+      "scores": {
+        "classic_value": 0.35,
+        "engineering_transferability": 0.6,
+        "recency": 1.0,
+        "source_quality": 0.78,
+        "total": 0.747,
+        "user_relevance": 0.75
+      },
+      "selected_for_s_level": false,
+      "source": "arxiv",
+      "source_group": "gpu_graphics",
+      "source_type": "recent_24h",
+      "source_url": "http://arxiv.org/abs/2612.47729v1",
+      "suggested_note_title": null,
+      "suggested_note_type": null,
+      "tags": [
+        "cs.CV"
+      ],
+      "title": "Patronus: Lighting as Geometric Supervision for 3D Gaussian Splatting",
+      "title_zh": null,
+      "topics": [
+        "gpu_graphics"
+      ],
+      "url": "http://arxiv.org/abs/2612.47729v1",
+      "venue": null,
+      "why_recommended": "Ranked by recency signal across configured topics."
+    },
+    {
       "abstract": "Occam's razor is the principle that, all else being equal, simpler explanations should be preferred over more complex ones. This principle is thought to guide human decision-making, but the nature of this guidance is not known. Here we used preregistered behavioral experiments to show that people tend to prefer the simpler of two alternative explanations for uncertain data. These preferences align quantitatively with predictions of formal theories of model selection that penalize excessive flexibility. These penalties emerge when considering not just the best explanation but the integral over all possible, relevant explanations. We further show that these simplicity preferences persist in humans, but not in certain artificial neural networks, even when they are maladaptive. Our results imply that principled notions of statistical model selection, including integrating over possible, latent causes to avoid overfitting to noisy data, may play a central role in human decision-making.",
       "authors": [
         "Piasini, E.",
@@ -53472,5 +53868,5 @@
     }
   ],
   "public_json_version": "0.4",
-  "updated_at": "2026-12-30T02:35:50+00:00"
+  "updated_at": "2026-12-31T02:27:25+00:00"
 }

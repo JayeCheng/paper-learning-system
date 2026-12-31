@@ -5577,6 +5577,54 @@
     {
       "confidence": 0.5,
       "relation": "related_to",
+      "source": "arxiv:2612.47438v1",
+      "target": "llm_agent"
+    },
+    {
+      "confidence": 0.5,
+      "relation": "related_to",
+      "source": "arxiv:2612.47438v1",
+      "target": "cognition"
+    },
+    {
+      "confidence": 0.5,
+      "relation": "related_to",
+      "source": "arxiv:2612.47438v1",
+      "target": "cognition_social"
+    },
+    {
+      "confidence": 0.5,
+      "relation": "related_to",
+      "source": "arxiv:2612.47693v1",
+      "target": "gpu_graphics"
+    },
+    {
+      "confidence": 0.5,
+      "relation": "related_to",
+      "source": "arxiv:2612.47694v1",
+      "target": "llm_agent"
+    },
+    {
+      "confidence": 0.5,
+      "relation": "related_to",
+      "source": "arxiv:2612.47705v1",
+      "target": "architecture"
+    },
+    {
+      "confidence": 0.5,
+      "relation": "related_to",
+      "source": "arxiv:2612.47715v1",
+      "target": "llm_agent"
+    },
+    {
+      "confidence": 0.5,
+      "relation": "related_to",
+      "source": "arxiv:2612.47729v1",
+      "target": "gpu_graphics"
+    },
+    {
+      "confidence": 0.5,
+      "relation": "related_to",
       "source": "biorxiv:10.1101/2023.01.10.523479",
       "target": "cognition"
     },
@@ -12407,6 +12455,55 @@
       "type": "paper"
     },
     {
+      "id": "arxiv:2612.47438v1",
+      "label": "SignoffBench: What Do LLM Agents Say When They Ask for Approval?",
+      "topics": [
+        "llm_agent",
+        "cognition"
+      ],
+      "type": "paper"
+    },
+    {
+      "id": "arxiv:2612.47693v1",
+      "label": "ByteHand: How Many Bytes Do We Need for 2D Hand Pose Estimation?",
+      "topics": [
+        "gpu_graphics"
+      ],
+      "type": "paper"
+    },
+    {
+      "id": "arxiv:2612.47694v1",
+      "label": "Impossible Requests: Eliciting Library Hallucinations in Python Code",
+      "topics": [
+        "llm_agent"
+      ],
+      "type": "paper"
+    },
+    {
+      "id": "arxiv:2612.47705v1",
+      "label": "Toward Reliable RAN and Unthrottled LLM Serving for AI-and-RAN",
+      "topics": [
+        "architecture"
+      ],
+      "type": "paper"
+    },
+    {
+      "id": "arxiv:2612.47715v1",
+      "label": "Quantisation Preserves Accuracy, Not Resistance to Pressure: A Four-Check Audit of Quantised Language Models",
+      "topics": [
+        "llm_agent"
+      ],
+      "type": "paper"
+    },
+    {
+      "id": "arxiv:2612.47729v1",
+      "label": "Patronus: Lighting as Geometric Supervision for 3D Gaussian Splatting",
+      "topics": [
+        "gpu_graphics"
+      ],
+      "type": "paper"
+    },
+    {
       "id": "biorxiv:10.1101/2023.01.10.523479",
       "label": "How Occam's razor guides human decision-making",
       "topics": [
@@ -13592,5 +13689,5 @@
     }
   ],
   "public_json_version": "0.4",
-  "updated_at": "2026-12-30T02:35:50+00:00"
+  "updated_at": "2026-12-31T02:27:25+00:00"
 }
