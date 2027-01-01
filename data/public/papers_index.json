@@ -43254,6 +43254,432 @@
       "why_recommended": "Ranked by recency signal across configured topics."
     },
     {
+      "abstract": "AI agents built on large language models (LLMs) stop to ask clarifying questions when a request is underspecified. Often the question is a multiple-choice menu. The agent writes the options itself, usually puts its favourite first, and may mark it as recommended. So is the agent asking or confirming? We study the answers to 21,289 such questions that agents put to more than 3,000 people in two public logs, SWE-chat and Agent Arena. Developers working with coding agents take the agent's first option in 59% of the questions. They answer something else in 31% and leave 10% open. For general users, the three shares are 33%, 46% and 21%. We then give a sample of the same questions to LLM-based user simulators. People often leave the menu: they type their own answer or give none. Developers do so in 17% of the sampled questions and general users in 34%. Three Claude models acting as the user do so in at most 4%, even when told how often people do. This accounts for most of their surplus of first options. Once on the menu, Claude Opus 5.6 takes the first option about as often as people. The assistant bias of simulated users looks like siding with the agent, but it is mostly a user who never walks away. Asked for probabilities instead of an answer, Opus predicts which option a person will take better than fixed answer rates do. When an agent asks several questions at once, people mostly leave or keep the menu for all of them. A user simulator should therefore decide about the menu first, mostly once for all questions asked together, and only then choose options. The probabilities also rank an agent's interruptions by how likely a different answer is. Skipping the lowest-ranked quarter keeps 91% (developers) and 85% (general users) of those with a different answer. Evaluations with simulated users should report two baselines that need no model: the first-option rule and fixed answer rates.",
+      "authors": [
+        "Zihan Chen",
+        "Di Zhu",
+        "Zixuan Li",
+        "Lei Nico Zheng"
+      ],
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.HC",
+        "cs.SE"
+      ],
+      "citation_count": null,
+      "classic_status": null,
+      "code_url": "https://github.com/ZihanChen1995/asking-or-confirming",
+      "deep_read_note_url": null,
+      "difficulty": null,
+      "enrichment_sources": [],
+      "existing_note_url": null,
+      "external_ids": {},
+      "field": null,
+      "fields_of_study": [],
+      "id": "arxiv:2612.49042v1",
+      "identifiers": {
+        "arxiv_id": "2612.49042v1"
+      },
+      "influential_citation_count": null,
+      "institutions": [],
+      "latest_note_url": null,
+      "note_count": 0,
+      "open_access_pdf_url": null,
+      "pdf_url": "https://arxiv.org/pdf/2612.49042v1",
+      "project_url": null,
+      "published_at": "2026-12-30",
+      "published_date": "2026-12-30",
+      "reading_advice": "quick_read",
+      "reading_status": "backlog",
+      "recommendation_level": "A",
+      "score": 0.762,
+      "scores": {
+        "classic_value": 0.35,
+        "engineering_transferability": 0.9500000000000001,
+        "recency": 0.78,
+        "source_quality": 0.78,
+        "total": 0.762,
+        "user_relevance": 0.75
+      },
+      "selected_for_s_level": false,
+      "source": "arxiv",
+      "source_group": "cognition_social",
+      "source_type": "recent_7d",
+      "source_url": "http://arxiv.org/abs/2612.49042v1",
+      "suggested_note_title": null,
+      "suggested_note_type": null,
+      "tags": [
+        "cs.CL",
+        "cs.AI",
+        "cs.HC",
+        "cs.SE"
+      ],
+      "title": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
+      "title_zh": null,
+      "topics": [
+        "llm_agent",
+        "cognition"
+      ],
+      "url": "http://arxiv.org/abs/2612.49042v1",
+      "venue": null,
+      "why_recommended": "Ranked by engineering transferability signal across configured topics."
+    },
+    {
+      "abstract": "Online novel view synthesis (NVS) renders a scene from a synthetic viewpoint using only the frames observed so far. When a camera operates continuously (e.g., AR/VR headsets or mobile robots) this context can grow long. Each new frame may reveal surfaces that were previously occluded. Most methods often struggle to efficiently incorporate this new information. They either sacrifice detail by packing new observations into a fixed-size world state, or sacrifice runtime performance by growing the state. Each target view only needs a tiny portion of the context to render properly. We present ScoutNVS, a near-real-time streaming novel-view synthesis model, to exploit this property. A low-resolution streaming \"scout\" processes every frame, and its attention pattern is used to select the regions of stored frames from which a high-resolution model renders the target view. With a fixed number of selected regions, the cost of high-resolution rendering does not grow with the context length. Experiments show that ScoutNVS keeps improving as the context grows and recovers content observed hundreds of frames ago, while rendering in near real time (25-30 FPS, $512^2$). These results suggest that long context helps view synthesis, if the model knows where to look.",
+      "authors": [
+        "Youngrae Kim",
+        "Srinivas Kaza",
+        "Stephen Lombardi",
+        "Tiancheng Sun",
+        "Kathryn Heal",
+        "C. -C. Jay Kuo",
+        "Peter Anthony Beerel",
+        "Xuan Luo"
+      ],
+      "categories": [
+        "cs.CV",
+        "cs.GR",
+        "cs.LG"
+      ],
+      "citation_count": null,
+      "classic_status": null,
+      "code_url": null,
+      "deep_read_note_url": null,
+      "difficulty": null,
+      "enrichment_sources": [],
+      "existing_note_url": null,
+      "external_ids": {},
+      "field": null,
+      "fields_of_study": [],
+      "id": "arxiv:2612.49472v1",
+      "identifiers": {
+        "arxiv_id": "2612.49472v1"
+      },
+      "influential_citation_count": null,
+      "institutions": [],
+      "latest_note_url": null,
+      "note_count": 0,
+      "open_access_pdf_url": null,
+      "pdf_url": "https://arxiv.org/pdf/2612.49472v1",
+      "project_url": "https://scoutnvs.github.io/",
+      "published_at": "2026-12-30",
+      "published_date": "2026-12-30",
+      "reading_advice": "quick_read",
+      "reading_status": "backlog",
+      "recommendation_level": "A",
+      "score": 0.762,
+      "scores": {
+        "classic_value": 0.35,
+        "engineering_transferability": 0.9500000000000001,
+        "recency": 0.78,
+        "source_quality": 0.78,
+        "total": 0.762,
+        "user_relevance": 0.75
+      },
+      "selected_for_s_level": false,
+      "source": "arxiv",
+      "source_group": "gpu_graphics",
+      "source_type": "recent_24h",
+      "source_url": "http://arxiv.org/abs/2612.49472v1",
+      "suggested_note_title": null,
+      "suggested_note_type": null,
+      "tags": [
+        "cs.CV",
+        "cs.GR",
+        "cs.LG"
+      ],
+      "title": "ScoutNVS: Learning Where to Look for Long-Context Real-Time View Synthesis",
+      "title_zh": null,
+      "topics": [
+        "gpu_graphics",
+        "llm_agent"
+      ],
+      "url": "http://arxiv.org/abs/2612.49472v1",
+      "venue": null,
+      "why_recommended": "Ranked by engineering transferability signal across configured topics."
+    },
+    {
+      "abstract": "Implicit neural representations (INRs) are becoming an effective way of compactly representing large-scale scientific volume data. However, scientific analysis and visualization often ask where values or features of interest occur, yet point-wise INRs cannot summarize a region directly, requiring the reconstruction of the whole scientific data to identify the regions worth examining and incurring substantial computational overhead. To address this limitation, we introduce a distribution modeling framework, DistribINR, that enables an INR to query both point-wise values and value distributions of spatial blocks from arbitrary regions by demanding. The spatial region distribution prediction not only provides a statistics summary about a spatial region but also guides efficient data queries and feature search, which substantially reduces the number of inference queries for regions of interest. We characterize the challenges and properties of regional distribution modeling and demonstrate the usability of our approach through a range of use cases including value range query (1560.9x), adaptive volume reconstruction (20x), temporal adaptive refinement (4.3x), distribution-based feature tracking (207x) and reconstruction uncertainty estimation. Finally, we show the generalization of this technique to different INR architectures.",
+      "authors": [
+        "Zhimin Li",
+        "Timbwaoga A. J. Ouermi",
+        "Alper Sahistan",
+        "Tushar M. Athawale",
+        "David R. Pugmire",
+        "Kenneth Moreland",
+        "Joshua A. Levine"
+      ],
+      "categories": [
+        "cs.CV",
+        "cs.GR",
+        "cs.LG"
+      ],
+      "citation_count": null,
+      "classic_status": null,
+      "code_url": null,
+      "deep_read_note_url": null,
+      "difficulty": null,
+      "enrichment_sources": [],
+      "existing_note_url": null,
+      "external_ids": {},
+      "field": null,
+      "fields_of_study": [],
+      "id": "arxiv:2612.49473v1",
+      "identifiers": {
+        "arxiv_id": "2612.49473v1"
+      },
+      "influential_citation_count": null,
+      "institutions": [],
+      "latest_note_url": null,
+      "note_count": 0,
+      "open_access_pdf_url": null,
+      "pdf_url": "https://arxiv.org/pdf/2612.49473v1",
+      "project_url": null,
+      "published_at": "2026-12-30",
+      "published_date": "2026-12-30",
+      "reading_advice": "save_for_later",
+      "reading_status": "backlog",
+      "recommendation_level": "B",
+      "score": 0.732,
+      "scores": {
+        "classic_value": 0.35,
+        "engineering_transferability": 0.8,
+        "recency": 0.78,
+        "source_quality": 0.78,
+        "total": 0.732,
+        "user_relevance": 0.75
+      },
+      "selected_for_s_level": false,
+      "source": "arxiv",
+      "source_group": "gpu_graphics",
+      "source_type": "recent_24h",
+      "source_url": "http://arxiv.org/abs/2612.49473v1",
+      "suggested_note_title": null,
+      "suggested_note_type": null,
+      "tags": [
+        "cs.CV",
+        "cs.GR",
+        "cs.LG"
+      ],
+      "title": "DistribINR: Multi-scale Distribution Modeling Through Implicit Neural Representation",
+      "title_zh": null,
+      "topics": [
+        "gpu_graphics",
+        "llm_agent"
+      ],
+      "url": "http://arxiv.org/abs/2612.49473v1",
+      "venue": null,
+      "why_recommended": "Ranked by engineering transferability signal across configured topics."
+    },
+    {
+      "abstract": "Data-intensive AI workloads increasingly access data on NVMe SSDs, yet the per-I/O cost of NVMe queue processing can exhaust CPU cycles before next-generation SSDs reach their throughput limit. We propose IAU, an I/O Assistant Uncore that integrates NVMe queue execution into the CPU's cache-coherent domain. IAU retains request state on chip, generates NVMe commands and their data pointers on demand, and processes completions. A CPU core posts a compact 32-Byte descriptor per I/O, signals IAU once per batch, and reads 16-Byte completion records. We evaluate the IAU fast path on real 5th-generation Intel Xeon cores with emulated next-generation SSDs and a timing model of IAU. For 4~KB reads, IAU achieves up to 1.95$\\times$ the host-side I/O processing throughput of native SPDK, with a 1.9$\\times$ gain across eight cores sharing one modeled IAU. RTL synthesis in ASAP7 7~nm at 300~MHz estimates an area of 0.33~mm$^2$, including 0.727~MB of SRAM, and power of 0.18~W. The work is available at https://github.com/fangyunh/IAU.git.",
+      "authors": [
+        "Yunhua Fang",
+        "Rui Xie",
+        "Asad Ul Haq",
+        "Linsen Ma",
+        "Kaoutar El Maghraoui",
+        "Naigang Wang",
+        "Meng Wang",
+        "Tong Zhang"
+      ],
+      "categories": [
+        "cs.DC",
+        "cs.AR"
+      ],
+      "citation_count": null,
+      "classic_status": null,
+      "code_url": "https://github.com/fangyunh/IAU.git",
+      "deep_read_note_url": null,
+      "difficulty": null,
+      "enrichment_sources": [],
+      "existing_note_url": null,
+      "external_ids": {},
+      "field": null,
+      "fields_of_study": [],
+      "id": "arxiv:2612.49615v1",
+      "identifiers": {
+        "arxiv_id": "2612.49615v1"
+      },
+      "influential_citation_count": null,
+      "institutions": [],
+      "latest_note_url": null,
+      "note_count": 0,
+      "open_access_pdf_url": null,
+      "pdf_url": "https://arxiv.org/pdf/2612.49615v1",
+      "project_url": null,
+      "published_at": "2026-12-31",
+      "published_date": "2026-12-31",
+      "reading_advice": "quick_read",
+      "reading_status": "backlog",
+      "recommendation_level": "A",
+      "score": 0.817,
+      "scores": {
+        "classic_value": 0.35,
+        "engineering_transferability": 0.9500000000000001,
+        "recency": 1.0,
+        "source_quality": 0.78,
+        "total": 0.817,
+        "user_relevance": 0.75
+      },
+      "selected_for_s_level": false,
+      "source": "arxiv",
+      "source_group": "architecture",
+      "source_type": "recent_24h",
+      "source_url": "http://arxiv.org/abs/2612.49615v1",
+      "suggested_note_title": null,
+      "suggested_note_type": null,
+      "tags": [
+        "cs.DC",
+        "cs.AR"
+      ],
+      "title": "IAU: Assisting the CPU for Next-Generation Multi-Million-IOPS NVMe SSDs",
+      "title_zh": null,
+      "topics": [
+        "architecture"
+      ],
+      "url": "http://arxiv.org/abs/2612.49615v1",
+      "venue": null,
+      "why_recommended": "Ranked by recency signal across configured topics."
+    },
+    {
+      "abstract": "System verification requires not only constructing proofs that pass the verifier, but also defining the right problem to prove. Because verifier feedback is largely binary whereas problem quality lies on a spectrum, agents cannot simply stop once the verifier passes: without careful design, they may satisfy the verifier with weak specifications, flawed assumptions about the trusted computing base (TCB), harmful code workarounds, or partial and brittle proofs. We present Spire, an agentic verification framework that iteratively drives both parts toward stronger correctness guarantees without mid-run human supervision. Spire pairs rapid agent iteration with mechanical checks that back AI judgment with machine-checkable evidence across problem definition, bug fixes, and proof development. Evaluated across nine real-world Rust systems in Verus, including seven never previously specified or verified, Spire delivers high verified-code coverage, strengthened specifications, and robust proofs, uncovering over 200 previously unknown bugs in these systems, specification and TCB flaws in expert-verified Anvil and Verified Storage, and soundness bugs in Verus itself.",
+      "authors": [
+        "Ruize Tang",
+        "Tianyu Chen",
+        "Chris Hawblitzel",
+        "Jacob R. Lorch",
+        "Shan Lu",
+        "Pedro Henrique Penna",
+        "Jinlang Wang",
+        "Fan Yang",
+        "Xian Zhang",
+        "Lidong Zhou"
+      ],
+      "categories": [
+        "cs.SE",
+        "cs.OS"
+      ],
+      "citation_count": null,
+      "classic_status": null,
+      "code_url": null,
+      "deep_read_note_url": null,
+      "difficulty": null,
+      "enrichment_sources": [],
+      "existing_note_url": null,
+      "external_ids": {},
+      "field": null,
+      "fields_of_study": [],
+      "id": "arxiv:2612.49650v1",
+      "identifiers": {
+        "arxiv_id": "2612.49650v1"
+      },
+      "influential_citation_count": null,
+      "institutions": [],
+      "latest_note_url": null,
+      "note_count": 0,
+      "open_access_pdf_url": null,
+      "pdf_url": "https://arxiv.org/pdf/2612.49650v1",
+      "project_url": null,
+      "published_at": "2026-12-31",
+      "published_date": "2026-12-31",
+      "reading_advice": "quick_read",
+      "reading_status": "backlog",
+      "recommendation_level": "A",
+      "score": 0.787,
+      "scores": {
+        "classic_value": 0.35,
+        "engineering_transferability": 0.8,
+        "recency": 1.0,
+        "source_quality": 0.78,
+        "total": 0.787,
+        "user_relevance": 0.75
+      },
+      "selected_for_s_level": false,
+      "source": "arxiv",
+      "source_group": "llm_agent",
+      "source_type": "recent_24h",
+      "source_url": "http://arxiv.org/abs/2612.49650v1",
+      "suggested_note_title": null,
+      "suggested_note_type": null,
+      "tags": [
+        "cs.SE",
+        "cs.OS"
+      ],
+      "title": "Spire: Agentic Verification for Stronger Guarantees in Real-World Rust Systems",
+      "title_zh": null,
+      "topics": [
+        "llm_agent"
+      ],
+      "url": "http://arxiv.org/abs/2612.49650v1",
+      "venue": null,
+      "why_recommended": "Ranked by recency signal across configured topics."
+    },
+    {
+      "abstract": "On-policy distillation (OPD) from larger reasoning teachers is widely expected to strengthen small language models. We audit short-horizon ($<12\\%$ epoch), finite-budget (1k-4k tokens), strict-$\\langle/\\mathrm{think}\\rangle$ post-training on Qwen3 (0.6B-8B) and diagnose Overthinking Contagion Collapse under token-level Exact-RKL. Distilling a verbose 4B thinking teacher into 0.6B cuts MATH-500@2048 by 18-22 pp across Reverse-KL, Forward-KL, JSD, and closure-filtered OPD ($p_{\\mathrm{H}}<0.001$), pushing unclosed truncation from 55.0% to 77.2%-81.2%. This failure is persistent. It survives longer horizons, LR/KL damping, exact float64 simplex Stop-Shield, official $T=0.6$ sampling, Forced-$\\langle/\\mathrm{think}\\rangle$, and 8B to 1.7B transfer. Fixed-prefix probing uncovers a 3.97-4.63x pre-closing hesitation surge on closed Base prefixes, while a common-closed principal-stratum audit traces OOD IFEval losses primarily to truncation spillover. Conversely, pure non-thinking answer-zone RKL avoids collapse, and zero-teacher length-aware RL cures truncation across scales. Our minimal diagnostic reference Budget-GRPO lifts 3-seed MATH@2048 by +15.8 pp (0.6B) and +23.9 pp (1.7B) under our marginal joint gate (matching published RL baselines, though Arora & Zanette Pareto-dominates both scales and conservative $df=2$ crossed-RE checks have limited power at $n=3$). Its zero-verifier twin, SelfSup-Budget-GRPO, matches Budget-GRPO (49.0% vs. 49.2%) and preserves OOD IFEval without teacher rollouts or ground-truth labels.",
+      "authors": [
+        "Yuanshuo Wang",
+        "Xiaolei Hou"
+      ],
+      "categories": [
+        "cs.CL"
+      ],
+      "citation_count": null,
+      "classic_status": null,
+      "code_url": "https://github.com/Chosen-David/overthinking-contagion-collapse",
+      "deep_read_note_url": null,
+      "difficulty": null,
+      "enrichment_sources": [],
+      "existing_note_url": null,
+      "external_ids": {},
+      "field": null,
+      "fields_of_study": [],
+      "id": "arxiv:2612.49677v1",
+      "identifiers": {
+        "arxiv_id": "2612.49677v1"
+      },
+      "influential_citation_count": null,
+      "institutions": [],
+      "latest_note_url": null,
+      "note_count": 0,
+      "open_access_pdf_url": null,
+      "pdf_url": "https://arxiv.org/pdf/2612.49677v1",
+      "project_url": null,
+      "published_at": "2026-12-31",
+      "published_date": "2026-12-31",
+      "reading_advice": "quick_read",
+      "reading_status": "backlog",
+      "recommendation_level": "A",
+      "score": 0.747,
+      "scores": {
+        "classic_value": 0.35,
+        "engineering_transferability": 0.6,
+        "recency": 1.0,
+        "source_quality": 0.78,
+        "total": 0.747,
+        "user_relevance": 0.75
+      },
+      "selected_for_s_level": false,
+      "source": "arxiv",
+      "source_group": "llm_agent",
+      "source_type": "recent_24h",
+      "source_url": "http://arxiv.org/abs/2612.49677v1",
+      "suggested_note_title": null,
+      "suggested_note_type": null,
+      "tags": [
+        "cs.CL"
+      ],
+      "title": "Overthinking Contagion Collapse: Finite-Budget Thinking-Mode Distillation Failure and Zero-Teacher RL Recovery",
+      "title_zh": null,
+      "topics": [
+        "llm_agent"
+      ],
+      "url": "http://arxiv.org/abs/2612.49677v1",
+      "venue": null,
+      "why_recommended": "Ranked by recency signal across configured topics."
+    },
+    {
       "abstract": "Occam's razor is the principle that, all else being equal, simpler explanations should be preferred over more complex ones. This principle is thought to guide human decision-making, but the nature of this guidance is not known. Here we used preregistered behavioral experiments to show that people tend to prefer the simpler of two alternative explanations for uncertain data. These preferences align quantitatively with predictions of formal theories of model selection that penalize excessive flexibility. These penalties emerge when considering not just the best explanation but the integral over all possible, relevant explanations. We further show that these simplicity preferences persist in humans, but not in certain artificial neural networks, even when they are maladaptive. Our results imply that principled notions of statistical model selection, including integrating over possible, latent causes to avoid overfitting to noisy data, may play a central role in human decision-making.",
       "authors": [
         "Piasini, E.",
@@ -53868,5 +54294,5 @@
     }
   ],
   "public_json_version": "0.4",
-  "updated_at": "2026-12-31T02:27:25+00:00"
+  "updated_at": "2027-01-01T02:37:43+00:00"
 }

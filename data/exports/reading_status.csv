@@ -627,6 +627,12 @@ arxiv:2612.47694v1,backlog,medium,,2026-12-31T02:27:25+00:00,Impossible Requests
 arxiv:2612.47705v1,backlog,medium,,2026-12-31T02:27:25+00:00,Toward Reliable RAN and Unthrottled LLM Serving for AI-and-RAN,architecture,A
 arxiv:2612.47715v1,backlog,medium,,2026-12-31T02:27:25+00:00,"Quantisation Preserves Accuracy, Not Resistance to Pressure: A Four-Check Audit of Quantised Language Models",llm_agent,A
 arxiv:2612.47729v1,backlog,medium,,2026-12-31T02:27:25+00:00,Patronus: Lighting as Geometric Supervision for 3D Gaussian Splatting,gpu_graphics,A
+arxiv:2612.49042v1,backlog,medium,,2027-01-01T02:37:43+00:00,Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions,cognition_social,A
+arxiv:2612.49472v1,backlog,medium,,2027-01-01T02:37:43+00:00,ScoutNVS: Learning Where to Look for Long-Context Real-Time View Synthesis,gpu_graphics,A
+arxiv:2612.49473v1,backlog,medium,,2027-01-01T02:37:43+00:00,DistribINR: Multi-scale Distribution Modeling Through Implicit Neural Representation,gpu_graphics,B
+arxiv:2612.49615v1,backlog,medium,,2027-01-01T02:37:43+00:00,IAU: Assisting the CPU for Next-Generation Multi-Million-IOPS NVMe SSDs,architecture,A
+arxiv:2612.49650v1,backlog,medium,,2027-01-01T02:37:43+00:00,Spire: Agentic Verification for Stronger Guarantees in Real-World Rust Systems,llm_agent,A
+arxiv:2612.49677v1,backlog,medium,,2027-01-01T02:37:43+00:00,Overthinking Contagion Collapse: Finite-Budget Thinking-Mode Distillation Failure and Zero-Teacher RL Recovery,llm_agent,A
 biorxiv:10.1101/2023.01.10.523479,backlog,medium,,2026-09-28T00:33:07+00:00,How Occam's razor guides human decision-making,cognition_social,B
 biorxiv:10.1101/2023.10.14.562359,backlog,medium,,2026-12-03T21:27:24+00:00,Enhanced KNa1.1 Channel Underlies Cortical Hyperexcitability and Seizure Susceptibility after Traumatic Brain Injury,cognition_social,B
 biorxiv:10.1101/2024.03.07.583890,backlog,medium,,2026-10-19T00:08:58+00:00,Computation or Weight Adaptation? Rethinking the Role of Plasticity in Learning,cognition_social,B
