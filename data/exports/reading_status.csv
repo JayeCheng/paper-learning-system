@@ -633,6 +633,12 @@ arxiv:2612.49473v1,backlog,medium,,2027-01-01T02:37:43+00:00,DistribINR: Multi-s
 arxiv:2612.49615v1,backlog,medium,,2027-01-01T02:37:43+00:00,IAU: Assisting the CPU for Next-Generation Multi-Million-IOPS NVMe SSDs,architecture,A
 arxiv:2612.49650v1,backlog,medium,,2027-01-01T02:37:43+00:00,Spire: Agentic Verification for Stronger Guarantees in Real-World Rust Systems,llm_agent,A
 arxiv:2612.49677v1,backlog,medium,,2027-01-01T02:37:43+00:00,Overthinking Contagion Collapse: Finite-Budget Thinking-Mode Distillation Failure and Zero-Teacher RL Recovery,llm_agent,A
+arxiv:2612.50913v1,backlog,medium,,2027-01-02T02:36:25+00:00,Back from the Future: Simulation-Grounded Foresight for Consequential Decisions with LLM Agents,cognition_social,B
+arxiv:2612.50965v1,backlog,medium,,2027-01-02T02:36:25+00:00,Tangra: Adaptive Bidirectional Activation Compression for Attention-FFN Disaggregated MoE Serving,architecture,A
+arxiv:2612.51015v1,backlog,medium,,2027-01-02T02:36:25+00:00,Behavioral Model Disagreement for Black-Box Test Input Prioritization of Deep Neural Networks,llm_agent,B
+arxiv:2612.51081v1,backlog,medium,,2027-01-02T02:36:25+00:00,Post-Training Compression of Triangle Splatting with Geometry-Guided Appearance Coding,gpu_graphics,B
+arxiv:2612.51139v1,backlog,medium,,2027-01-02T02:36:25+00:00,LEGO SAM: Segment Any LEGO Model through Chain of Disassembly,gpu_graphics,B
+arxiv:2612.51150v1,backlog,medium,,2027-01-02T02:36:25+00:00,Can We Catch Silent Handoff Failures in Agent Teams Before Code Exists? A Metamorphic Testing Approach,llm_agent,B
 biorxiv:10.1101/2023.01.10.523479,backlog,medium,,2026-09-28T00:33:07+00:00,How Occam's razor guides human decision-making,cognition_social,B
 biorxiv:10.1101/2023.10.14.562359,backlog,medium,,2026-12-03T21:27:24+00:00,Enhanced KNa1.1 Channel Underlies Cortical Hyperexcitability and Seizure Susceptibility after Traumatic Brain Injury,cognition_social,B
 biorxiv:10.1101/2024.03.07.583890,backlog,medium,,2026-10-19T00:08:58+00:00,Computation or Weight Adaptation? Rethinking the Role of Plasticity in Learning,cognition_social,B
